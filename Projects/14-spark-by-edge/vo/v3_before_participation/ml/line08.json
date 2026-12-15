@@ -1,0 +1,86 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "മുപ്പത്തിരണ്ടിൽ മുപ്പത്തിരണ്ട് പേരും അപ്പോൾ തന്നെ കാണാം.",
+ "words": [
+  {
+   "text": "മുപ്പത്തിരണ്ടിൽ",
+   "start": 0.1,
+   "end": 1.02,
+   "type": "word",
+   "logprob": -0.05297506537754089
+  },
+  {
+   "text": " ",
+   "start": 1.02,
+   "end": 1.28,
+   "type": "spacing",
+   "logprob": -0.007910234853625298
+  },
+  {
+   "text": "മുപ്പത്തിരണ്ട്",
+   "start": 1.28,
+   "end": 2.04,
+   "type": "word",
+   "logprob": -0.20952417353484115
+  },
+  {
+   "text": " ",
+   "start": 2.04,
+   "end": 2.12,
+   "type": "spacing",
+   "logprob": -0.011604191735386848
+  },
+  {
+   "text": "പേരും",
+   "start": 2.12,
+   "end": 2.42,
+   "type": "word",
+   "logprob": -0.004928926157299429
+  },
+  {
+   "text": " ",
+   "start": 2.42,
+   "end": 3.16,
+   "type": "spacing",
+   "logprob": -0.015895556658506393
+  },
+  {
+   "text": "അപ്പോൾ",
+   "start": 3.16,
+   "end": 3.48,
+   "type": "word",
+   "logprob": -0.005652287160046399
+  },
+  {
+   "text": " ",
+   "start": 3.48,
+   "end": 3.54,
+   "type": "spacing",
+   "logprob": -0.04209384322166443
+  },
+  {
+   "text": "തന്നെ",
+   "start": 3.54,
+   "end": 3.8,
+   "type": "word",
+   "logprob": -0.04209384322166443
+  },
+  {
+   "text": " ",
+   "start": 3.8,
+   "end": 3.84,
+   "type": "spacing",
+   "logprob": -0.0029681934975087643
+  },
+  {
+   "text": "കാണാം.",
+   "start": 3.84,
+   "end": 4.12,
+   "type": "word",
+   "logprob": -0.01851217751391232
+  }
+ ],
+ "transcription_id": "IlS7LNHmCM2aNS45KocB",
+ "audio_duration_secs": 4.16
+}

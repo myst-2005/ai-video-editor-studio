@@ -1,0 +1,184 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "Step two, drop your notes or a PDF and ask for a quiz.",
+ "words": [
+  {
+   "text": "Step",
+   "start": 0.28,
+   "end": 0.54,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.54,
+   "end": 0.6,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "two,",
+   "start": 0.6,
+   "end": 0.72,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 0.72,
+   "end": 1.32,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "drop",
+   "start": 1.32,
+   "end": 1.54,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.54,
+   "end": 1.6,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "your",
+   "start": 1.6,
+   "end": 1.7,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.7,
+   "end": 1.76,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "notes",
+   "start": 1.76,
+   "end": 2.04,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.04,
+   "end": 2.08,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "or",
+   "start": 2.08,
+   "end": 2.16,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.16,
+   "end": 2.18,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "a",
+   "start": 2.18,
+   "end": 2.24,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.24,
+   "end": 2.28,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "PDF",
+   "start": 2.3,
+   "end": 2.72,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.72,
+   "end": 3.0,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "and",
+   "start": 3.0,
+   "end": 3.14,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.14,
+   "end": 3.24,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "ask",
+   "start": 3.24,
+   "end": 3.46,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.46,
+   "end": 3.52,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "for",
+   "start": 3.52,
+   "end": 3.6,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.6,
+   "end": 3.62,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "a",
+   "start": 3.62,
+   "end": 3.68,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.68,
+   "end": 3.74,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "quiz.",
+   "start": 3.74,
+   "end": 4.019,
+   "type": "word",
+   "logprob": 0.0
+  }
+ ],
+ "transcription_id": "yHGAiuhPQyrMw3HqBiDO",
+ "audio_duration_secs": 4.08
+}

@@ -1,0 +1,1397 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 24,
+    "infoCount": 6,
+    "findings": [
+      {
+        "selector": "#p-meta",
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 118,
+          "y": 292,
+          "width": 423.19,
+          "height": 40
+        },
+        "time": 2.728,
+        "rect": {
+          "left": 118,
+          "top": 292,
+          "right": 541.19,
+          "bottom": 332,
+          "width": 423.19,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "LIVE · Class 8 Science · Online class",
+        "message": "<div> \"LIVE · Class 8 Science · Online class\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.728,
+        "lastSeen": 19.094,
+        "occurrences": 4,
+        "heldMs": 0,
+        "times": [
+          2.728,
+          8.183,
+          13.639,
+          19.094
+        ]
+      },
+      {
+        "selector": "span.p-incall",
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 882.25,
+          "y": 292,
+          "width": 107.75,
+          "height": 40
+        },
+        "time": 2.728,
+        "rect": {
+          "left": 882.25,
+          "top": 292,
+          "right": 990,
+          "bottom": 332,
+          "width": 107.75,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "32 in call",
+        "message": "<span> \"32 in call\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.728,
+        "lastSeen": 19.094,
+        "occurrences": 4,
+        "heldMs": 0,
+        "times": [
+          2.728,
+          8.183,
+          13.639,
+          19.094
+        ]
+      },
+      {
+        "selector": "#p-hook1",
+        "dataAttributes": {
+          "data-layout-allow-overlap": ""
+        },
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 90,
+          "y": 313,
+          "width": 782.17,
+          "height": 112
+        },
+        "time": 2.728,
+        "rect": {
+          "left": 90,
+          "top": 313,
+          "right": 872.17,
+          "bottom": 425,
+          "width": 782.17,
+          "height": 112
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Ellarkkum manassilaayo?”",
+        "message": "<div> \"“Ellarkkum manassilaayo?”\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.728,
+        "lastSeen": 8.183,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          2.728,
+          8.183
+        ]
+      },
+      {
+        "selector": "#p-hook1en",
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 92,
+          "y": 418,
+          "width": 327.91,
+          "height": 43
+        },
+        "time": 2.728,
+        "rect": {
+          "left": 92,
+          "top": 418,
+          "right": 419.91,
+          "bottom": 461,
+          "width": 327.91,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Did everyone understand?",
+        "message": "<div> \"Did everyone understand?\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.728,
+        "lastSeen": 8.183,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          2.728,
+          8.183
+        ]
+      },
+      {
+        "selector": "#p-count",
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 793.42,
+          "y": 511,
+          "width": 151.58,
+          "height": 40
+        },
+        "time": 8.183,
+        "rect": {
+          "left": 793.42,
+          "top": 511,
+          "right": 945,
+          "bottom": 551,
+          "width": 151.58,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "/ 32 replied 2",
+        "message": "<div> \"/ 32 replied 2\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.183,
+        "lastSeen": 19.094,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          8.183,
+          13.639,
+          19.094
+        ]
+      },
+      {
+        "selector": "#p-hook2",
+        "dataAttributes": {
+          "data-layout-allow-overlap": ""
+        },
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 90,
+          "y": 313,
+          "width": 674.16,
+          "height": 112
+        },
+        "time": 13.639,
+        "rect": {
+          "left": 90,
+          "top": 313,
+          "right": 764.16,
+          "bottom": 425,
+          "width": 674.16,
+          "height": 112
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Aa silence-inte artham?",
+        "message": "<div> \"Aa silence-inte artham?\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.639,
+        "lastSeen": 13.639,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.639
+        ]
+      },
+      {
+        "selector": "#p-ql1",
+        "dataAttributes": {
+          "data-layout-allow-overlap": ""
+        },
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 292.89,
+          "y": 759,
+          "width": 494.22,
+          "height": 135
+        },
+        "time": 13.639,
+        "rect": {
+          "left": 292.89,
+          "top": 759,
+          "right": 787.11,
+          "bottom": 894,
+          "width": 494.22,
+          "height": 135
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Manassilaayo?",
+        "message": "<div> \"Manassilaayo?\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.639,
+        "lastSeen": 13.639,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.639
+        ]
+      },
+      {
+        "selector": "#p-ql2",
+        "dataAttributes": {
+          "data-layout-allow-overlap": ""
+        },
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 269.13,
+          "y": 923.58,
+          "width": 541.75,
+          "height": 135
+        },
+        "time": 13.639,
+        "rect": {
+          "left": 269.13,
+          "top": 923.58,
+          "right": 810.88,
+          "bottom": 1058.58,
+          "width": 541.75,
+          "height": 135
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Confused aano?",
+        "message": "<div> \"Confused aano?\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.639,
+        "lastSeen": 13.639,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.639
+        ]
+      },
+      {
+        "selector": "#p-hook3",
+        "dataAttributes": {
+          "data-layout-allow-overlap": ""
+        },
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 90,
+          "y": 313,
+          "width": 591.86,
+          "height": 112
+        },
+        "time": 19.094,
+        "rect": {
+          "left": 90,
+          "top": 313,
+          "right": 681.86,
+          "bottom": 425,
+          "width": 591.86,
+          "height": 112
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Ariyathe… next topic.",
+        "message": "<div> \"Ariyathe… next topic.\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.094,
+        "lastSeen": 19.094,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.094
+        ]
+      },
+      {
+        "selector": "#p-avatar",
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": -584.41,
+          "y": 540.5,
+          "width": 54.8,
+          "height": 83
+        },
+        "time": 19.094,
+        "rect": {
+          "left": -584.41,
+          "top": 540.5,
+          "right": -529.61,
+          "bottom": 623.5,
+          "width": 54.8,
+          "height": 83
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "AT",
+        "message": "<div> \"AT\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.094,
+        "lastSeen": 19.094,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.094
+        ]
+      },
+      {
+        "selector": "div.p-name",
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": -941,
+          "y": 667,
+          "width": 175.58,
+          "height": 40
+        },
+        "time": 19.094,
+        "rect": {
+          "left": -941,
+          "top": 667,
+          "right": -765.42,
+          "bottom": 707,
+          "width": 175.58,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Anitha teacher",
+        "message": "<div> \"Anitha teacher\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.094,
+        "lastSeen": 19.094,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.094
+        ]
+      },
+      {
+        "selector": "#p-next",
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": -315.7,
+          "y": 656,
+          "width": 158.7,
+          "height": 43
+        },
+        "time": 19.094,
+        "rect": {
+          "left": -315.7,
+          "top": 656,
+          "right": -157,
+          "bottom": 699,
+          "width": 158.7,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Next topic →",
+        "message": "<div> \"Next topic →\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.094,
+        "lastSeen": 19.094,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.094
+        ]
+      },
+      {
+        "selector": "#w-h1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/how.html",
+        "bbox": {
+          "x": 90,
+          "y": 291,
+          "width": 812.05,
+          "height": 83
+        },
+        "time": 24.55,
+        "rect": {
+          "left": 90,
+          "top": 291,
+          "right": 902.05,
+          "bottom": 374,
+          "width": 812.05,
+          "height": 83
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Class-inte naduvil, oru quick live quiz.",
+        "message": "<div> \"Class-inte naduvil, oru quick live quiz.\" is outside the safe area: TikTok (left edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.55,
+        "lastSeen": 24.55,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.55
+        ]
+      },
+      {
+        "selector": "#w-h3",
+        "dataAttributes": {},
+        "sourceFile": "compositions/how.html",
+        "bbox": {
+          "x": 90,
+          "y": 291,
+          "width": 762.19,
+          "height": 83
+        },
+        "time": 30.006,
+        "rect": {
+          "left": 90,
+          "top": 291,
+          "right": 852.19,
+          "bottom": 374,
+          "width": 762.19,
+          "height": 83
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Students phone-il answer cheyyum.",
+        "message": "<div> \"Students phone-il answer cheyyum.\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 30.006,
+        "lastSeen": 30.006,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.006
+        ]
+      },
+      {
+        "selector": "#s-h1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/results.html",
+        "bbox": {
+          "x": 90,
+          "y": 291,
+          "width": 780.11,
+          "height": 149.55
+        },
+        "time": 35.461,
+        "rect": {
+          "left": 90,
+          "top": 291,
+          "right": 870.11,
+          "bottom": 440.55,
+          "width": 780.11,
+          "height": 149.55
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Class engane answer cheythu? Udane kaanaam.",
+        "message": "<div> \"Class engane answer cheythu? Udane kaanaam.\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.461,
+        "lastSeen": 35.461,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.461
+        ]
+      },
+      {
+        "selector": "span.s-cnt",
+        "dataAttributes": {},
+        "sourceFile": "compositions/results.html",
+        "bbox": {
+          "x": 746.05,
+          "y": 554,
+          "width": 197.95,
+          "height": 40
+        },
+        "time": 35.461,
+        "rect": {
+          "left": 746.05,
+          "top": 554,
+          "right": 944,
+          "bottom": 594,
+          "width": 197.95,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "/ 32 answered 32",
+        "message": "<span> \"/ 32 answered 32\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.461,
+        "lastSeen": 40.917,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.461,
+          40.917
+        ]
+      },
+      {
+        "selector": "#s-nA",
+        "dataAttributes": {},
+        "sourceFile": "compositions/results.html",
+        "bbox": {
+          "x": 901.75,
+          "y": 711.16,
+          "width": 42.25,
+          "height": 57
+        },
+        "time": 35.461,
+        "rect": {
+          "left": 901.75,
+          "top": 711.16,
+          "right": 944,
+          "bottom": 768.16,
+          "width": 42.25,
+          "height": 57
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "19",
+        "message": "<span> \"19\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.461,
+        "lastSeen": 40.917,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.461,
+          40.917
+        ]
+      },
+      {
+        "selector": "#s-nB",
+        "dataAttributes": {},
+        "sourceFile": "compositions/results.html",
+        "bbox": {
+          "x": 901.75,
+          "y": 844.16,
+          "width": 42.25,
+          "height": 57
+        },
+        "time": 35.461,
+        "rect": {
+          "left": 901.75,
+          "top": 844.16,
+          "right": 944,
+          "bottom": 901.16,
+          "width": 42.25,
+          "height": 57
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "11",
+        "message": "<span> \"11\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.461,
+        "lastSeen": 40.917,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.461,
+          40.917
+        ]
+      },
+      {
+        "selector": "#s-nC",
+        "dataAttributes": {},
+        "sourceFile": "compositions/results.html",
+        "bbox": {
+          "x": 922.88,
+          "y": 977.16,
+          "width": 21.12,
+          "height": 57
+        },
+        "time": 35.461,
+        "rect": {
+          "left": 922.88,
+          "top": 977.16,
+          "right": 944,
+          "bottom": 1034.16,
+          "width": 21.12,
+          "height": 57
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "2",
+        "message": "<span> \"2\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.461,
+        "lastSeen": 40.917,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35.461,
+          40.917
+        ]
+      },
+      {
+        "selector": "#s-h3",
+        "dataAttributes": {},
+        "sourceFile": "compositions/results.html",
+        "bbox": {
+          "x": 90,
+          "y": 292,
+          "width": 797.69,
+          "height": 135.31
+        },
+        "time": 40.917,
+        "rect": {
+          "left": 90,
+          "top": 292,
+          "right": 887.69,
+          "bottom": 427.31,
+          "width": 797.69,
+          "height": 135.31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Topic fresh aayirikkumbol thanne explain cheyyaa",
+        "message": "<div> \"Topic fresh aayirikkumbol thanne explain cheyyaa\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 40.917,
+        "lastSeen": 40.917,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.917
+        ]
+      },
+      {
+        "selector": "div.s-call-t",
+        "dataAttributes": {},
+        "sourceFile": "compositions/results.html",
+        "bbox": {
+          "x": 128,
+          "y": 1177,
+          "width": 688.33,
+          "height": 54
+        },
+        "time": 40.917,
+        "rect": {
+          "left": 128,
+          "top": 1177,
+          "right": 816.33,
+          "bottom": 1231,
+          "width": 688.33,
+          "height": 54
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Roots take in water. Leaves catch the light.",
+        "message": "<div> \"Roots take in water. Leaves catch the light.\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 40.917,
+        "lastSeen": 40.917,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.917
+        ]
+      },
+      {
+        "selector": "span.serif.e-word",
+        "dataAttributes": {},
+        "sourceFile": "compositions/ending.html",
+        "bbox": {
+          "x": 296.25,
+          "y": 287,
+          "width": 487.5,
+          "height": 196
+        },
+        "time": 46.372,
+        "rect": {
+          "left": 296.25,
+          "top": 287,
+          "right": 783.75,
+          "bottom": 483,
+          "width": 487.5,
+          "height": 196
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "S.P.A.R.K.",
+        "message": "<span> \"S.P.A.R.K.\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.372,
+        "lastSeen": 46.372,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.372
+        ]
+      },
+      {
+        "selector": "#e-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/ending.html",
+        "bbox": {
+          "x": 90,
+          "y": 619,
+          "width": 838.81,
+          "height": 292.44
+        },
+        "time": 46.372,
+        "rect": {
+          "left": 90,
+          "top": 619,
+          "right": 928.81,
+          "bottom": 911.44,
+          "width": 838.81,
+          "height": 292.44
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Give every student a way to answer.",
+        "message": "<div> \"Give every student a way to answer.\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.372,
+        "lastSeen": 46.372,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.372
+        ]
+      },
+      {
+        "selector": "#e-url",
+        "dataAttributes": {},
+        "sourceFile": "compositions/ending.html",
+        "bbox": {
+          "x": 90,
+          "y": 1166.77,
+          "width": 587.78,
+          "height": 74
+        },
+        "time": 46.372,
+        "rect": {
+          "left": 90,
+          "top": 1166.77,
+          "right": 677.78,
+          "bottom": 1240.77,
+          "width": 587.78,
+          "height": 74
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "spark.myst.international",
+        "message": "<div> \"spark.myst.international\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.372,
+        "lastSeen": 46.372,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.372
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 19.094,
+        "selector": "#p-avatar",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -584.41,
+          "top": 540.5,
+          "right": -529.61,
+          "bottom": 623.5,
+          "width": 54.8,
+          "height": 83
+        },
+        "containerSelector": "#root",
+        "text": "AT",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 584.41
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": -584.41,
+          "y": 540.5,
+          "width": 54.8,
+          "height": 83
+        },
+        "firstSeen": 19.094,
+        "lastSeen": 19.094,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.094
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 19.094,
+        "selector": "div.p-name",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -941,
+          "top": 667,
+          "right": -765.42,
+          "bottom": 707,
+          "width": 175.58,
+          "height": 40
+        },
+        "containerSelector": "#root",
+        "text": "Anitha teacher",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 941
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": -941,
+          "y": 667,
+          "width": 175.58,
+          "height": 40
+        },
+        "firstSeen": 19.094,
+        "lastSeen": 19.094,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.094
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 19.094,
+        "selector": "#p-count",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -291.78,
+          "top": 511,
+          "right": -155,
+          "bottom": 551,
+          "width": 136.78,
+          "height": 40
+        },
+        "containerSelector": "#root",
+        "text": "/ 32 replied",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 291.78
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": -291.78,
+          "y": 511,
+          "width": 136.78,
+          "height": 40
+        },
+        "firstSeen": 19.094,
+        "lastSeen": 19.094,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.094
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 19.094,
+        "selector": "#p-count > b:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -306.58,
+          "top": 511,
+          "right": -291.78,
+          "bottom": 551,
+          "width": 14.8,
+          "height": 40
+        },
+        "containerSelector": "#root",
+        "text": "2",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 306.58
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": -306.58,
+          "y": 511,
+          "width": 14.8,
+          "height": 40
+        },
+        "firstSeen": 19.094,
+        "lastSeen": 19.094,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.094
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 19.094,
+        "selector": "#p-next",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -315.7,
+          "top": 656,
+          "right": -157,
+          "bottom": 699,
+          "width": 158.7,
+          "height": 43
+        },
+        "containerSelector": "#root",
+        "text": "Next topic →",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 315.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": -315.7,
+          "y": 656,
+          "width": 158.7,
+          "height": 43
+        },
+        "firstSeen": 19.094,
+        "lastSeen": 19.094,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.094
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 19.094,
+        "selector": "#p-teacher",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1010,
+          "top": 478,
+          "right": -110,
+          "bottom": 730,
+          "width": 900,
+          "height": 252
+        },
+        "containerSelector": "#problem > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 1010
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": -1010,
+          "y": 478,
+          "width": 900,
+          "height": 252
+        },
+        "firstSeen": 19.094,
+        "lastSeen": 19.094,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.094
+        ]
+      }
+    ],
+    "duration": 49.1,
+    "samples": [
+      2.728,
+      8.183,
+      13.639,
+      19.094,
+      24.55,
+      30.006,
+      35.461,
+      40.917,
+      46.372
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 30,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.728,
+      13.639,
+      24.55,
+      35.461,
+      46.372
+    ],
+    "checked": 41,
+    "passed": 41
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Student Participation And Real-time Knowledge\" (6 words) is on screen 1.16 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Student Participation And Real-time Knowledge",
+        "selector": "#r-acr",
+        "dataAttributes": {},
+        "sourceFile": "compositions/reveal.html",
+        "bbox": {
+          "x": 178.52,
+          "y": 1107.4,
+          "width": 722.96,
+          "height": 51
+        },
+        "time": 21.606,
+        "words": 6,
+        "seconds": 1.163,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 21.239,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.364,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.489,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.614,
+            "opacity": 0.53,
+            "heightPx": 51
+          },
+          {
+            "time": 21.739,
+            "opacity": 0.91,
+            "heightPx": 51
+          },
+          {
+            "time": 21.864,
+            "opacity": 0.99,
+            "heightPx": 51
+          },
+          {
+            "time": 21.989,
+            "opacity": 1,
+            "heightPx": 51
+          },
+          {
+            "time": 22.364,
+            "opacity": 1,
+            "heightPx": 51
+          },
+          {
+            "time": 22.489,
+            "opacity": 1,
+            "heightPx": 51
+          },
+          {
+            "time": 22.613,
+            "opacity": 0.99,
+            "heightPx": 51
+          },
+          {
+            "time": 22.738,
+            "opacity": 0.58,
+            "heightPx": 51
+          },
+          {
+            "time": 22.863,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.988,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.113,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"Shared in class chat ✓\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Shared in class chat ✓",
+        "selector": "#w-share",
+        "dataAttributes": {},
+        "sourceFile": "compositions/how.html",
+        "bbox": {
+          "x": 678.31,
+          "y": 503.06,
+          "width": 252.63,
+          "height": 37.88
+        },
+        "time": 27.986,
+        "times": [
+          27.986,
+          27.986,
+          28.111
+        ],
+        "fontPx": 24.08,
+        "floorPx": 28,
+        "seconds": 3.373,
+        "elements": [
+          {
+            "selector": "#w-share",
+            "text": "Shared in class chat ✓",
+            "fontPx": 24.08,
+            "time": 27.986,
+            "seconds": 3.373
+          },
+          {
+            "selector": "div.w-lbl",
+            "text": "Live quiz · Class 8 Science",
+            "fontPx": 24.08,
+            "time": 27.986,
+            "seconds": 3.373
+          },
+          {
+            "selector": "div.w-join",
+            "text": "Join with PIN",
+            "fontPx": 25.8,
+            "time": 28.111,
+            "seconds": 3.248
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Roots take in water. Leaves catch the light.\" (8 words) is on screen 2.07 s (±0.01 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Roots take in water. Leaves catch the light.",
+        "selector": "div.s-call-t",
+        "dataAttributes": {},
+        "sourceFile": "compositions/results.html",
+        "bbox": {
+          "x": 128,
+          "y": 1182.3,
+          "width": 688.3299999999999,
+          "height": 54
+        },
+        "time": 40.238,
+        "words": 8,
+        "seconds": 2.068,
+        "floorSeconds": 2.175,
+        "measured": [
+          {
+            "time": 39.98,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.105,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.23,
+            "opacity": 0.43,
+            "heightPx": 54
+          },
+          {
+            "time": 40.354,
+            "opacity": 0.87,
+            "heightPx": 54
+          },
+          {
+            "time": 40.479,
+            "opacity": 0.99,
+            "heightPx": 54
+          },
+          {
+            "time": 40.604,
+            "opacity": 1,
+            "heightPx": 54
+          },
+          {
+            "time": 40.729,
+            "opacity": 1,
+            "heightPx": 54
+          },
+          {
+            "time": 41.854,
+            "opacity": 1,
+            "heightPx": 54
+          },
+          {
+            "time": 41.979,
+            "opacity": 1,
+            "heightPx": 54
+          },
+          {
+            "time": 42.104,
+            "opacity": 0.98,
+            "heightPx": 54
+          },
+          {
+            "time": 42.228,
+            "opacity": 0.81,
+            "heightPx": 54
+          },
+          {
+            "time": 42.353,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.478,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.603,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 393
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "880097cf-c716-440e-a63b-6048d1284b1a",
+    "revision": "1f7565c4-3b50-4157-9abc-a7649e46a10c",
+    "report": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\om\\.hyperframes\\artifacts\\checks\\880097cf-c716-440e-a63b-6048d1284b1a.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.61",
+    "latestVersion": "0.10.15",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-05T13:03:56.035Z",
+    "skillsOutdated": 4,
+    "skillsMissing": 2
+  }
+}

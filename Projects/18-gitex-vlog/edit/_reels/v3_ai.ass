@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kick,Segoe UI,38,&H00F98205&,&H00F98205&,&H00101010&,&H80000000&,-1,0,0,0,100,100,6,0,1,0,0,8,60,60,0,1
+Style: Hook,Segoe UI Black,92,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H90000000&,-1,0,0,0,100,100,0,0,1,0,6,8,50,50,0,1
+Style: Cap,Segoe UI,62,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&HA0000000&,-1,0,0,0,100,100,0,0,1,3,4,8,70,70,0,1
+Style: End,Segoe UI Black,100,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H90000000&,-1,0,0,0,100,100,0,0,1,0,6,5,60,60,0,1
+Style: EndS,Segoe UI,48,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H90000000&,-1,0,0,0,100,100,2,0,1,0,4,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.00,0:16:39.00,Kick,,0,0,0,,{\pos(540,214)}GITEX GLOBAL 2026  ·  DUBAI
+Dialogue: 5,0:00:00.00,0:16:39.00,Hook,,0,0,0,,{\pos(540,262)\t(0,180,\fscx100\fscy100)\fscx108\fscy108}AI critics: look at this.
+Dialogue: 4,0:00:00.03,0:00:02.57,Cap,,0,0,0,,{\pos(540,1520)\fad(60,60)}One thing to say to AI critics: look at this.
+Dialogue: 4,0:00:03.93,0:00:05.84,Cap,,0,0,0,,{\pos(540,1520)\fad(60,60)}A robot is playing table tennis here!
+Dialogue: 4,0:00:05.90,0:00:08.64,Cap,,0,0,0,,{\pos(540,1520)\fad(60,60)}It makes your bed for you.
+Dialogue: 4,0:00:10.06,0:00:12.40,Cap,,0,0,0,,{\pos(540,1520)\fad(60,60)}Right now, it's all AI.
+Dialogue: 4,0:00:12.46,0:00:15.10,Cap,,0,0,0,,{\pos(540,1520)\fad(60,60)}The future is really, really, really great.
+Dialogue: 6,0:00:15.25,0:00:17.73,End,,0,0,0,,{\pos(540,860)\fad(200,0)}Full vlog\Non {\c&H00F98205&}YouTube
+Dialogue: 6,0:00:15.53,0:00:17.73,EndS,,0,0,0,,{\pos(540,1120)\fad(200,0)}link in bio

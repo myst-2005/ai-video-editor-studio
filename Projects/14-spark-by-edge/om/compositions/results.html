@@ -1,0 +1,99 @@
+<template>
+  <style>
+    @font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+    @font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; }
+    @font-face { font-family: "Source Sans 3"; src: url("fonts/SourceSans3-Variable.ttf") format("truetype"); font-weight: 200 900; font-style: normal; }
+
+    #root {
+      --bg: #171D1E; --deep: #102426; --card: #1E2729; --card2: #233033; --line: #34413F;
+      --text: #EBF0EC; --muted: #A9BDB7; --mint: #A1E6CD; --ink: #102426;
+      --peach: #F0B58D; --bar: #79B98A; --track: #2F3B3C; --live: #FF8A7A;
+      position: absolute; inset: 0; overflow: hidden;
+      font-family: "Source Sans 3", sans-serif; color: var(--text);
+    }
+    #root .serif { font-family: "Instrument Serif", serif; font-weight: 400; letter-spacing: -0.01em; }
+    #root .abs { position: absolute; }
+
+    .lock { left: 90px; top: 228px; display: flex; align-items: baseline; gap: 14px; }
+    .lock-w { font-size: 50px; }
+    .lock-by { font-size: 28px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; }
+    .lock-by b { color: var(--text); text-transform: none; letter-spacing: 0; font-size: 28px; }
+    .h { left: 90px; top: 300px; width: 900px; font-size: 64px; line-height: 1.04; opacity: 0; }
+    #s-h1 { font-size: 64px; } #s-h3 { font-size: 58px; }
+    .s-card { left: 90px; top: 512px; width: 900px; border-radius: 22px; background: var(--card); border: 2px solid var(--line);
+              padding: 40px 44px 30px; opacity: 0; }
+    .s-top { display: flex; justify-content: space-between; font-size: 28px; color: var(--muted); }
+    .s-cnt b { color: var(--mint); }
+    .s-q { margin: 18px 0 26px; font-size: 58px; line-height: 1.02; }
+    .s-row { position: relative; margin: 0 -18px 14px; padding: 14px 18px 18px; border-radius: 14px; }
+    .s-rl { display: flex; align-items: center; gap: 12px; font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+    .s-ok { color: var(--mint); font-size: 40px; opacity: 0; }
+    .s-tag { font-size: 28px; font-weight: 700; padding: 4px 12px; border-radius: 8px; background: var(--peach); color: var(--ink); opacity: 0; }
+    .s-n { margin-left: auto; font-size: 40px; font-variant-numeric: tabular-nums; }
+    .s-track { height: 18px; border-radius: 9px; background: var(--track); overflow: hidden; }
+    .s-bar { width: 100%; height: 100%; border-radius: 9px; background: var(--bar); transform-origin: 0 50%; }
+    .s-call { left: 90px; top: 1112px; width: 900px; padding: 24px 30px; border-radius: 18px; background: var(--deep);
+              border-left: 8px solid var(--peach); opacity: 0; }
+    .s-call-l { font-size: 28px; color: var(--peach); font-weight: 700; letter-spacing: 0.02em; }
+    .s-call-t { margin-top: 6px; font-size: 38px; line-height: 1.2; }
+    .s-call-t b { color: var(--mint); }
+  </style>
+  <div id="root" data-composition-id="results" data-width="1080" data-height="1920">
+    <!-- ===== SCENE 4 · RESULTS: see how the class answered, fix the mistake ===== -->
+    <div class="h abs serif" id="s-h1">Class engane answer cheythu? Udane kaanaam.</div>
+    <div class="h abs serif" id="s-h2">Pathinonnu perkku ore thettu?</div>
+    <div class="h abs serif" id="s-h3">Topic fresh aayirikkumbol thanne explain cheyyaam.</div>
+
+    <div class="s-card abs" id="s-card">
+      <div class="s-top"><span>Live results · Question 1</span><span class="s-cnt"><b id="s-cnt">0</b> / 32 answered</span></div>
+      <div class="s-q serif">Which part of a plant absorbs light?</div>
+      <div class="s-row" id="s-rowA">
+        <div class="s-rl"><span>A · Leaf</span><span class="s-ok" id="s-ok">✓</span><span class="s-tag" id="s-tagA">Common mistake</span><span class="s-n" id="s-nA">0</span></div>
+        <div class="s-track"><div class="s-bar" id="s-barA"></div></div>
+      </div>
+      <div class="s-row" id="s-rowB">
+        <div class="s-rl"><span>B · Root</span><span class="s-tag" id="s-tagB">Common mistake</span><span class="s-n" id="s-nB">0</span></div>
+        <div class="s-track"><div class="s-bar" id="s-barB"></div></div>
+      </div>
+      <div class="s-row" id="s-rowC">
+        <div class="s-rl"><span>C · Stem</span><span class="s-tag" id="s-tagC">Common mistake</span><span class="s-n" id="s-nC">0</span></div>
+        <div class="s-track"><div class="s-bar" id="s-barC"></div></div>
+      </div>
+    </div>
+
+    <div class="s-call abs" id="s-call">
+      <div class="s-call-l">Anitha teacher · explaining now</div>
+      <div class="s-call-t">Roots take in water. <b>Leaves catch the light.</b></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const nC = { v: 0 }, nBA = { v: 0 }, nBB = { v: 0 }, nBC = { v: 0 };
+    tl.fromTo("#s-h1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.1);
+    tl.fromTo("#s-card", { opacity: 0, y: 60, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "power3.out" }, 0.225);
+    // answers arrive 0.4–1.8, bars grow 1.8–3.0 on "answer" (abs 30.06)
+    tl.fromTo(nC, { v: 0 }, { v: 32, duration: 1.643, ease: "power1.inOut", onUpdate: () => { document.getElementById("s-cnt").textContent = Math.round(nC.v); } }, 0.42);
+    tl.fromTo("#s-barA", { scaleX: 0 }, { scaleX: 0.5938, duration: 1.285, ease: "power3.out" }, 2.063);
+    tl.fromTo(nBA, { v: 0 }, { v: 19, duration: 1.285, ease: "power3.out", immediateRender: false, onUpdate: () => { document.getElementById("s-nA").textContent = Math.round(nBA.v); } }, 2.063);
+    tl.fromTo("#s-barB", { scaleX: 0 }, { scaleX: 0.3438, duration: 1.293, ease: "power3.out" }, 2.154);
+    tl.fromTo(nBB, { v: 0 }, { v: 11, duration: 1.293, ease: "power3.out", immediateRender: false, onUpdate: () => { document.getElementById("s-nB").textContent = Math.round(nBB.v); } }, 2.154);
+    tl.fromTo("#s-barC", { scaleX: 0 }, { scaleX: 0.0625, duration: 1.264, ease: "power3.out" }, 2.244);
+    tl.fromTo(nBC, { v: 0 }, { v: 2, duration: 1.264, ease: "power3.out", immediateRender: false, onUpdate: () => { document.getElementById("s-nC").textContent = Math.round(nBC.v); } }, 2.244);
+    tl.fromTo("#s-ok", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(3)" }, 3.462);
+    // "pathinonnu perkku ore thettu" (abs 33.0)
+    tl.to("#s-h1", { opacity: 0, y: -16, duration: 0.3 }, 5.102);
+    tl.fromTo("#s-h2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 5.252);
+    tl.to(["#s-rowA", "#s-rowC"], { opacity: 0.4, duration: 0.4 }, 5.288);
+    tl.fromTo("#s-rowB", { backgroundColor: "rgba(240,181,141,0)" }, { backgroundColor: "rgba(240,181,141,0.14)", duration: 0.4 }, 5.288);
+    tl.fromTo("#s-barB", { backgroundColor: "#79B98A" }, { backgroundColor: "#F0B58D", duration: 0.4 }, 5.288);
+    tl.fromTo("#s-tagB", { opacity: 0, x: -10 }, { opacity: 1, x: 0, duration: 0.35, ease: "back.out(2)" }, 5.376);
+    tl.fromTo("#s-card", { scale: 1 }, { scale: 1.02, duration: 0.5, ease: "power2.out", immediateRender: false }, 5.288);
+    // "topic fresh … explain" (abs 35.2–36.4)
+    tl.to("#s-h2", { opacity: 0, y: -16, duration: 0.3 }, 7.785);
+    tl.fromTo("#s-h3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 7.932);
+    tl.to("#s-card", { y: -14, scale: 1, duration: 0.6, ease: "power2.inOut" }, 8.244);
+    tl.fromTo("#s-call", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 8.725);
+    tl.to(["#s-h3", "#s-card", "#s-call"], { opacity: 0, y: -30, duration: 0.35, stagger: 0.03, ease: "power2.in" }, 10.529);
+    window.__timelines["results"] = tl;
+  </script>
+</template>

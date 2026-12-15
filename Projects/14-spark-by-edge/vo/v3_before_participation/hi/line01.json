@@ -1,0 +1,142 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "आपकी online class में students सच में सुन रहे हैं?",
+ "words": [
+  {
+   "text": "आपकी",
+   "start": 0.1,
+   "end": 0.38,
+   "type": "word",
+   "logprob": -0.0008956316742114723
+  },
+  {
+   "text": " ",
+   "start": 0.38,
+   "end": 0.48,
+   "type": "spacing",
+   "logprob": -0.0005240259342826903
+  },
+  {
+   "text": "online",
+   "start": 0.48,
+   "end": 0.82,
+   "type": "word",
+   "logprob": -0.0005240259342826903
+  },
+  {
+   "text": " ",
+   "start": 0.82,
+   "end": 0.86,
+   "type": "spacing",
+   "logprob": -0.00015472168161068112
+  },
+  {
+   "text": "class",
+   "start": 0.86,
+   "end": 1.16,
+   "type": "word",
+   "logprob": -0.00015472168161068112
+  },
+  {
+   "text": " ",
+   "start": 1.16,
+   "end": 1.22,
+   "type": "spacing",
+   "logprob": -1.6093124941107817e-05
+  },
+  {
+   "text": "में",
+   "start": 1.22,
+   "end": 1.36,
+   "type": "word",
+   "logprob": -1.6093124941107817e-05
+  },
+  {
+   "text": " ",
+   "start": 1.36,
+   "end": 1.82,
+   "type": "spacing",
+   "logprob": -0.0045393044129014015
+  },
+  {
+   "text": "students",
+   "start": 1.82,
+   "end": 2.26,
+   "type": "word",
+   "logprob": -0.0045393044129014015
+  },
+  {
+   "text": " ",
+   "start": 2.26,
+   "end": 2.36,
+   "type": "spacing",
+   "logprob": -0.00013481661153491586
+  },
+  {
+   "text": "सच",
+   "start": 2.36,
+   "end": 2.56,
+   "type": "word",
+   "logprob": -0.00013481661153491586
+  },
+  {
+   "text": " ",
+   "start": 2.56,
+   "end": 2.62,
+   "type": "spacing",
+   "logprob": -2.1219027985353023e-05
+  },
+  {
+   "text": "में",
+   "start": 2.62,
+   "end": 2.72,
+   "type": "word",
+   "logprob": -2.1219027985353023e-05
+  },
+  {
+   "text": " ",
+   "start": 2.72,
+   "end": 2.76,
+   "type": "spacing",
+   "logprob": -0.00029797881143167615
+  },
+  {
+   "text": "सुन",
+   "start": 2.76,
+   "end": 2.88,
+   "type": "word",
+   "logprob": -0.00029797881143167615
+  },
+  {
+   "text": " ",
+   "start": 2.88,
+   "end": 2.92,
+   "type": "spacing",
+   "logprob": -4.2676016164477915e-05
+  },
+  {
+   "text": "रहे",
+   "start": 2.94,
+   "end": 3.1,
+   "type": "word",
+   "logprob": -4.2676016164477915e-05
+  },
+  {
+   "text": " ",
+   "start": 3.1,
+   "end": 3.16,
+   "type": "spacing",
+   "logprob": -0.0013606823049485683
+  },
+  {
+   "text": "हैं?",
+   "start": 3.18,
+   "end": 3.26,
+   "type": "word",
+   "logprob": -0.0032395204761996865
+  }
+ ],
+ "transcription_id": "EHvbF22hF5UJt6rP3edR",
+ "audio_duration_secs": 3.28
+}

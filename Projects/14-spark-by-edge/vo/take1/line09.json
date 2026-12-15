@@ -1,0 +1,156 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "Spark by H ഇനി എല്ലാ student ഉം answer ചെയ്യാൻ ഒരു വച്ച്.",
+ "words": [
+  {
+   "text": "Spark",
+   "start": 0.12,
+   "end": 0.56,
+   "type": "word",
+   "logprob": -0.10708320140838623
+  },
+  {
+   "text": " ",
+   "start": 0.56,
+   "end": 0.6,
+   "type": "spacing",
+   "logprob": -0.0725817158818245
+  },
+  {
+   "text": "by",
+   "start": 0.6,
+   "end": 0.7,
+   "type": "word",
+   "logprob": -0.0725817158818245
+  },
+  {
+   "text": " ",
+   "start": 0.7,
+   "end": 0.76,
+   "type": "spacing",
+   "logprob": -1.093397855758667
+  },
+  {
+   "text": "H",
+   "start": 0.76,
+   "end": 0.98,
+   "type": "word",
+   "logprob": -1.093397855758667
+  },
+  {
+   "text": " ",
+   "start": 0.98,
+   "end": 1.42,
+   "type": "spacing",
+   "logprob": -0.40828385949134827
+  },
+  {
+   "text": "ഇനി",
+   "start": 1.42,
+   "end": 1.54,
+   "type": "word",
+   "logprob": -0.40828385949134827
+  },
+  {
+   "text": " ",
+   "start": 1.54,
+   "end": 1.58,
+   "type": "spacing",
+   "logprob": -0.0008091036579571664
+  },
+  {
+   "text": "എല്ലാ",
+   "start": 1.58,
+   "end": 1.8,
+   "type": "word",
+   "logprob": -0.0008091036579571664
+  },
+  {
+   "text": " ",
+   "start": 1.8,
+   "end": 1.88,
+   "type": "spacing",
+   "logprob": -0.20712098479270935
+  },
+  {
+   "text": "student",
+   "start": 1.88,
+   "end": 2.18,
+   "type": "word",
+   "logprob": -0.20712098479270935
+  },
+  {
+   "text": " ",
+   "start": 2.18,
+   "end": 2.22,
+   "type": "spacing",
+   "logprob": -0.296676903963089
+  },
+  {
+   "text": "ഉം",
+   "start": 2.22,
+   "end": 2.4,
+   "type": "word",
+   "logprob": -0.14851038181222975
+  },
+  {
+   "text": " ",
+   "start": 2.4,
+   "end": 2.5,
+   "type": "spacing",
+   "logprob": -0.05029873922467232
+  },
+  {
+   "text": "answer",
+   "start": 2.5,
+   "end": 2.82,
+   "type": "word",
+   "logprob": -0.05029873922467232
+  },
+  {
+   "text": " ",
+   "start": 2.82,
+   "end": 2.86,
+   "type": "spacing",
+   "logprob": -0.009877140633761883
+  },
+  {
+   "text": "ചെയ്യാൻ",
+   "start": 2.86,
+   "end": 3.16,
+   "type": "word",
+   "logprob": -0.009580862708389759
+  },
+  {
+   "text": " ",
+   "start": 3.16,
+   "end": 3.2,
+   "type": "spacing",
+   "logprob": -0.004647762048989534
+  },
+  {
+   "text": "ഒരു",
+   "start": 3.22,
+   "end": 3.34,
+   "type": "word",
+   "logprob": -0.004647762048989534
+  },
+  {
+   "text": " ",
+   "start": 3.34,
+   "end": 3.38,
+   "type": "spacing",
+   "logprob": -0.7572904825210571
+  },
+  {
+   "text": "വച്ച്.",
+   "start": 3.38,
+   "end": 3.56,
+   "type": "word",
+   "logprob": -0.6755562201142311
+  }
+ ],
+ "transcription_id": "9RT5me8ZJYVDRq2Qlbvp",
+ "audio_duration_secs": 3.6
+}

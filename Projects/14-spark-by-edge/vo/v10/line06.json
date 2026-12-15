@@ -1,0 +1,254 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "And the best part? It's free. Spark by Edge, now on Claude. The link is in the bio.",
+ "words": [
+  {
+   "text": "And",
+   "start": 0.08,
+   "end": 0.16,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.16,
+   "end": 0.2,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "the",
+   "start": 0.2,
+   "end": 0.26,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.26,
+   "end": 0.3,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "best",
+   "start": 0.3,
+   "end": 0.52,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.52,
+   "end": 0.58,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "part?",
+   "start": 0.58,
+   "end": 0.82,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 0.82,
+   "end": 0.82,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "It's",
+   "start": 1.72,
+   "end": 2.0,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.0,
+   "end": 2.1,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "free.",
+   "start": 2.1,
+   "end": 2.56,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.56,
+   "end": 2.56,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Spark",
+   "start": 3.74,
+   "end": 4.04,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 4.04,
+   "end": 4.1,
+   "type": "spacing",
+   "logprob": -0.03
+  },
+  {
+   "text": "by",
+   "start": 4.1,
+   "end": 4.28,
+   "type": "word",
+   "logprob": -0.03
+  },
+  {
+   "text": " ",
+   "start": 4.28,
+   "end": 4.38,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "Edge,",
+   "start": 4.38,
+   "end": 4.68,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 4.68,
+   "end": 5.12,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "now",
+   "start": 5.12,
+   "end": 5.3,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 5.3,
+   "end": 5.36,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "on",
+   "start": 5.36,
+   "end": 5.5,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 5.5,
+   "end": 5.56,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Claude.",
+   "start": 5.56,
+   "end": 5.92,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 5.92,
+   "end": 5.92,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "The",
+   "start": 6.6,
+   "end": 6.66,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 6.66,
+   "end": 6.72,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "link",
+   "start": 6.72,
+   "end": 6.94,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 6.94,
+   "end": 6.98,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "is",
+   "start": 6.98,
+   "end": 7.06,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 7.06,
+   "end": 7.1,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "in",
+   "start": 7.1,
+   "end": 7.14,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 7.14,
+   "end": 7.18,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "the",
+   "start": 7.18,
+   "end": 7.24,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 7.24,
+   "end": 7.28,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "bio.",
+   "start": 7.28,
+   "end": 7.58,
+   "type": "word",
+   "logprob": 0.0
+  }
+ ],
+ "transcription_id": "jk8Yn3mAvuQw0LLsQgOL",
+ "audio_duration_secs": 7.6
+}

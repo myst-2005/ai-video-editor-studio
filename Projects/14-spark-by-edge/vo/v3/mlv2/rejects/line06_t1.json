@@ -1,0 +1,72 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ഇത് തന്നെയാണ് Spark by H.",
+ "words": [
+  {
+   "text": "ഇത്",
+   "start": 0.08,
+   "end": 0.2,
+   "type": "word",
+   "logprob": -0.7979865943004066
+  },
+  {
+   "text": " ",
+   "start": 0.2,
+   "end": 0.2,
+   "type": "spacing",
+   "logprob": -1.4173840284347534
+  },
+  {
+   "text": "തന്നെയാണ്",
+   "start": 0.22,
+   "end": 0.56,
+   "type": "word",
+   "logprob": -1.4173840284347534
+  },
+  {
+   "text": " ",
+   "start": 0.56,
+   "end": 0.9,
+   "type": "spacing",
+   "logprob": -0.5976990461349487
+  },
+  {
+   "text": "Spark",
+   "start": 0.9,
+   "end": 1.28,
+   "type": "word",
+   "logprob": -0.5976990461349487
+  },
+  {
+   "text": " ",
+   "start": 1.28,
+   "end": 1.32,
+   "type": "spacing",
+   "logprob": -0.047540366649627686
+  },
+  {
+   "text": "by",
+   "start": 1.32,
+   "end": 1.46,
+   "type": "word",
+   "logprob": -0.047540366649627686
+  },
+  {
+   "text": " ",
+   "start": 1.46,
+   "end": 1.56,
+   "type": "spacing",
+   "logprob": -0.7098050713539124
+  },
+  {
+   "text": "H.",
+   "start": 1.56,
+   "end": 1.8,
+   "type": "word",
+   "logprob": -0.3612711508758366
+  }
+ ],
+ "transcription_id": "3MkNG7UItp9ImZ9dtvfn",
+ "audio_duration_secs": 1.92
+}

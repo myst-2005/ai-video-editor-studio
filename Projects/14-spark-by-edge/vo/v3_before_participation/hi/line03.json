@@ -1,0 +1,128 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "आप एक सवाल पूछते हैं, कोई कुछ नहीं बोलता।",
+ "words": [
+  {
+   "text": "आप",
+   "start": 0.1,
+   "end": 0.24,
+   "type": "word",
+   "logprob": -0.00012206286191940308
+  },
+  {
+   "text": " ",
+   "start": 0.24,
+   "end": 0.3,
+   "type": "spacing",
+   "logprob": -4.017272294731811e-05
+  },
+  {
+   "text": "एक",
+   "start": 0.3,
+   "end": 0.42,
+   "type": "word",
+   "logprob": -4.017272294731811e-05
+  },
+  {
+   "text": " ",
+   "start": 0.42,
+   "end": 0.48,
+   "type": "spacing",
+   "logprob": -7.223821739898995e-05
+  },
+  {
+   "text": "सवाल",
+   "start": 0.48,
+   "end": 0.76,
+   "type": "word",
+   "logprob": -7.223821739898995e-05
+  },
+  {
+   "text": " ",
+   "start": 0.76,
+   "end": 0.86,
+   "type": "spacing",
+   "logprob": -0.0007014198345132172
+  },
+  {
+   "text": "पूछते",
+   "start": 0.86,
+   "end": 1.18,
+   "type": "word",
+   "logprob": -0.0007014198345132172
+  },
+  {
+   "text": " ",
+   "start": 1.18,
+   "end": 1.22,
+   "type": "spacing",
+   "logprob": -8.380061626667157e-05
+  },
+  {
+   "text": "हैं,",
+   "start": 1.22,
+   "end": 1.34,
+   "type": "word",
+   "logprob": -0.07048558180213149
+  },
+  {
+   "text": " ",
+   "start": 1.34,
+   "end": 2.16,
+   "type": "spacing",
+   "logprob": -0.00019393471302464604
+  },
+  {
+   "text": "कोई",
+   "start": 2.16,
+   "end": 2.36,
+   "type": "word",
+   "logprob": -0.00019393471302464604
+  },
+  {
+   "text": " ",
+   "start": 2.36,
+   "end": 2.42,
+   "type": "spacing",
+   "logprob": -9.178694017464295e-05
+  },
+  {
+   "text": "कुछ",
+   "start": 2.42,
+   "end": 2.58,
+   "type": "word",
+   "logprob": -9.178694017464295e-05
+  },
+  {
+   "text": " ",
+   "start": 2.58,
+   "end": 2.64,
+   "type": "spacing",
+   "logprob": -2.0265373677830212e-05
+  },
+  {
+   "text": "नहीं",
+   "start": 2.64,
+   "end": 2.8,
+   "type": "word",
+   "logprob": -2.0265373677830212e-05
+  },
+  {
+   "text": " ",
+   "start": 2.8,
+   "end": 2.84,
+   "type": "spacing",
+   "logprob": -9.500529267825186e-05
+  },
+  {
+   "text": "बोलता।",
+   "start": 2.84,
+   "end": 3.18,
+   "type": "word",
+   "logprob": -0.00025826120205844444
+  }
+ ],
+ "transcription_id": "whxu3lS6QP0D4Rz7VT5m",
+ "audio_duration_secs": 3.2
+}

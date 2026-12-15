@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --bg-a: #b8a6ff;
+        --bg-b: #8fc3ff;
+        --ink: #1d1d1f;
+        --label: #55555c;
+        --green: #1e8e3e;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--bg-a); }
+      #root {
+        width: 100%; height: 100%;
+        font-family: "Inter", sans-serif;
+        background: linear-gradient(135deg, var(--bg-a) 0%, var(--bg-b) 100%);
+        position: relative;
+      }
+      .blob { position: absolute; border-radius: 50%; filter: blur(120px); opacity: 0.7; }
+      #blob1 { width: 760px; height: 760px; background: #d6b8ff; left: 180px; top: 80px; }
+      #blob2 { width: 680px; height: 680px; background: #9fd8ff; right: 160px; bottom: 40px; }
+      #stage { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+      #card {
+        width: 760px; padding: 64px 72px 72px;
+        border-radius: 40px;
+        background: rgba(255, 255, 255, 0.62);
+        border: 1.5px solid rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(30px);
+        -webkit-backdrop-filter: blur(30px);
+        box-shadow: 0 40px 100px rgba(60, 40, 140, 0.22);
+        display: flex; flex-direction: column; align-items: center; gap: 18px;
+      }
+      #label { font-size: 28px; font-weight: 700; letter-spacing: 0.18em; color: var(--label); }
+      #num { font-size: 220px; font-weight: 700; letter-spacing: -0.04em; color: var(--ink); line-height: 1; font-variant-numeric: tabular-nums; }
+      #pill {
+        margin-top: 12px; padding: 16px 34px; border-radius: 999px;
+        background: var(--green); color: #fff; font-size: 30px; font-weight: 700;
+        box-shadow: 0 12px 30px rgba(30, 142, 62, 0.35);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="6" data-width="1920" data-height="1080">
+      <div id="blob1" class="blob"></div>
+      <div id="blob2" class="blob"></div>
+      <div id="stage" class="clip" data-start="0" data-duration="6" data-track-index="0">
+        <div id="card">
+          <div id="label">MY FIRST RENDER</div>
+          <div id="num">0</div>
+          <div id="pill">Made with Claude Code</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // background drift
+      tl.fromTo("#blob1", { x: 0, y: 0 }, { x: 120, y: 60, duration: 6, ease: "sine.inOut" }, 0);
+      tl.fromTo("#blob2", { x: 0, y: 0 }, { x: -100, y: -50, duration: 6, ease: "sine.inOut" }, 0);
+      // card rises in
+      tl.fromTo("#card", { y: 60, opacity: 0, scale: 0.96 }, { y: 0, opacity: 1, scale: 1, duration: 0.8, ease: "power3.out" }, 0);
+      // count 0 -> 100 over 2s
+      const counter = { v: 0 };
+      tl.to(counter, {
+        v: 100, duration: 2, ease: "power2.out",
+        onUpdate: () => { document.getElementById("num").textContent = Math.round(counter.v); }
+      }, 0.6);
+      // pill pops at 4s
+      tl.fromTo("#pill", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(2.2)" }, 3.8);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

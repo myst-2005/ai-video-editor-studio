@@ -1,0 +1,316 @@
+{
+"clip": "IMG_0891",
+"language": "ml",
+"lang_prob": 0.99,
+"segments": [
+{
+"start": 0.0,
+"end": 5.96,
+"text": "Hi guys, so we have come in an air taxi and we are going to set up our VRL here.",
+"avg_logprob": -0.72,
+"no_speech_prob": 0.01,
+"words": [
+{
+"text": "Hi",
+"start": 0.0,
+"end": 0.0,
+"p": 0.04
+},
+{
+"text": "guys,",
+"start": 0.0,
+"end": 0.16,
+"p": 0.72
+},
+{
+"text": "so",
+"start": 0.26,
+"end": 0.34,
+"p": 0.32
+},
+{
+"text": "we",
+"start": 0.34,
+"end": 1.68,
+"p": 0.67
+},
+{
+"text": "have",
+"start": 1.68,
+"end": 1.68,
+"p": 0.24
+},
+{
+"text": "come",
+"start": 1.68,
+"end": 1.68,
+"p": 0.48
+},
+{
+"text": "in",
+"start": 1.68,
+"end": 1.68,
+"p": 0.36
+},
+{
+"text": "an",
+"start": 1.68,
+"end": 1.74,
+"p": 0.6
+},
+{
+"text": "air",
+"start": 1.74,
+"end": 1.84,
+"p": 0.64
+},
+{
+"text": "taxi",
+"start": 1.84,
+"end": 2.08,
+"p": 0.75
+},
+{
+"text": "and",
+"start": 2.08,
+"end": 2.36,
+"p": 0.25
+},
+{
+"text": "we",
+"start": 2.36,
+"end": 3.12,
+"p": 0.43
+},
+{
+"text": "are",
+"start": 3.12,
+"end": 4.02,
+"p": 0.36
+},
+{
+"text": "going",
+"start": 4.02,
+"end": 4.02,
+"p": 0.29
+},
+{
+"text": "to",
+"start": 4.02,
+"end": 4.18,
+"p": 0.95
+},
+{
+"text": "set",
+"start": 4.18,
+"end": 4.18,
+"p": 0.31
+},
+{
+"text": "up",
+"start": 4.18,
+"end": 4.18,
+"p": 0.57
+},
+{
+"text": "our",
+"start": 4.18,
+"end": 4.18,
+"p": 0.38
+},
+{
+"text": "VRL",
+"start": 4.18,
+"end": 5.36,
+"p": 0.65
+},
+{
+"text": "here.",
+"start": 5.36,
+"end": 5.96,
+"p": 0.14
+}
+]
+},
+{
+"start": 6.26,
+"end": 10.52,
+"text": "Which is not a big deal, so we just took the ticket.",
+"avg_logprob": -0.72,
+"no_speech_prob": 0.01,
+"words": [
+{
+"text": "Which",
+"start": 6.26,
+"end": 6.46,
+"p": 0.11
+},
+{
+"text": "is",
+"start": 6.46,
+"end": 6.58,
+"p": 0.95
+},
+{
+"text": "not",
+"start": 6.58,
+"end": 7.36,
+"p": 0.56
+},
+{
+"text": "a",
+"start": 7.36,
+"end": 7.86,
+"p": 0.47
+},
+{
+"text": "big",
+"start": 7.86,
+"end": 8.28,
+"p": 0.87
+},
+{
+"text": "deal,",
+"start": 8.28,
+"end": 8.52,
+"p": 0.94
+},
+{
+"text": "so",
+"start": 8.64,
+"end": 8.84,
+"p": 0.59
+},
+{
+"text": "we",
+"start": 8.84,
+"end": 9.52,
+"p": 0.93
+},
+{
+"text": "just",
+"start": 9.52,
+"end": 9.94,
+"p": 0.83
+},
+{
+"text": "took",
+"start": 9.94,
+"end": 10.12,
+"p": 0.95
+},
+{
+"text": "the",
+"start": 10.12,
+"end": 10.24,
+"p": 0.85
+},
+{
+"text": "ticket.",
+"start": 10.24,
+"end": 10.52,
+"p": 0.92
+}
+]
+},
+{
+"start": 10.68,
+"end": 17.69,
+"text": "We have a ticket ready. If you look, you can see the name and everything.",
+"avg_logprob": -0.72,
+"no_speech_prob": 0.01,
+"words": [
+{
+"text": "We",
+"start": 10.68,
+"end": 10.86,
+"p": 0.1
+},
+{
+"text": "have",
+"start": 10.86,
+"end": 11.02,
+"p": 0.69
+},
+{
+"text": "a",
+"start": 11.02,
+"end": 11.02,
+"p": 0.15
+},
+{
+"text": "ticket",
+"start": 11.02,
+"end": 11.24,
+"p": 0.96
+},
+{
+"text": "ready.",
+"start": 11.24,
+"end": 11.5,
+"p": 0.53
+},
+{
+"text": "If",
+"start": 12.64,
+"end": 13.16,
+"p": 0.82
+},
+{
+"text": "you",
+"start": 13.16,
+"end": 13.24,
+"p": 0.96
+},
+{
+"text": "look,",
+"start": 13.24,
+"end": 13.52,
+"p": 0.94
+},
+{
+"text": "you",
+"start": 13.6,
+"end": 13.78,
+"p": 0.98
+},
+{
+"text": "can",
+"start": 13.78,
+"end": 14.04,
+"p": 0.99
+},
+{
+"text": "see",
+"start": 14.04,
+"end": 14.52,
+"p": 1.0
+},
+{
+"text": "the",
+"start": 14.52,
+"end": 15.92,
+"p": 0.95
+},
+{
+"text": "name",
+"start": 16.05,
+"end": 16.53,
+"p": 0.98
+},
+{
+"text": "and",
+"start": 16.53,
+"end": 17.41,
+"p": 0.88
+},
+{
+"text": "everything.",
+"start": 17.41,
+"end": 17.69,
+"p": 0.99
+}
+]
+}
+]
+}

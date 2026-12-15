@@ -1,0 +1,114 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "[sighs] Camera off, mic off. 32 black boxes.",
+ "words": [
+  {
+   "text": "[sighs]",
+   "start": 0.1,
+   "end": 0.58,
+   "type": "audio_event",
+   "logprob": -0.1308425060133838
+  },
+  {
+   "text": " ",
+   "start": 0.58,
+   "end": 0.68,
+   "type": "spacing",
+   "logprob": -0.00046004203613847494
+  },
+  {
+   "text": "Camera",
+   "start": 0.68,
+   "end": 1.04,
+   "type": "word",
+   "logprob": -0.00046004203613847494
+  },
+  {
+   "text": " ",
+   "start": 1.04,
+   "end": 1.18,
+   "type": "spacing",
+   "logprob": -0.00013863079948350787
+  },
+  {
+   "text": "off,",
+   "start": 1.18,
+   "end": 1.54,
+   "type": "word",
+   "logprob": -0.005244499319815077
+  },
+  {
+   "text": " ",
+   "start": 1.54,
+   "end": 1.94,
+   "type": "spacing",
+   "logprob": -0.0032560210675001144
+  },
+  {
+   "text": "mic",
+   "start": 1.94,
+   "end": 2.24,
+   "type": "word",
+   "logprob": -0.0032560210675001144
+  },
+  {
+   "text": " ",
+   "start": 2.24,
+   "end": 2.38,
+   "type": "spacing",
+   "logprob": -7.259582343976945e-05
+  },
+  {
+   "text": "off.",
+   "start": 2.38,
+   "end": 2.76,
+   "type": "word",
+   "logprob": -0.11863282870399416
+  },
+  {
+   "text": " ",
+   "start": 2.76,
+   "end": 3.6,
+   "type": "spacing",
+   "logprob": -0.016352685168385506
+  },
+  {
+   "text": "32",
+   "start": 3.6,
+   "end": 4.3,
+   "type": "word",
+   "logprob": -7.927381830086233e-06
+  },
+  {
+   "text": " ",
+   "start": 4.3,
+   "end": 4.64,
+   "type": "spacing",
+   "logprob": -0.0010287236655130982
+  },
+  {
+   "text": "black",
+   "start": 4.64,
+   "end": 4.96,
+   "type": "word",
+   "logprob": -0.0010287236655130982
+  },
+  {
+   "text": " ",
+   "start": 4.96,
+   "end": 5.08,
+   "type": "spacing",
+   "logprob": -7.60526381782256e-05
+  },
+  {
+   "text": "boxes.",
+   "start": 5.08,
+   "end": 5.7,
+   "type": "word",
+   "logprob": -9.744770432007499e-05
+  }
+ ],
+ "transcription_id": "jxB4u6y4K8ePQhWK1Fzp",
+ "audio_duration_secs": 5.76
+}

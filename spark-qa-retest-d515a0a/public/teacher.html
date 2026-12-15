@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spark by Edge — teacher workspace</title>
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png?v=3">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#fff8e8">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" href="/brand/spark.svg?v=3" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;600;700&family=Anek+Malayalam:wght@400;600;700&family=Noto+Sans+Malayalam&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=edge-wordmark">
+</head>
+<body class="teacher-ui">
+  <div class="space" id="space"><div class="horizon"></div></div>
+  <div class="conn" id="conn" role="status">Reconnecting…</div>
+
+  <details class="settings-menu">
+    <summary class="btn">Settings</summary>
+    <div class="card settings-panel">
+      <button class="btn" id="musicBtn" type="button">Turn on music</button>
+      <button class="btn" id="sfxBtn" type="button">Turn off sound effects</button>
+      <button class="btn calm-toggle" id="calmBtn" type="button">Turn on calm mode</button>
+    </div>
+  </details>
+
+  <!-- SIGN IN / CREATE ACCOUNT -->
+  <section id="vLogin" class="hidden login">
+    <div class="auth-layout">
+    <div class="auth-intro">
+      <h1>Get more students involved.</h1>
+      <p>Choose an activity, share the PIN, and give everyone a chance to respond.</p>
+      <a href="/play">Enter game PIN</a>
+    </div>
+    <div class="card feature stack auth">
+      <a class="lockup" href="/" aria-label="Spark by Edge, home"><span class="product" aria-label="Spark">S<span class="spark-dot">.</span>P<span class="spark-dot">.</span>A<span class="spark-dot">.</span>R<span class="spark-dot">.</span>K<span class="spark-dot">.</span></span><span class="brand-attribution"><span class="by">by</span><span class="edge-mark"><img src="/brand/edge-wordmark.png" width="699" height="305" alt=""></span></span></a>
+      <div>
+        <h2 id="authTitle">Teacher sign-in</h2>
+      </div>
+
+      <div id="gWrap" class="hidden stack">
+        <div id="gBtn" class="g-btn"></div>
+        <div class="or"><span>or use email</span></div>
+      </div>
+
+      <form id="authForm" class="stack" novalidate>
+        <div id="fName" class="hidden">
+          <label class="lbl" for="aName">Your name</label>
+          <input class="input" id="aName" autocomplete="name" maxlength="60" placeholder="e.g. Priya Nair">
+        </div>
+        <div>
+          <label class="lbl" for="aEmail">Email</label>
+          <input class="input" id="aEmail" type="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label class="lbl" for="aPass">Password</label>
+          <input class="input" id="aPass" type="password" autocomplete="current-password" required>
+          <p class="muted small hidden" id="passHint" style="margin:6px 0 0">At least 8 characters.</p>
+        </div>
+        <div class="error" id="loginErr" role="alert"></div>
+        <button class="btn big block" id="authSubmit">Sign in with email</button>
+      </form>
+
+      <p class="muted small center" id="authSwitch" style="margin:0"></p>
+      <p class="account-policy"><a href="/terms">Terms and Conditions</a> · <a href="/privacy">Privacy policy</a></p>
+    </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="vLibrary" class="hidden">
+    <header class="topbar">
+      <a class="lockup" href="/" aria-label="Spark by Edge, home"><span class="product" aria-label="Spark">S<span class="spark-dot">.</span>P<span class="spark-dot">.</span>A<span class="spark-dot">.</span>R<span class="spark-dot">.</span>K<span class="spark-dot">.</span></span><span class="brand-attribution"><span class="by">by</span><span class="edge-mark"><img src="/brand/edge-wordmark.png" width="699" height="305" alt=""></span></span></a>
+      <div class="row" style="gap:4px"><span class="who" id="whoami"></span><button class="link-btn" id="signOut">Sign out</button></div>
+    </header>
+    <main class="wrap stack" style="min-height:70vh">
+      <div class="row spread" style="margin:8px 0 6px">
+        <div><h1>Your activities</h1></div>
+        <button class="btn" id="btnAi">Open AI quiz builder</button>
+      </div>
+      <section class="activity-grid" aria-label="Create an activity">
+        <button class="activity-option" type="button" data-new-activity="timed">
+          <strong>Create timed quiz</strong><span>Set a time limit for each question.</span>
+        </button>
+        <button class="activity-option" type="button" data-new-activity="race">
+          <strong>Create speed quiz</strong><span>The first correct answer closes each round. No timer.</span>
+        </button>
+        <button class="activity-option" type="button" data-new-activity="cloud">
+          <strong>Create word cloud</strong><span>Collect short responses to one prompt.</span>
+        </button>
+      </section>
+      <div id="quizList" class="stack"></div>
+    </main>
+    <footer class="edge-foot">Spark by Edge · A MYST International initiative</footer>
+  </section>
+
+  <!-- AI GENERATOR -->
+  <section id="vAi" class="hidden">
+    <header class="topbar"><button class="btn" data-go="library">Back to activities</button></header>
+    <main class="wrap" style="max-width:780px;padding-bottom:60px">
+      <form class="card feature stack" id="aiForm">
+        <div class="row" style="gap:18px;flex-wrap:nowrap"><div class="ai-orb" id="aiOrb"></div>
+          <div><h2>Create a quiz with AI</h2><p class="muted small" style="margin-top:4px">Upload a PDF, paste notes, or enter a topic. Review the draft before hosting.</p></div></div>
+        <div><label class="lbl" for="aiTopic">Topic</label><input class="input" id="aiTopic" name="topic" placeholder="e.g. Photosynthesis, Python loops, the Indian Constitution"></div>
+        <div><label class="lbl" for="aiPdf">Lesson PDF</label><input class="input" id="aiPdf" type="file" accept="application/pdf,.pdf" aria-describedby="pdfHelp"><p class="muted small" id="pdfHelp">Optional. Selectable text, up to 10 MB and 50 pages. The PDF takes priority over notes and topic. When you generate a draft, we send your topic, notes, or PDF text to Alibaba Cloud Model Studio. Leave out student records and confidential material.</p></div>
+        <div><label class="lbl" for="aiNotes">Lesson notes (optional, used instead of the topic)</label><textarea class="input" id="aiNotes" name="notes" rows="5" placeholder="Paste notes, a chapter summary or slide text"></textarea></div>
+        <div class="grid-fields">
+          <div><label class="lbl" for="aiCount">Questions</label><input class="input" id="aiCount" name="count" type="number" min="1" max="20" step="1" value="8" required aria-describedby="aiQuota"></div>
+          <div><label class="lbl" for="aiDiff">Difficulty</label><select class="input" id="aiDiff" name="difficulty"><option>Easy</option><option selected>Mixed</option><option>Hard</option></select></div>
+          <div><label class="lbl" for="aiLang">Language</label><select class="input" id="aiLang" name="language"><option>English</option><option>Malayalam</option><option>Hindi</option><option>Tamil</option><option>Arabic</option></select></div>
+        </div>
+        <p id="aiQuota" class="muted" role="status"></p>
+        <div class="error" id="aiErr" role="alert"></div>
+        <div class="row"><button class="btn primary big" id="aiGo">Generate quiz draft</button><span id="aiBusy" class="row hidden" role="status"><span class="spinner"></span><span class="muted">Preparing your draft…</span></span></div>
+        <p class="muted small" id="aiOff"></p>
+      </form>
+    </main>
+  </section>
+
+  <!-- EDITOR -->
+  <section id="vEditor" class="hidden">
+    <div class="sticky-bar"><div class="topbar">
+      <button class="btn" id="edBack">Back to activities</button>
+      <span class="muted small" id="edSummary"></span>
+      <div class="row"><button class="btn" id="addQ">Add question</button><button class="btn primary" id="saveQuiz">Save quiz</button></div>
+    </div></div>
+    <main class="wrap stack editor-body">
+      <header class="editor-heading"><h1 id="editorTitle">Quiz editor</h1></header>
+      <div>
+        <label class="lbl" for="quizTitle">Activity title</label>
+        <input class="input" id="quizTitle" placeholder="e.g. Week 3 — Photosynthesis">
+      </div>
+      <div id="qEditors" class="stack"></div>
+      <div class="error" id="edErr" role="alert"></div>
+    </main>
+  </section>
+
+  <!-- LOBBY -->
+  <section id="vLobby" class="hidden stage">
+    <div class="stage-top">
+      <a class="lockup sm" href="/teacher" aria-label="Spark by Edge, teacher workspace"><span class="product" aria-label="Spark">S<span class="spark-dot">.</span>P<span class="spark-dot">.</span>A<span class="spark-dot">.</span>R<span class="spark-dot">.</span>K<span class="spark-dot">.</span></span><span class="brand-attribution"><span class="by">by</span><span class="edge-mark"><img src="/brand/edge-wordmark.png" width="699" height="305" alt=""></span></span></a>
+      <span class="pill" id="lobbyTitle"></span>
+      <button class="link-btn danger" id="endGame">Close game room</button>
+    </div>
+    <div class="stage-body">
+      <div class="card feature join-panel">
+        <div class="stack">
+          <div class="join-steps muted">
+            <div>1. On your phone, go to <b id="joinHost"></b></div>
+            <div>2. Enter this game PIN</div>
+          </div>
+          <div class="bigpin" id="lobbyPin" aria-label="Game PIN">——</div>
+          <div class="row"><button class="btn" id="copyLink">Copy class invite</button><span class="muted small">or scan the code</span></div>
+        </div>
+        <img class="qr" id="qr" alt="QR code that opens the join page">
+      </div>
+      <div class="row center" style="gap:18px">
+        <div class="counter"><b id="pCount">0</b><span>joined</span></div>
+        <button class="btn primary big" id="startGame" disabled>Start game <span class="kbd">Space</span></button>
+      </div>
+      <div class="players" id="playerChips" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- GET READY -->
+  <section id="vReady" class="hidden stage">
+    <div class="stage-top"><span class="pill" id="readyNum"></span><div class="mid"><div class="steps" id="readySteps"></div></div><span class="lockup sm"><span class="product" aria-label="Spark">S<span class="spark-dot">.</span>P<span class="spark-dot">.</span>A<span class="spark-dot">.</span>R<span class="spark-dot">.</span>K<span class="spark-dot">.</span></span><span class="brand-attribution"><span class="by">by</span><span class="edge-mark"><img src="/brand/edge-wordmark.png" width="699" height="305" alt="Edge"></span></span></span></div>
+    <div class="stage-body"><div class="ready"><div>
+      <div class="qtext" id="readyText"></div>
+      <div class="countdown" id="readyCount" aria-live="assertive">3</div>
+      <div class="progress loader"><i></i></div>
+    </div></div></div>
+  </section>
+
+  <!-- QUESTION -->
+  <section id="vQuestion" class="hidden stage">
+    <div class="stage-top"><span class="pill" id="qNum"></span><div class="mid"><div class="steps" id="qSteps"></div></div><div class="row"><button class="btn" id="pauseQ">Pause timer</button><button class="btn" id="extendQ">Add 15 seconds</button><button class="btn" id="skipQ">Reveal answer now <span class="kbd">Space</span></button></div></div>
+    <div class="stage-body">
+      <div class="qtext" id="qText"></div>
+      <div class="statusbar">
+        <div class="timer" id="timer" role="timer" aria-label="Seconds left"><span id="timerNum">20</span></div>
+        <div class="counter"><b><span id="ansCount">0</span><span class="muted" style="font-size:.5em"> / <span id="ansTotal">0</span></span></b><span>answered</span></div>
+      </div>
+      <div class="answers" id="hostAnswers"></div>
+    </div>
+  </section>
+
+  <!-- REVEAL (step 1: the answer) -->
+  <section id="vReveal" class="hidden stage">
+    <div class="stage-top"><span class="pill" id="rNum"></span><div class="mid"><div class="steps" id="rSteps"></div></div><button class="btn primary big" id="toBoard">Show leaderboard <span class="kbd">Space</span></button></div>
+    <div class="stage-body">
+      <div class="qtext" id="rText" style="font-size:clamp(22px,min(3vw,5vh),42px)"></div>
+      <div class="answers" id="revealAnswers"></div>
+      <div class="card explain hidden" id="rExplainCard"><strong class="explain-label">Explanation</strong><p id="rExplain"></p></div>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD (step 2) -->
+  <section id="vBoard" class="hidden stage">
+    <div class="stage-top"><span class="pill" id="bNum"></span><div class="mid"><div class="steps" id="bSteps"></div></div><button class="btn primary big" id="nextQ">Start next question <span class="kbd">Space</span></button></div>
+    <div class="stage-body">
+      <h1 style="text-align:center">Leaderboard</h1>
+      <div class="board" id="rBoard"></div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section id="vFinal" class="hidden stage">
+    <div class="stage-top"><a class="lockup sm" href="/teacher" aria-label="Spark by Edge, teacher workspace"><span class="product" aria-label="Spark">S<span class="spark-dot">.</span>P<span class="spark-dot">.</span>A<span class="spark-dot">.</span>R<span class="spark-dot">.</span>K<span class="spark-dot">.</span></span><span class="brand-attribution"><span class="by">by</span><span class="edge-mark"><img src="/brand/edge-wordmark.png" width="699" height="305" alt=""></span></span></a><span class="pill" id="fTitle"></span></div>
+    <div class="stage-body">
+      <h1 style="text-align:center">Final standings</h1>
+      <div class="podium" id="podium"></div>
+      <div class="row center"><button class="btn" id="downloadCsv">Download results (CSV)</button><a class="btn primary" href="/teacher">Back to activities</a></div>
+    </div>
+  </section>
+
+  <section id="vCloudDone" class="hidden stage">
+    <div class="stage-body center">
+      <h1 id="cloudDoneTitle" tabindex="-1">Word cloud complete</h1>
+      <p id="cloudDoneSummary"></p>
+      <a class="btn primary" href="/teacher">Back to activities</a>
+    </div>
+  </section>
+
+  <div class="reactions" id="reactions" aria-hidden="true"></div>
+  <script src="/vendor/socket.io.min.js"></script>
+  <script src="/config.js"></script>
+  <script src="/net.js"></script>
+  <script src="/sound.js"></script>
+  <script src="/confetti.js"></script>
+  <dialog class="confirm-dialog" id="teacherConfirm" aria-labelledby="confirmTitle" aria-describedby="confirmBody">
+    <form method="dialog">
+      <h2 id="confirmTitle"></h2>
+      <p id="confirmBody"></p>
+      <div class="row">
+        <button class="btn" id="confirmKeep" value="keep" autofocus></button>
+        <button class="btn danger" id="confirmAct" value="act"></button>
+      </div>
+    </form>
+  </dialog>
+  <script src="/word-cloud.js"></script>
+  <script src="/teacher.js?v=brand"></script>
+</body>
+</html>

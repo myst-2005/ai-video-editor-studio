@@ -1,0 +1,114 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "[साँस लेने की आवाज़] Camera off, mic off, 32 काले boxes.",
+ "words": [
+  {
+   "text": "[साँस लेने की आवाज़]",
+   "start": 0.1,
+   "end": 0.5,
+   "type": "audio_event",
+   "logprob": -0.1852179382549366
+  },
+  {
+   "text": " ",
+   "start": 0.5,
+   "end": 0.62,
+   "type": "spacing",
+   "logprob": -0.0011606630869209766
+  },
+  {
+   "text": "Camera",
+   "start": 0.62,
+   "end": 0.98,
+   "type": "word",
+   "logprob": -0.0011606630869209766
+  },
+  {
+   "text": " ",
+   "start": 0.98,
+   "end": 1.1,
+   "type": "spacing",
+   "logprob": -0.00024816294899210334
+  },
+  {
+   "text": "off,",
+   "start": 1.1,
+   "end": 1.42,
+   "type": "word",
+   "logprob": -0.0008063432323979214
+  },
+  {
+   "text": " ",
+   "start": 1.42,
+   "end": 1.78,
+   "type": "spacing",
+   "logprob": -0.012134892866015434
+  },
+  {
+   "text": "mic",
+   "start": 1.78,
+   "end": 2.06,
+   "type": "word",
+   "logprob": -0.012134892866015434
+  },
+  {
+   "text": " ",
+   "start": 2.06,
+   "end": 2.18,
+   "type": "spacing",
+   "logprob": -0.00012230125139467418
+  },
+  {
+   "text": "off,",
+   "start": 2.18,
+   "end": 2.48,
+   "type": "word",
+   "logprob": -0.0872540641357773
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 3.22,
+   "type": "spacing",
+   "logprob": -0.00016652150952722877
+  },
+  {
+   "text": "32",
+   "start": 3.22,
+   "end": 3.76,
+   "type": "word",
+   "logprob": -1.1861243820021627e-05
+  },
+  {
+   "text": " ",
+   "start": 3.76,
+   "end": 3.8,
+   "type": "spacing",
+   "logprob": -0.012403375469148159
+  },
+  {
+   "text": "काले",
+   "start": 3.8,
+   "end": 4.08,
+   "type": "word",
+   "logprob": -0.012403375469148159
+  },
+  {
+   "text": " ",
+   "start": 4.08,
+   "end": 4.14,
+   "type": "spacing",
+   "logprob": -0.00030489088385365903
+  },
+  {
+   "text": "boxes.",
+   "start": 4.14,
+   "end": 4.66,
+   "type": "word",
+   "logprob": -0.00027416129159973934
+  }
+ ],
+ "transcription_id": "XhshZbXJkKudac6lFQK4",
+ "audio_duration_secs": 5.2
+}

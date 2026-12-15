@@ -1,0 +1,102 @@
+{
+ "text": "Students type the name you ask them to use, and they're in. When everyone has joined, select Start game.",
+ "voice": "en-IN-PrabhatNeural",
+ "dur": 8.52,
+ "words": [
+  {
+   "text": "Students",
+   "start": 0.098,
+   "end": 0.591
+  },
+  {
+   "text": "type",
+   "start": 0.591,
+   "end": 0.891
+  },
+  {
+   "text": "the",
+   "start": 0.891,
+   "end": 1.012
+  },
+  {
+   "text": "name",
+   "start": 1.012,
+   "end": 1.336
+  },
+  {
+   "text": "you",
+   "start": 1.336,
+   "end": 1.492
+  },
+  {
+   "text": "ask",
+   "start": 1.552,
+   "end": 1.841
+  },
+  {
+   "text": "them",
+   "start": 1.841,
+   "end": 2.153
+  },
+  {
+   "text": "to",
+   "start": 2.153,
+   "end": 2.249
+  },
+  {
+   "text": "use",
+   "start": 2.249,
+   "end": 2.646
+  },
+  {
+   "text": "and",
+   "start": 2.85,
+   "end": 3.043
+  },
+  {
+   "text": "they're",
+   "start": 3.043,
+   "end": 3.367
+  },
+  {
+   "text": "in",
+   "start": 3.415,
+   "end": 3.656
+  },
+  {
+   "text": "When",
+   "start": 4.507,
+   "end": 4.76
+  },
+  {
+   "text": "everyone",
+   "start": 4.844,
+   "end": 5.457
+  },
+  {
+   "text": "has",
+   "start": 5.457,
+   "end": 5.757
+  },
+  {
+   "text": "joined",
+   "start": 5.757,
+   "end": 6.166
+  },
+  {
+   "text": "select",
+   "start": 6.382,
+   "end": 6.851
+  },
+  {
+   "text": "Start",
+   "start": 6.851,
+   "end": 7.26
+  },
+  {
+   "text": "game",
+   "start": 7.272,
+   "end": 7.692
+  }
+ ]
+}

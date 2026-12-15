@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Spark is now on Claude</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<style>
+  @font-face { font-family: "SS"; src: url("assets/fonts/SourceSans3.ttf") format("truetype"); font-weight: 200 900; }
+  @font-face { font-family: "IS"; src: url("assets/fonts/InstrumentSerif-Regular.ttf") format("truetype"); }
+  @font-face { font-family: "IS"; src: url("assets/fonts/InstrumentSerif-Italic.ttf") format("truetype"); font-style: italic; }
+  :root { --cream:#fff8e8; --paper:#fffdf6; --ink:#201c31; --muted:#565064; --blue:#234fc9; --sky:#86abff; --green:#67dcaa; --yellow:#ffd64d; --coral:#ff8884; --navy:#161a30; --n3:#2a3352; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:var(--blue); }
+  #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"SS", sans-serif; color:var(--ink); }
+  #gl { position:absolute; left:0; top:0; width:1080px; height:1920px; z-index:1; }
+  #vig { position:absolute; inset:0; z-index:2; background:radial-gradient(ellipse 80% 60% at 50% 45%, rgba(255,255,255,0) 55%, rgba(8,16,60,.38) 100%); }
+  #ov { position:absolute; inset:0; z-index:5; }
+  .row { position:absolute; left:0; width:1080px; text-align:center; white-space:nowrap; }
+  .row > * { display:inline-block; }
+  .sticker { background:var(--yellow); border:6px solid var(--ink); box-shadow:12px 12px 0 var(--ink); border-radius:28px; padding:4px 44px 14px; font-weight:900; font-size:150px; letter-spacing:-.03em; line-height:1.05; }
+  .pill { border:5px solid var(--ink); box-shadow:8px 8px 0 var(--ink); border-radius:60px; padding:10px 40px 14px; font-weight:900; font-size:64px; letter-spacing:.02em; }
+  .big { font-weight:900; color:#fff; letter-spacing:-.025em; text-shadow:6px 6px 0 var(--ink); }
+  .w { display:inline-block; margin:0 .12em; }
+  .serif { font-family:"IS", serif; font-style:italic; font-weight:400; letter-spacing:-.02em; }
+  #hl2 .serif { font-size:250px; line-height:1; color:var(--cream); text-shadow:9px 9px 0 var(--ink); font-style:normal; vertical-align:middle; }
+  #hl2 .cl { width:200px; height:200px; vertical-align:middle; margin-right:30px; filter:drop-shadow(8px 8px 0 #201c31); }
+  #rays { position:absolute; left:-10px; top:-90px; width:1100px; height:1100px; }
+  #rays svg { width:1100px; height:1100px; }
+  .fs { position:absolute; left:792px; top:-46px; background:var(--green); border:5px solid var(--ink); box-shadow:6px 6px 0 var(--ink); border-radius:22px; padding:2px 22px 8px; font-weight:900; font-size:56px; }
+  .cm { width:42px; height:42px; vertical-align:-10px; margin-right:12px; }
+  .dot { display:inline-block; width:.62em; height:.62em; border-radius:50%; background:var(--ink); vertical-align:.06em; margin-right:.3em; }
+
+  /* step header */
+  .hdr { position:absolute; left:226px; top:262px; white-space:nowrap; }
+  .hdr .k { font-weight:900; font-size:44px; letter-spacing:.16em; color:var(--yellow); }
+  .hdr .t { font-weight:900; font-size:82px; letter-spacing:-.025em; line-height:1; color:#fff; text-shadow:5px 5px 0 var(--ink); margin-top:4px; }
+
+  /* cards: flat product UI */
+  .card { position:absolute; left:80px; top:450px; width:920px; border-radius:44px; background:var(--paper); border:5px solid var(--ink); box-shadow:16px 16px 0 var(--ink); padding:40px 44px 44px; }
+  .crumb { font-size:32px; font-weight:600; color:var(--muted); }
+  .h { font-size:58px; font-weight:900; letter-spacing:-.02em; margin:4px 0 26px; }
+  .search { height:104px; border-radius:24px; background:var(--cream); border:3px solid #85765c; display:flex; align-items:center; gap:22px; padding:0 30px; font-size:46px; font-weight:700; }
+  .caret { display:inline-block; width:4px; height:52px; background:var(--blue); margin-left:2px; }
+  .res { margin-top:28px; border-radius:30px; border:3px solid var(--ink); background:#fff; padding:26px; display:flex; align-items:center; gap:24px; }
+  .logo { flex:none; width:104px; height:104px; border-radius:26px; background:var(--blue); border:3px solid var(--ink); position:relative; color:#fff; font-weight:900; font-size:70px; display:grid; place-items:center; line-height:1; }
+  .logo i { position:absolute; right:14px; bottom:16px; width:18px; height:18px; border-radius:50%; background:var(--yellow); }
+  .res .nm { font-size:44px; font-weight:900; letter-spacing:-.015em; line-height:1.05; }
+  .res .by { font-size:28px; font-weight:700; color:var(--blue); margin-top:2px; }
+  .res .ds { font-size:28px; font-weight:500; color:var(--muted); line-height:1.25; margin-top:8px; white-space:normal; }
+  .btn { flex:none; width:226px; height:86px; border-radius:22px; background:var(--blue); color:#fff; font-weight:900; font-size:38px; display:grid; place-items:center; border:3px solid var(--ink); position:relative; overflow:hidden; }
+  .btn .on { position:absolute; inset:0; background:var(--green); color:var(--ink); display:flex; align-items:center; justify-content:center; gap:10px; opacity:0; }
+  .skel { margin-top:22px; height:92px; border-radius:26px; background:#f1ead8; display:flex; align-items:center; gap:22px; padding:0 22px; }
+  .skel b { width:60px; height:60px; border-radius:16px; background:#e2d8bf; } .skel s { height:22px; border-radius:11px; background:#e2d8bf; }
+
+  .chatTop { display:flex; justify-content:space-between; align-items:center; margin-bottom:26px; }
+  .chatTop .mini { font-size:40px; font-weight:900; }
+  .tool { font-size:28px; font-weight:800; padding:10px 22px; border-radius:40px; background:#e7f8ef; border:3px solid #2e9e6f; color:#1b6b4a; display:flex; align-items:center; gap:10px; }
+  .tool i { width:16px; height:16px; border-radius:50%; background:#2e9e6f; }
+  .pdf { display:flex; align-items:center; gap:22px; width:600px; padding:20px 24px; border-radius:26px; background:#fff; border:3px solid var(--ink); box-shadow:7px 7px 0 var(--ink); }
+  .pdf .ic { width:84px; height:100px; border-radius:14px; background:#e5484d; border:3px solid var(--ink); color:#fff; font-weight:900; font-size:28px; display:grid; place-items:end center; padding-bottom:12px; }
+  .pdf .fn { font-size:34px; font-weight:800; line-height:1.1; } .pdf .pg { font-size:27px; font-weight:600; color:var(--muted); margin-top:4px; }
+  .ub { margin:22px 0 0 auto; width:max-content; max-width:760px; background:var(--blue); color:#fff; font-size:42px; font-weight:700; padding:20px 32px; border-radius:34px 34px 10px 34px; border:3px solid var(--ink); min-height:94px; }
+  .reply { margin-top:24px; }
+  .rh { display:flex; align-items:center; gap:18px; font-size:44px; font-weight:900; }
+  .rh .logo { width:64px; height:64px; border-radius:18px; font-size:42px; } .rh .logo i { width:11px; height:11px; right:9px; bottom:10px; }
+  .chips { display:flex; gap:12px; margin:18px 0 18px; }
+  .chips span { font-size:29px; font-weight:800; padding:8px 18px; border-radius:30px; border:3px solid var(--ink); }
+  .qr { display:flex; align-items:center; gap:20px; height:84px; padding:0 24px; margin-top:12px; border-radius:20px; background:var(--cream); border:2px solid #d8ccae; border-left:12px solid; font-size:34px; font-weight:700; }
+  .qr b { font-weight:900; color:var(--muted); }
+
+  .lobby { margin-top:24px; border-radius:34px; background:var(--navy); border:4px solid var(--ink); padding:30px 36px 34px; color:#fbf8ed; }
+  .lb { font-size:27px; font-weight:800; letter-spacing:.14em; color:#9aa7d0; }
+  .pinL { font-size:34px; font-weight:700; margin-top:14px; }
+  .pin { font-size:150px; font-weight:900; letter-spacing:.03em; line-height:1; color:var(--yellow); margin-top:2px; }
+  .pin span { display:inline-block; }
+  .join { display:flex; align-items:center; gap:28px; margin-top:24px; }
+  #qrc { width:132px; height:132px; border-radius:14px; background:#fff; padding:10px; }
+  .join .a { font-size:30px; font-weight:600; color:#b9c4e6; } .join .u { font-size:38px; font-weight:900; } .join .n { font-size:28px; font-weight:800; color:var(--green); margin-top:4px; }
+  .pl { display:flex; align-items:center; justify-content:space-between; margin-top:26px; padding-top:22px; border-top:2px solid #3a4468; }
+  .pl .a { font-size:32px; font-weight:700; } .cnt { font-size:76px; font-weight:900; line-height:1; color:var(--green); }
+  .av { display:flex; flex-wrap:wrap; gap:12px; margin-top:16px; }
+  .av span { font-size:28px; font-weight:800; color:var(--ink); padding:8px 18px; border-radius:24px; }
+
+  /* end card */
+  #by .by { font-size:58px; font-weight:700; color:#fff; margin-right:24px; vertical-align:middle; }
+  #by .ep { display:inline-flex; vertical-align:middle; background:#0d0c2b; border-radius:26px; padding:18px 32px; border:4px solid var(--ink); box-shadow:7px 7px 0 var(--ink); }
+  #by img { height:86px; }
+  #nowon span { font-size:40px; font-weight:900; letter-spacing:.24em; color:var(--yellow); }
+  .cta { display:inline-flex !important; align-items:center; gap:26px; background:var(--yellow); border:6px solid var(--ink); box-shadow:12px 12px 0 var(--ink); border-radius:34px; padding:16px 50px 22px; font-weight:900; font-size:90px; letter-spacing:-.02em; }
+  .cta svg { width:84px; height:96px; }
+  .addc { font-size:30px; font-weight:800; padding:12px 22px; border-radius:18px; border:3px solid var(--ink); background:#fff; letter-spacing:0; }
+  .dlg { border-radius:30px; border:3px solid var(--ink); background:#fff; padding:26px 30px 30px; box-shadow:8px 8px 0 var(--ink); }
+  .dt { font-size:44px; font-weight:900; letter-spacing:-.015em; }
+  .fl { font-size:28px; font-weight:700; color:var(--muted); margin:18px 0 8px; }
+  .dlg .search { height:92px; font-size:40px; }
+  .brow { display:flex; justify-content:space-between; align-items:center; margin-top:26px; }
+  .bio { font-size:30px; font-weight:900; padding:10px 22px 12px; border-radius:30px; background:var(--yellow); border:3px solid var(--ink); }
+  .scr { padding:0; overflow:hidden; background:#1a1a1a; }
+  .bar { height:64px; background:#2b2b2b; display:flex; align-items:center; gap:12px; padding:0 22px; border-bottom:3px solid var(--ink); }
+  .bar i { width:18px; height:18px; border-radius:50%; background:#5a5a5a; }
+  .bar .url { margin-left:14px; flex:1; height:40px; border-radius:20px; background:#1a1a1a; color:#c9c9c9; font-size:24px; font-weight:600; display:flex; align-items:center; padding:0 20px; }
+  .rec { display:flex; align-items:center; gap:8px; color:#fff; font-size:22px; font-weight:800; letter-spacing:.1em; }
+  .rec b { width:16px; height:16px; border-radius:50%; background:#ff4d4d; }
+  .vp { position:relative; width:910px; height:791px; overflow:hidden; background:#1a1a1a; }
+  .pz { position:absolute; left:0; top:0; width:910px; height:791px; transform-origin:0 0; }
+  .pz img { position:absolute; opacity:0; }
+  .pz img.w { left:0; top:0; width:910px; }
+  .pz img.n { left:66px; top:0; width:781px; }
+  .pz img.j { left:50%; top:50%; transform:translate(-50%,-50%); }
+  .hl { position:absolute; border:5px solid var(--yellow); border-radius:14px; box-shadow:0 0 0 4px rgba(255,214,77,.25); opacity:0; }
+  #cursor { position:absolute; left:0; top:0; width:74px; height:92px; z-index:9; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="26.82" data-width="1080" data-height="1920" data-fps="30">
+  <canvas id="gl" class="clip" data-start="0" data-duration="26.82" data-track-index="0" width="1080" height="1920" data-layout-allow-overflow></canvas>
+  <div id="vig" class="clip" data-start="0" data-duration="26.82" data-track-index="1"></div>
+  <div id="ov" class="clip" data-start="0" data-duration="26.82" data-track-index="2" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <!-- hook -->
+    <div class="row" id="news" style="top:250px"><div class="sticker">BIG NEWS</div></div>
+    <div class="row" id="teach" style="top:500px"><div class="pill" style="background:var(--coral)">TEACHERS!</div></div>
+    <div class="row big" id="hl1" style="top:236px;font-size:100px"><span class="w">Spark</span><span class="w">is</span><span class="w">now</span><span class="w">on</span></div>
+    <div id="rays"><svg viewBox="-550 -550 1100 1100" id="raysvg"><defs><radialGradient id="rf"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".55" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="rm"><circle r="550" fill="url(#rf)"/></mask></defs><g mask="url(#rm)"><path d="M0 0 L549.0 -33.6 L549.0 33.6 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L539.0 109.7 L521.6 174.5 Z" fill="#86abff" opacity="0.22"/><path d="M0 0 L492.2 245.4 L458.6 303.6 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L411.9 364.4 L364.4 411.9 Z" fill="#86abff" opacity="0.22"/><path d="M0 0 L303.6 458.6 L245.4 492.2 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L174.5 521.6 L109.7 539.0 Z" fill="#86abff" opacity="0.22"/><path d="M0 0 L33.6 549.0 L-33.6 549.0 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L-109.7 539.0 L-174.5 521.6 Z" fill="#86abff" opacity="0.22"/><path d="M0 0 L-245.4 492.2 L-303.6 458.6 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L-364.4 411.9 L-411.9 364.4 Z" fill="#86abff" opacity="0.22"/><path d="M0 0 L-458.6 303.6 L-492.2 245.4 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L-521.6 174.5 L-539.0 109.7 Z" fill="#86abff" opacity="0.22"/><path d="M0 0 L-549.0 33.6 L-549.0 -33.6 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L-539.0 -109.7 L-521.6 -174.5 Z" fill="#86abff" opacity="0.22"/><path d="M0 0 L-492.2 -245.4 L-458.6 -303.6 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L-411.9 -364.4 L-364.4 -411.9 Z" fill="#86abff" opacity="0.22"/><path d="M0 0 L-303.6 -458.6 L-245.4 -492.2 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L-174.5 -521.6 L-109.7 -539.0 Z" fill="#86abff" opacity="0.22"/><path d="M0 0 L-33.6 -549.0 L33.6 -549.0 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L109.7 -539.0 L174.5 -521.6 Z" fill="#86abff" opacity="0.22"/><path d="M0 0 L245.4 -492.2 L303.6 -458.6 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L364.4 -411.9 L411.9 -364.4 Z" fill="#86abff" opacity="0.22"/><path d="M0 0 L458.6 -303.6 L492.2 -245.4 Z" fill="#ffd64d" opacity="0.38"/><path d="M0 0 L521.6 -174.5 L539.0 -109.7 Z" fill="#86abff" opacity="0.22"/></g></svg></div>
+    <div class="row" id="hl2" style="top:392px"><img class="cl" src="assets/claude-mark.png" alt="Claude"><span class="serif">Claude</span></div>
+    <div class="row" id="conn" style="top:1190px"><div class="pill" style="background:var(--green);font-size:52px"><span class="dot"></span>Connected</div></div>
+
+    <!-- 3 steps -->
+    <div class="row big" id="st1" style="top:300px;font-size:90px">Live quizzes in</div>
+    <div class="row" id="st2" style="top:410px"><div class="sticker" style="font-size:140px">3 simple steps</div></div>
+
+    <!-- step headers -->
+    <div class="hdr" id="h1"><div class="k">STEP 1</div><div class="t">Add Spark to Claude</div></div>
+    <div class="hdr" id="h2"><div class="k">STEP 2</div><div class="t">Ask for a quiz</div></div>
+    <div class="hdr" id="h3"><div class="k">STEP 3</div><div class="t">Say “host it”</div></div>
+
+    <!-- step 1: custom connector -->
+    <div class="card" id="c1">
+      <div class="crumb"><img class="cm" src="assets/claude-mark.png" alt="">Claude &nbsp;›&nbsp; Settings &nbsp;›&nbsp; Connectors</div>
+      <div class="h" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:22px">Connectors<span class="addc" id="addc">+ Add custom connector</span></div>
+      <div class="dlg" id="dlg">
+        <div class="dt">Add custom connector</div>
+        <div class="fl">Name</div>
+        <div class="search"><div><span id="q1"></span><span class="caret" id="car1"></span></div></div>
+        <div class="fl">Remote MCP server URL</div>
+        <div class="search" id="urlf" style="font-size:35px"><div><span id="q2"></span><span class="caret" id="car2"></span></div></div>
+        <div class="brow"><span class="bio" id="bio">Link in our bio</span>
+          <div class="btn" id="cbtn">Add<div class="on" id="con"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#201c31" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Added</div></div></div>
+      </div>
+    </div>
+
+    <!-- step 2: real screen capture, claude.ai -->
+    <div class="card scr" id="c2">
+      <div class="bar"><i></i><i></i><i></i><span class="url">claude.ai</span><span class="rec" id="rec2"><b></b>REC</span></div>
+      <div class="vp"><div class="pz" id="pz2">
+        <img class="n" id="f00" src="assets/rec/00_xb0cce.png" alt=""><img class="n" id="f01" src="assets/rec/01_jakk4s.png" alt=""><img class="n" id="f02" src="assets/rec/02_80fzm1.png" alt="">
+        <img class="n" id="f03" src="assets/rec/03_nr0znd.png" alt=""><img class="n" id="f04" src="assets/rec/04_iithwc.png" alt=""><img class="w" id="f06" src="assets/rec/06_98j0lx.png" alt="">
+      </div></div>
+    </div>
+
+    <!-- step 3: real screen capture, claude.ai then the Spark join page -->
+    <div class="card scr" id="c3" style="top:440px">
+      <div class="bar"><i></i><i></i><i></i><span class="url" id="url3">claude.ai</span><span class="rec" id="rec3"><b></b>REC</span></div>
+      <div class="vp" id="vp3"><div class="pz" id="pz3">
+        <img class="w" id="f08" src="assets/rec/08_mkqi9k.png" alt=""><img class="w" id="f09" src="assets/rec/09_of8xlj.png" alt="">
+        <div class="hl" id="hlpin" style="left:62px;top:243px;width:190px;height:48px"></div>
+        <img class="j" id="f10" src="assets/rec/10_skkc6i.png" alt="" style="width:760px"><img class="j" id="f11" src="assets/rec/11_gq8356.png" alt="" style="width:760px"><img class="j" id="f12" src="assets/rec/12_fq0a9x.png" alt="" style="width:800px">
+      </div></div>
+    </div>
+
+    <!-- free beat -->
+    <div class="row big" id="bp" style="top:340px;font-size:92px">And the best part?</div>
+    <div class="row" id="fr" style="top:470px"><div class="sticker" style="background:var(--green);font-size:200px;padding:0 54px 20px">IT'S FREE!</div></div>
+
+    <!-- end -->
+    <div class="row" id="by" style="top:722px"><span class="by">by</span><span class="ep"><img src="assets/edge-wordmark.png" alt="edge"></span></div>
+    <div class="row" id="nowon" style="top:870px"><span>NOW ON</span></div>
+    <div class="row" id="ctaR" style="top:1150px"><div class="cta" id="cta"><svg id="arr" viewBox="0 0 84 96"><path d="M42 6 L78 46 H56 V90 H28 V46 H6 Z" fill="#234fc9" stroke="#201c31" stroke-width="6" stroke-linejoin="round"/></svg>LINK IN BIO</div><div class="fs" id="fs">FREE</div></div>
+
+    <svg id="cursor" viewBox="0 0 74 92"><path d="M6 4 L6 74 L24 58 L37 86 L50 80 L37 53 L62 53 Z" fill="#fff" stroke="#201c31" stroke-width="6" stroke-linejoin="round"/></svg>
+  </div>
+</div>
+
+<script>
+const T = {"total": 26.82, "words": [{"line": 1, "w": "Big", "s": 0.174, "e": 0.37}, {"line": 1, "w": "news", "s": 0.424, "e": 0.674}, {"line": 1, "w": "teachers", "s": 0.745, "e": 1.156}, {"line": 1, "w": "Spark", "s": 1.388, "e": 1.691}, {"line": 1, "w": "is", "s": 1.727, "e": 1.852}, {"line": 1, "w": "now", "s": 1.906, "e": 2.066}, {"line": 1, "w": "on", "s": 2.138, "e": 2.334}, {"line": 1, "w": "Claude", "s": 2.745, "e": 3.263}, {"line": 2, "w": "Live", "s": 3.721, "e": 3.989}, {"line": 2, "w": "quizzes", "s": 4.061, "e": 4.436}, {"line": 2, "w": "in", "s": 4.668, "e": 4.829}, {"line": 2, "w": "three", "s": 4.882, "e": 5.114}, {"line": 2, "w": "simple", "s": 5.239, "e": 5.471}, {"line": 2, "w": "steps", "s": 5.579, "e": 5.864}, {"line": 3, "w": "Step", "s": 6.383, "e": 6.633}, {"line": 3, "w": "one", "s": 6.722, "e": 6.901}, {"line": 3, "w": "In", "s": 7.133, "e": 7.258}, {"line": 3, "w": "Claude", "s": 7.311, "e": 7.615}, {"line": 3, "w": "add", "s": 7.847, "e": 7.972}, {"line": 3, "w": "a", "s": 8.008, "e": 8.079}, {"line": 3, "w": "custom", "s": 8.133, "e": 8.436}, {"line": 3, "w": "connector", "s": 8.49, "e": 8.865}, {"line": 3, "w": "and", "s": 9.079, "e": 9.222}, {"line": 3, "w": "paste", "s": 9.276, "e": 9.508}, {"line": 3, "w": "the", "s": 9.561, "e": 9.633}, {"line": 3, "w": "Spark", "s": 9.704, "e": 9.954}, {"line": 3, "w": "link", "s": 10.008, "e": 10.186}, {"line": 4, "w": "Step", "s": 10.705, "e": 10.919}, {"line": 4, "w": "two", "s": 11.026, "e": 11.294}, {"line": 4, "w": "drop", "s": 11.526, "e": 11.723}, {"line": 4, "w": "your", "s": 11.759, "e": 11.901}, {"line": 4, "w": "notes", "s": 11.955, "e": 12.259}, {"line": 4, "w": "or", "s": 12.294, "e": 12.366}, {"line": 4, "w": "a", "s": 12.401, "e": 12.455}, {"line": 4, "w": "PDF", "s": 12.509, "e": 12.955}, {"line": 4, "w": "and", "s": 13.151, "e": 13.294}, {"line": 4, "w": "ask", "s": 13.419, "e": 13.651}, {"line": 4, "w": "for", "s": 13.705, "e": 13.776}, {"line": 4, "w": "a", "s": 13.812, "e": 13.884}, {"line": 4, "w": "quiz", "s": 13.955, "e": 14.294}, {"line": 5, "w": "Step", "s": 14.813, "e": 15.009}, {"line": 5, "w": "three", "s": 15.099, "e": 15.384}, {"line": 5, "w": "Say", "s": 15.616, "e": 15.813}, {"line": 5, "w": "Host", "s": 16.081, "e": 16.349}, {"line": 5, "w": "it", "s": 16.402, "e": 16.509}, {"line": 5, "w": "Share", "s": 16.741, "e": 16.902}, {"line": 5, "w": "the", "s": 16.956, "e": 17.027}, {"line": 5, "w": "PIN", "s": 17.081, "e": 17.331}, {"line": 5, "w": "and", "s": 17.563, "e": 17.652}, {"line": 5, "w": "your", "s": 17.688, "e": 17.813}, {"line": 5, "w": "class", "s": 17.866, "e": 18.259}, {"line": 5, "w": "plays", "s": 18.313, "e": 18.616}, {"line": 5, "w": "live", "s": 18.688, "e": 18.991}, {"line": 6, "w": "And", "s": 19.59, "e": 19.661}, {"line": 6, "w": "the", "s": 19.697, "e": 19.751}, {"line": 6, "w": "best", "s": 19.786, "e": 19.983}, {"line": 6, "w": "part", "s": 20.036, "e": 20.251}, {"line": 6, "w": "It's", "s": 20.483, "e": 20.733}, {"line": 6, "w": "free", "s": 20.822, "e": 21.233}, {"line": 6, "w": "Spark", "s": 21.697, "e": 21.965}, {"line": 6, "w": "by", "s": 22.019, "e": 22.179}, {"line": 6, "w": "Edge", "s": 22.269, "e": 22.536}, {"line": 6, "w": "now", "s": 22.769, "e": 22.929}, {"line": 6, "w": "on", "s": 22.983, "e": 23.108}, {"line": 6, "w": "Claude", "s": 23.161, "e": 23.483}, {"line": 6, "w": "The", "s": 23.715, "e": 23.769}, {"line": 6, "w": "link", "s": 23.822, "e": 24.019}, {"line": 6, "w": "is", "s": 24.054, "e": 24.126}, {"line": 6, "w": "in", "s": 24.161, "e": 24.197}, {"line": 6, "w": "the", "s": 24.233, "e": 24.286}, {"line": 6, "w": "bio", "s": 24.322, "e": 24.59}]};
+const W = (l, x, n = 0) => T.words.filter((o) => o.line === l && o.w.toLowerCase() === x.toLowerCase())[n];
+const K = {
+  teachers: W(1, "teachers").s, spark1: W(1, "Spark").s, is1: W(1, "is").s, now1: W(1, "now").s, on1: W(1, "on").s, claude1: W(1, "Claude").s,
+  live: W(2, "Live").s, three: W(2, "three").s, simple: W(2, "simple").s, steps: W(2, "steps").s,
+  s1: W(3, "Step").s, claude3: W(3, "Claude").s, add: W(3, "add").s, custom: W(3, "custom").s, connE: W(3, "connector").e, paste: W(3, "paste").s, spark3: W(3, "Spark").s, link3: W(3, "link").e,
+  s2: W(4, "Step").s, drop: W(4, "drop").s, pdf: W(4, "PDF").s, ask: W(4, "ask").s, quiz: W(4, "quiz").e,
+  s3: W(5, "Step").s, say: W(5, "say").s, host: W(5, "Host").s, share: W(5, "Share").s, pin: W(5, "pin").s, cls: W(5, "class").s, plays: W(5, "plays").s, live5: W(5, "live").e,
+  and6: W(6, "And").s, best: W(6, "best").s, free: W(6, "free").s, s6: W(6, "Spark").s, edge: W(6, "Edge").s, now6: W(6, "now").s, claude6: W(6, "Claude").s, link: W(6, "link").s, bio: W(6, "bio").e, END: T.total,
+};
+// derived beats
+K.hit = K.claude1 + 0.02;                 // Claude tile slams into Spark tile
+K.split = K.live - 0.12;                   // tiles fly apart
+K.b = [K.three - 0.06, K.simple - 0.02, K.steps - 0.02];   // number blocks land
+K.go = [K.s1, K.s2, K.s3];                 // each step's block spins in
+K.dock = K.go.map((t) => t + 0.62);        // and docks as the badge
+K.card = K.go.map((t) => t + 0.66);
+K.click0 = K.add + 0.28;                  // "+ Add custom connector" pressed
+K.click = K.link3 + 0.04;                  // Add pressed
+K.F2 = [["f00", K.card[1]], ["f01", K.pdf - 0.15], ["f02", K.ask - 0.5], ["f03", K.ask - 0.22], ["f04", K.ask + 0.06], ["f06", K.quiz - 0.2]];
+K.F3 = [["f08", K.card[2]], ["f09", K.host + 0.45], ["f10", K.pin + 0.42], ["f11", K.cls - 0.1], ["f12", K.plays]];
+K.endIn = K.s6 - 0.12;                     // letters tumble
+K.ctaIn = K.link - 0.1;
+K.out3 = K.and6 - 0.28;                   // step 3 leaves for the free beat
+
+// ---------------------------------------------------------------- overlay timeline (GSAP)
+const tl = gsap.timeline({ paused: true });
+const pop = (sel, at, d = 0.5, { rotTo = 0, ...from } = {}) => tl.fromTo(sel, { opacity: 0, scale: 0.55, y: 40, ...from }, { opacity: 1, scale: 1, y: 0, rotation: rotTo, duration: d, ease: "back.out(2.2)" }, at);
+const out = (sel, at, d = 0.24) => tl.to(sel, { opacity: 0, scale: 0.86, y: -30, duration: d, ease: "power2.in" }, at);
+gsap.set("#news .sticker", { rotation: -4 });
+tl.fromTo("#news .sticker", { scale: 1.18 }, { scale: 1, duration: 0.45, ease: "back.out(3)" }, 0);
+tl.fromTo("#news .sticker", { rotation: -9 }, { rotation: -4, duration: 0.5, ease: "back.out(3)" }, 0);
+pop("#teach .pill", K.teachers - 0.05, 0.42, { rotation: 6, rotTo: 3 });
+out("#news, #teach", K.spark1 - 0.14, 0.2);
+["#hl1 .w:nth-child(1)", "#hl1 .w:nth-child(2)", "#hl1 .w:nth-child(3)", "#hl1 .w:nth-child(4)"].forEach((s, i) => pop(s, [K.spark1, K.is1, K.now1, K.on1][i] - 0.05, 0.36));
+tl.fromTo("#hl2 .serif", { opacity: 0, scale: 2.6, rotation: -8 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.42, ease: "expo.out" }, K.claude1 - 0.04);
+tl.fromTo("#hl2 .cl", { scale: 0, rotation: -200 }, { scale: 1, rotation: -6, duration: 0.55, ease: "back.out(2.4)" }, K.claude1 - 0.08);
+tl.fromTo("#rays", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.5, ease: "expo.out" }, K.claude1 - 0.04);
+tl.to("#rays", { opacity: 0, duration: 0.3 }, K.split - 0.1);
+pop("#conn .pill", K.hit + 0.2, 0.45);
+out("#hl1, #hl2, #conn", K.split - 0.05, 0.22);
+pop("#st1", K.live - 0.05, 0.4);
+tl.fromTo("#st2 .sticker", { opacity: 0, scale: 0.3, rotation: 10 }, { opacity: 1, scale: 1, rotation: 2, duration: 0.5, ease: "back.out(2.4)" }, K.three - 0.08);
+out("#st1, #st2", K.s1 - 0.25, 0.22);
+// steps
+[1, 2, 3].forEach((n, i) => {
+  tl.fromTo(`#h${n} .k`, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, K.dock[i] - 0.1);
+  tl.fromTo(`#h${n} .t`, { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, K.dock[i] - 0.04);
+  tl.fromTo(`#c${n}`, { opacity: 0, y: 900, rotation: 6 }, { opacity: 1, y: 0, rotation: 0, duration: 0.6, ease: "expo.out" }, K.card[i]);
+  const end = i < 2 ? K.go[i + 1] - 0.16 : K.out3;
+  tl.to(`#h${n}`, { opacity: 0, x: -80, duration: 0.25, ease: "power2.in" }, end);
+  tl.to(`#c${n}`, { opacity: 0, x: -1100, rotation: -8, duration: 0.38, ease: "power3.in" }, end);
+});
+// step 1 details
+tl.fromTo("#addc", { scale: 1 }, { scale: 1.12, duration: 0.16, yoyo: true, repeat: 1, ease: "power2.out" }, K.add - 0.05);
+tl.fromTo("#dlg", { opacity: 0, scale: 0.6, y: 60 }, { opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(2)" }, K.click0 + 0.08);
+tl.fromTo("#urlf", { backgroundColor: "#fff8e8" }, { backgroundColor: "#ffe9a8", duration: 0.12, yoyo: true, repeat: 1 }, K.paste + 0.02);
+tl.fromTo("#bio", { opacity: 0, scale: 0.4, rotation: -10 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.4, ease: "back.out(3)" }, K.spark3 - 0.08);
+tl.fromTo("#con", { opacity: 0 }, { opacity: 1, duration: 0.12 }, K.click + 0.08);
+tl.fromTo("#cbtn", { scale: 1 }, { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, K.click);
+pop("#bp", K.best - 0.12, 0.4);
+tl.fromTo("#fr .sticker", { opacity: 0, scale: 3, rotation: -20 }, { opacity: 1, scale: 1, rotation: -4, duration: 0.42, ease: "expo.out" }, K.free - 0.08);
+tl.to("#fr .sticker", { scale: 1.08, duration: 0.14, yoyo: true, repeat: 1 }, K.free + 0.36);
+out("#bp, #fr", K.s6 - 0.2, 0.22);
+tl.fromTo("#fs", { opacity: 0, scale: 0, rotation: -40 }, { opacity: 1, scale: 1, rotation: 12, duration: 0.45, ease: "back.out(3)" }, K.ctaIn + 0.35);
+// end card
+tl.fromTo("#by", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)" }, K.edge - 0.12);
+tl.fromTo("#nowon span", { opacity: 0, scaleX: 1.8 }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "power3.out" }, K.now6 - 0.1);
+tl.fromTo("#cta", { opacity: 0, scale: 0.2, rotation: -12 }, { opacity: 1, scale: 1, rotation: -2, duration: 0.55, ease: "back.out(2.6)" }, K.ctaIn);
+tl.to("#cta", { scale: 1.06, duration: 0.18, yoyo: true, repeat: 1, ease: "power2.out" }, K.bio - 0.12);
+tl.to({}, { duration: 0.01 }, K.END - 0.01);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+
+// ---------------------------------------------------------------- helpers
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, k) => a + (b - a) * k;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eOut = (x) => 1 - Math.pow(1 - x, 4), eIn = (x) => x * x * x, eIO = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+const eBack = (x) => { const c = 2.2; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const eBounce = (x) => { const n = 7.5625, d = 2.75; if (x < 1 / d) return n * x * x; if (x < 2 / d) return n * (x -= 1.5 / d) * x + 0.75; if (x < 2.5 / d) return n * (x -= 2.25 / d) * x + 0.9375; return n * (x -= 2.625 / d) * x + 0.984375; };
+const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const PX = 152.2;                                     // px per world unit on the z=0 plane
+const wx = (px) => (px - 540) / PX, wy = (py) => (960 - py) / PX;
+
+// ---------------------------------------------------------------- 3D world
+THREE.ColorManagement.legacyMode = false;
+const canvas = document.getElementById("gl");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(1080, 1920, false);
+renderer.outputEncoding = THREE.sRGBEncoding; renderer.toneMapping = THREE.NoToneMapping;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color("#234fc9");
+scene.fog = new THREE.Fog("#234fc9", 22, 44);
+const camera = new THREE.PerspectiveCamera(35, 1080 / 1920, 0.1, 120);
+scene.add(new THREE.HemisphereLight("#ffffff", "#2a3a8a", 0.85));
+const key = new THREE.DirectionalLight("#fff1d6", 1.5); key.position.set(-6, 8, 12); scene.add(key);
+const rim = new THREE.DirectionalLight("#a8c4ff", 1.0); rim.position.set(8, 4, -8); scene.add(rim);
+const fill = new THREE.DirectionalLight("#ffffff", 0.35); fill.position.set(4, -6, 8); scene.add(fill);
+
+function tex(w, h, draw) {
+  const c = document.createElement("canvas"); c.width = w; c.height = h; const g = c.getContext("2d"); draw(g, w, h);
+  const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 8; return t;
+}
+function rr(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+function slabGeo(w, h, d, r) {
+  const s = new THREE.Shape(), x = -w / 2, y = -h / 2;
+  s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.quadraticCurveTo(x + w, y, x + w, y + r); s.lineTo(x + w, y + h - r); s.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  s.lineTo(x + r, y + h); s.quadraticCurveTo(x, y + h, x, y + h - r); s.lineTo(x, y + r); s.quadraticCurveTo(x, y, x + r, y);
+  const g = new THREE.ExtrudeGeometry(s, { depth: d, bevelEnabled: true, bevelThickness: 0.09, bevelSize: 0.09, bevelSegments: 5, curveSegments: 10 });
+  g.translate(0, 0, -d / 2); return g;
+}
+// a toy slab: lit coloured body + an unlit printed face (keeps brand colours exact; shaded by hand in renderAt)
+function slab(w, h, d, r, body, draw, res = 300) {
+  const grp = new THREE.Group();
+  const m = new THREE.Mesh(slabGeo(w, h, d, r), new THREE.MeshStandardMaterial({ color: body, roughness: 0.48, metalness: 0 }));
+  const face = new THREE.Mesh(new THREE.PlaneGeometry(w + 0.16, h + 0.16), new THREE.MeshBasicMaterial({ map: tex(Math.round((w + 0.16) * res), Math.round((h + 0.16) * res), draw), transparent: true }));
+  face.position.z = d / 2 + 0.095; grp.add(m, face); grp.userData.face = face; scene.add(grp); return grp;
+}
+const DOTC = ["#3972f4", "#16845a", "#b66f00", "#df534e", "#3972f4"];
+const C4 = ["#86abff", "#67dcaa", "#ffd64d", "#ff8884"];
+let sparkT, claudeT, nums = [], letters = [], claudeEnd, conf, shapes = [], flash, link;
+
+function build() {
+  // Spark tile: cream face, ink body (the brand's hard ink shadow, in 3D)
+  sparkT = slab(2.9, 1.9, 0.5, 0.36, "#201c31", (g, w, h) => {
+    g.fillStyle = "#fff8e8"; rr(g, 0, 0, w, h, 0.42 * 300); g.fill();
+    g.fillStyle = "#201c31"; g.font = "800 190px SS"; g.textBaseline = "alphabetic";
+    const letters = "SPARK"; let x = 62; const y = h * 0.56;
+    for (let i = 0; i < 5; i++) { g.fillStyle = "#201c31"; g.fillText(letters[i], x, y); x += g.measureText(letters[i]).width + 2; g.fillStyle = DOTC[i]; g.beginPath(); g.arc(x + 15, y - 16, 17, 0, 7); g.fill(); x += 40; }
+    g.fillStyle = "#565064"; g.font = "700 64px SS"; g.fillText("Classroom", 70, h * 0.82);
+    for (let i = 0; i < 4; i++) { g.fillStyle = C4[i]; g.fillRect(70 + i * 120, h * 0.88, 110, 18); }
+  });
+  // Claude tile: ink face, cream body
+  claudeT = slab(2.9, 1.9, 0.5, 0.36, "#fff8e8", (g, w, h) => {
+    g.fillStyle = "#201c31"; rr(g, 0, 0, w, h, 0.42 * 300); g.fill();
+    const L = 250; g.drawImage(CLOGO, 64, (h - L) / 2, L, L);
+    g.fillStyle = "#fff8e8"; g.font = "196px IS"; g.textAlign = "left"; g.textBaseline = "middle"; g.fillText("Claude", 64 + L + 30, h * 0.53);
+  });
+  // number blocks
+  [1, 2, 3].forEach((n, i) => nums.push(slab(1.6, 1.6, 1.2, 0.3, C4[i], (g, w, h) => {
+    g.fillStyle = "#fff8e8"; rr(g, 0, 0, w, h, 0.36 * 300); g.fill();
+    g.fillStyle = "#201c31"; g.font = "900 420px SS"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(String(n), w / 2, h * 0.53);
+  })));
+  // S.P.A.R.K. letter blocks
+  [..."SPARK"].forEach((c, i) => letters.push(slab(1.04, 1.04, 0.9, 0.2, C4[[0, 1, 2, 3, 0][i]], (g, w, h) => {
+    g.fillStyle = "#fff8e8"; rr(g, 0, 0, w, h, 0.26 * 300); g.fill();
+    g.fillStyle = "#201c31"; g.font = "900 250px SS"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(c, w / 2 - 14, h * 0.54);
+    g.fillStyle = DOTC[i]; g.beginPath(); g.arc(w * 0.8, h * 0.72, 22, 0, 7); g.fill();
+  })));
+  // glowing link bar between the two tiles
+  link = new THREE.Mesh(new THREE.CapsuleGeometry ? new THREE.CapsuleGeometry(0.16, 0.5, 6, 16) : new THREE.CylinderGeometry(0.16, 0.16, 0.8, 16), new THREE.MeshStandardMaterial({ color: "#67dcaa", emissive: "#67dcaa", emissiveIntensity: 0.6, roughness: 0.3 }));
+  link.rotation.z = Math.PI / 2; scene.add(link);
+  // flash sprite
+  flash = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex(256, 256, (g) => { const r = g.createRadialGradient(128, 128, 0, 128, 128, 128); r.addColorStop(0, "rgba(255,255,240,1)"); r.addColorStop(0.35, "rgba(255,230,140,.55)"); r.addColorStop(1, "rgba(255,214,77,0)"); g.fillStyle = r; g.fillRect(0, 0, 256, 256); }), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+  scene.add(flash);
+  // confetti: three bursts, simulated analytically
+  const NC = 330; conf = new THREE.InstancedMesh(new THREE.PlaneGeometry(0.13, 0.24), new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, roughness: 0.6 }), NC);
+  conf.userData.p = [];
+  for (let i = 0; i < NC; i++) {
+    const b = i < 110 ? 0 : i < 170 ? 1 : i < 260 ? 2 : 3, a = rnd(i) * Math.PI * 2, sp = 4 + rnd(i + 7) * 7;
+    const p = { b, vx: Math.cos(a) * sp * (b === 2 ? 0.25 : 1), vy: Math.sin(a) * sp * (b === 2 ? 0.1 : 1) + (b === 2 ? -1.5 : 3), vz: (rnd(i + 3) - 0.3) * 6, ox: b === 2 ? (rnd(i + 11) - 0.5) * 8 : 0, wr: [rnd(i + 1) * 9 - 4.5, rnd(i + 2) * 9 - 4.5, rnd(i + 5) * 9 - 4.5], dl: b === 2 ? rnd(i + 13) * 1.6 : rnd(i + 13) * 0.06 };
+    conf.userData.p.push(p); conf.setColorAt(i, new THREE.Color(C4[i % 4]));
+  }
+  scene.add(conf);
+  // floating toys in the background, in the four classroom colours
+  const geos = [new THREE.SphereGeometry(0.42, 32, 20), new THREE.TorusGeometry(0.4, 0.16, 18, 40), slabGeo(0.7, 0.7, 0.5, 0.14), new THREE.CylinderGeometry(0.3, 0.3, 0.7, 28)];
+  for (let i = 0; i < 46; i++) {
+    const m = new THREE.Mesh(geos[i % 4], new THREE.MeshStandardMaterial({ color: i % 9 === 0 ? "#fff8e8" : C4[(i * 3) % 4], roughness: 0.42 }));
+    const side = i % 2 ? 1 : -1;
+    m.userData = { x: side * (2.2 + rnd(i) * 5), y: (rnd(i + 20) - 0.5) * 34, z: -4 - rnd(i + 40) * 13, s: 0.6 + rnd(i + 60) * 0.9, ph: rnd(i + 80) * 6.28, r: [rnd(i + 90) - 0.5, rnd(i + 99) - 0.5] };
+    scene.add(m); shapes.push(m);
+  }
+}
+
+const tmpV = new THREE.Vector3(), tmpQ = new THREE.Quaternion(), tmpN = new THREE.Vector3();
+function shade(grp) { grp.updateMatrixWorld(); tmpN.set(0, 0, 1).applyQuaternion(grp.getWorldQuaternion(tmpQ)); const k = clamp(0.62 + 0.38 * Math.max(0, tmpN.z * 0.8 + tmpN.y * 0.15 - tmpN.x * 0.2)); grp.userData.face.material.color.setScalar(k); }
+function place(g, x, y, z, s, rx, ry, rz) { g.position.set(x, y, z); g.scale.setScalar(Math.max(1e-4, s)); g.rotation.set(rx, ry, rz); g.visible = s > 0.002; }
+
+function renderAt(t) {
+  // ---- camera: slow drift + shakes on impacts
+  let sx = 0, sy = 0;
+  [[K.hit, 0.22], [K.free, 0.16], [K.b[2] + 0.38, 0.08], [K.endIn + 0.75, 0.1], [K.ctaIn + 0.25, 0.07]].forEach(([a, amp]) => { const d = t - a; if (d > 0 && d < 0.6) { const e = amp * Math.exp(-d * 9); sx += e * Math.sin(d * 70); sy += e * Math.cos(d * 55); } });
+  const push = mix(0, -2.2, eOut(seg(t, 0, 2.2))) + mix(0, 2.2, eIO(seg(t, K.split - 0.1, K.split + 0.5)));   // push-in on the hook
+  camera.position.set(0.08 * Math.sin(t * 0.45) + sx, 0.06 * Math.cos(t * 0.38) + sy, 20 + push);
+  camera.lookAt(sx * 0.5, sy * 0.5, 0);
+
+  // ---- hook: Spark tile alone, then Claude slams in
+  const a1 = eOut(seg(t, K.spark1 - 0.1, K.hit));
+  const spl = eIn(seg(t, K.split, K.split + 0.5));
+  const knock = Math.exp(-Math.max(0, t - K.hit) * 7) * (t > K.hit ? 1 : 0);
+  const fl = 0.08 * Math.sin(t * 2.1);
+  place(sparkT, mix(0, -1.36, a1) - knock * 0.25 - spl * 7, 0.05 + fl + spl * 1.5, mix(-1.2, 0, eOut(seg(t, 0, 0.9))) + spl * 2, mix(1.25, 0.86, a1),
+        0.12 * Math.sin(t * 1.3) - spl * 0.6, mix(mix(-0.55, 0.12, eOut(seg(t, 0, 1.1))), 0.26, a1) - spl * 1.2, mix(0.04, -0.03, a1) + knock * 0.08 + spl * 0.5);
+  const cin = seg(t, K.hit - 0.3, K.hit), cIn = cin * cin;
+  place(claudeT, mix(8, 1.36, cIn) + knock * 0.35 + spl * 7, -0.05 - fl + spl * 1.2, mix(3, 0, cIn) + spl * 2, t < K.hit - 0.3 ? 0 : 0.86,
+        -0.1 * Math.sin(t * 1.2) + spl * 0.6, mix(-1.4, -0.26, cIn) + spl * 1.2, mix(-0.4, 0.03, cIn) - knock * 0.1 - spl * 0.5);
+  // back at the end: small, under the letters
+  if (t > K.now6 - 0.4) {
+    const e = eBack(seg(t, K.now6 - 0.4, K.now6 + 0.15));
+    place(claudeT, 0, mix(-11, wy(1040), e) + 0.05 * Math.sin(t * 2), 0, 0.62, -0.08 + 0.05 * Math.sin(t * 1.7), mix(2.5, 0.1 * Math.sin(t * 1.3), e), 0);
+  }
+  const lk = t > K.hit && t < K.split + 0.5 ? eBack(seg(t, K.hit, K.hit + 0.25)) * (1 - spl) : 0;
+  link.visible = lk > 0.01; link.scale.set(lk, lk, lk); link.position.set(0, 0, 0.1); link.material.emissiveIntensity = 0.5 + 0.4 * Math.sin(t * 9);
+  // flash
+  const fb = Math.max(t > K.hit ? Math.exp(-(t - K.hit) * 6) : 0, t > K.endIn + 0.75 ? 0.5 * Math.exp(-(t - K.endIn - 0.75) * 6) : 0);
+  flash.visible = fb > 0.01; flash.material.opacity = fb; flash.scale.setScalar(2 + 7 * (1 - fb)); flash.material.opacity = fb * 0.75; flash.position.set(0, t > K.endIn ? wy(610) : 0, 1);
+
+  // ---- number blocks: drop in on "three / simple / steps", then each spins up big and docks as the step badge
+  nums.forEach((g, i) => {
+    const land = K.b[i], go = K.go[i], dock = K.dock[i], leave = i < 2 ? K.go[i + 1] - 0.16 : K.out3;
+    let x = (i - 1) * 2.1, y = wy(1000), z = 0, s = 1, rx = 0, ry = 0.2 * Math.sin(t * 1.4 + i), rz = 0;
+    if (t < land - 0.42) s = 0;
+    else if (t < go - 0.25) {
+      const d = seg(t, land - 0.42, land); y = mix(10, wy(1000), eBounce(d)); rz = mix(0.8 * (i - 1) + 0.3, 0, eOut(d)); rx = mix(-1.2, 0, eOut(d));
+      // others leave when their turn is not now
+      if (i > 0 || t > K.s1 - 0.3) { const fall = eIn(seg(t, K.s1 - 0.3, K.s1 + 0.15)); if (i > 0) { y -= fall * 14; rx -= fall * 2; } }
+    } else if (t < leave) {
+      const sp = seg(t, go - 0.25, dock), dk = eIO(seg(t, dock - 0.05, dock + 0.4));
+      const bigX = 0, bigY = 0.5, bigS = 1.9;
+      x = mix(i === 0 ? 0 * 2.1 : bigX, wx(132), dk); y = mix(i === 0 ? mix(wy(1000), bigY, eOut(seg(t, go - 0.25, go + 0.2))) : mix(-10, bigY, eOut(seg(t, go - 0.25, go + 0.15))), wy(330), dk);
+      if (i === 0) x = mix(mix(-2.1, bigX, eOut(seg(t, go - 0.25, go + 0.2))), wx(132), dk);
+      s = mix(mix(1, bigS, eOut(sp)), 0.58, dk); z = mix(2.5 * Math.sin(Math.PI * clamp(sp)), 0, dk);
+      ry = (1 - eOut(sp)) * Math.PI * 2 + 0.12 * Math.sin(t * 1.6) * dk; rx = 0.08 * Math.sin(t * 1.1) * dk; rz = 0;
+    } else {
+      const d = eIn(seg(t, leave, leave + 0.35)); x = wx(132) - d * 2; y = wy(330) + d * 1; s = 0.58 * (1 - d); ry = d * 4;
+    }
+    if (t >= go - 0.25 && i > 0 && t < go - 0.25 + 1e-6) s = 0;
+    place(g, x, y, z, s, rx, ry, rz);
+  });
+  // hide blocks 2,3 between leaving the row and their own turn
+  [1, 2].forEach((i) => { if (t > K.s1 + 0.15 && t < K.go[i] - 0.25) nums[i].visible = false; });
+
+  // ---- S.P.A.R.K. letters tumble in, then breathe
+  letters.forEach((g, i) => {
+    const a = K.endIn + i * 0.09, d = seg(t, a, a + 0.62);
+    if (t < a) { g.visible = false; return; }
+    const x = (i - 2) * 1.2, y = mix(9, wy(610), eBounce(d)) + (d >= 1 ? 0.06 * Math.sin((t - a) * 2.4 + i) : 0);
+    place(g, x, y, 0, 1.02, mix(-3.2, 0, eOut(d)) + 0.06 * Math.sin(t * 1.5 + i), mix(1.5 * (i % 2 ? 1 : -1), 0.08 * Math.sin(t * 1.2 + i * 0.8), eOut(d)), mix(0.6 * (i - 2), 0, eOut(d)));
+  });
+
+  // ---- confetti
+  const P = conf.userData.p, M = new THREE.Matrix4(), E = new THREE.Euler(), S1 = new THREE.Vector3(1, 1, 1), S0 = new THREE.Vector3(0, 0, 0);
+  const T0 = [K.hit, K.endIn + 0.75, K.ctaIn + 0.1, K.free - 0.02], O = [[0, 0, 0.6], [0, wy(610), 0.6], [0, 8.5, 0], [0, wy(590), 1]];
+  for (let i = 0; i < P.length; i++) {
+    const p = P[i], dt = t - T0[p.b] - p.dl;
+    if (dt < 0 || dt > 3.2) { M.compose(tmpV.set(0, 0, -50), tmpQ.identity(), S0); conf.setMatrixAt(i, M); continue; }
+    const k = 1.8, f = (1 - Math.exp(-k * dt)) / k;
+    tmpV.set(O[p.b][0] + p.ox + p.vx * f + 0.3 * Math.sin(dt * 3 + i), O[p.b][1] + p.vy * f - 3.2 * dt * dt * 0.5 - (p.b === 2 ? 1.2 * dt : 0), O[p.b][2] + p.vz * f);
+    E.set(p.wr[0] * dt, p.wr[1] * dt, p.wr[2] * dt); tmpQ.setFromEuler(E);
+    M.compose(tmpV, tmpQ, dt > 2.6 ? S1.clone().multiplyScalar(1 - (dt - 2.6) / 0.6) : S1); conf.setMatrixAt(i, M);
+  }
+  conf.instanceMatrix.needsUpdate = true;
+
+  // ---- background toys: drift, and the whole field travels up between chapters (camera falling through the world)
+  const travel = [K.split, K.s1 - 0.3, K.s2 - 0.3, K.s3 - 0.3, K.endIn - 0.3].reduce((acc, a) => acc + 4.2 * eIO(seg(t, a, a + 0.7)), 0);
+  shapes.forEach((m, i) => {
+    const u = m.userData; let y = u.y + travel + 0.25 * t;
+    y = ((y + 17) % 34 + 34) % 34 - 17;   // wraps far outside the frame (fogged, |y|>17)
+    m.position.set(u.x + 0.3 * Math.sin(t * 0.5 + u.ph), y, u.z); m.scale.setScalar(u.s);
+    m.rotation.set(t * u.r[0] * 1.4 + u.ph, t * u.r[1] * 1.6, 0);
+  });
+
+  [sparkT, claudeT, ...nums, ...letters].forEach((g) => g.visible && shade(g));
+
+  // ---- DOM bits drawn from t (typing, counters, cursor, arrow bounce)
+  const typ = (id, txt, a, b) => { const n = Math.round(clamp((t - a) / (b - a)) * txt.length); document.getElementById(id).textContent = txt.slice(0, n); return n; };
+  typ("q1", "Spark Classroom", K.custom - 0.05, K.connE + 0.05);
+  typ("q2", t >= K.paste + 0.02 ? "https://spark.myst.international/mcp" : "", 0, 0.001);
+  const blink = Math.floor(t * 3) % 2 === 0;
+  document.getElementById("car1").style.opacity = t < K.connE + 0.15 ? 1 : 0;
+  document.getElementById("car2").style.opacity = t >= K.connE + 0.15 && t < K.click ? (blink ? 1 : 0.15) : 0;
+  // real screen captures: hard cuts (a recording), with a slow push-in on the moments that matter
+  const showF = (F) => { let cur = null; F.forEach(([id, a]) => { if (t >= a) cur = id; }); F.forEach(([id]) => (document.getElementById(id).style.opacity = id === cur ? 1 : 0)); return cur; };
+  const c2 = showF(K.F2), c3 = showF(K.F3);
+  // punch-ins so the real screens read on a phone: [scale, focus x, focus y] at the frame's start and end
+  const ZM = { f00: [1.25, 450, 400, 1.25, 450, 400], f01: [1.25, 450, 400, 1.3, 450, 405], f02: [1.25, 420, 411, 1.25, 420, 411], f03: [1.25, 420, 411, 1.25, 420, 411], f04: [1.25, 420, 411, 1.28, 420, 411],
+    f06: [1.12, 423, 520, 1.2, 423, 560], f08: [1.6, 300, 690, 1.7, 290, 700], f09: [1.3, 352, 330, 2.05, 165, 268] };
+  const ZT = { f06: [K.quiz - 0.2, K.go[2] - 0.16], f09: [K.host + 0.45, K.pin + 0.05], f08: [K.card[2], K.host + 0.45], f01: [K.pdf - 0.15, K.ask - 0.5], f04: [K.ask + 0.06, K.quiz - 0.2] };
+  const cam = (id, el) => {
+    const z = ZM[id]; if (!z) { el.style.transform = "none"; return; }
+    const [a, b] = ZT[id] || [0, 1], k = ZT[id] ? eIO(seg(t, a, b)) : 0;
+    const sc = mix(z[0], z[3], k), fx = mix(z[1], z[4], k), fy = mix(z[2], z[5], k);
+    const tx = clamp(455 - fx * sc, 910 - 910 * sc, 0), ty = clamp(395 - fy * sc, 791 - 791 * sc, 0);
+    el.style.transform = `translate(${tx}px, ${ty}px) scale(${sc})`;
+  };
+  cam(c2, document.getElementById("pz2")); cam(c3, document.getElementById("pz3"));
+  document.getElementById("hlpin").style.opacity = c3 === "f09" ? seg(t, K.pin - 0.12, K.pin + 0.02) : 0;
+  const onSpark = c3 === "f10" || c3 === "f11" || c3 === "f12";
+  document.getElementById("url3").textContent = onSpark ? "spark.myst.international/play" : "claude.ai";
+  document.getElementById("vp3").style.background = onSpark ? "#fff8e8" : "#1a1a1a";
+  ["rec2", "rec3"].forEach((id) => (document.getElementById(id).style.opacity = blink ? 1 : 0.35));
+  // cursor: presses "+ Add custom connector", then "Add"
+  const cur = document.getElementById("cursor"), ctr = (id) => { const r = document.getElementById(id).getBoundingClientRect(); return [r.left + r.width * 0.55, r.top + r.height * 0.5]; };
+  const cA = K.click0 - 0.5, cC = K.go[1] - 0.2;
+  if (t > cA && t < cC) {
+    const p0 = [990, 1420], p1 = ctr("addc"), p2 = ctr("cbtn");
+    const m1 = eOut(seg(t, cA, K.click0 - 0.03)), m2 = eIO(seg(t, K.click - 0.5, K.click - 0.03));
+    const x = t < K.click - 0.5 ? mix(p0[0], p1[0], m1) : mix(p1[0], p2[0], m2), y = t < K.click - 0.5 ? mix(p0[1], p1[1], m1) : mix(p1[1], p2[1], m2);
+    const press = (t > K.click0 - 0.02 && t < K.click0 + 0.1) || (t > K.click - 0.02 && t < K.click + 0.1) ? 0.85 : 1;
+    cur.style.opacity = 1 - seg(t, cC - 0.25, cC); cur.style.transform = `translate(${x}px, ${y}px) scale(${press})`;
+  } else cur.style.opacity = 0;
+  document.getElementById("raysvg").style.transform = `rotate(${t * 22}deg)`;
+  const arr = document.getElementById("arr"); arr.style.transform = `translateY(${-14 * Math.abs(Math.sin((t - K.ctaIn) * 5.2))}px)`;
+  renderer.render(scene, camera);
+}
+
+const ready = (async () => {
+  await Promise.all([document.fonts.load('900 40px "SS"'), document.fonts.load('800 40px "SS"'), document.fonts.load('700 40px "SS"'), document.fonts.load('italic 40px "IS"')]);
+  await document.fonts.ready;
+  window.CLOGO = new Image(); CLOGO.src = "assets/claude-mark.png"; await CLOGO.decode();
+  build(); renderAt(0);
+})();
+window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {}; window.__hf.buildReady.spark3d = ready;
+let built = false; ready.then(() => { built = true; });
+window.addEventListener("hf-seek", (e) => { const t = e.detail.time; if (built) renderAt(t); else e.detail.waitUntil(ready.then(() => renderAt(t))); });
+</script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<template>
+  <style>@font-face{font-family:'Nirmala UI';src:local('Nirmala UI'),local('NirmalaUI');}
+#g07{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#1A191A}
+.card{position:absolute;top:290px;background:#fff;border:3px solid #2C6CC5;border-radius:24px;
+ box-shadow:0 0 0 7px rgba(5,130,249,.16),0 26px 70px rgba(0,0,0,.38);padding:30px 38px 34px;opacity:0}
+.L{left:96px}.R{right:96px}
+.k{font-weight:700;font-size:28px;letter-spacing:.14em;color:#0582F9;text-transform:uppercase;margin-bottom:10px}
+.t{font-weight:900;font-size:58px;line-height:1.04;letter-spacing:-.01em}
+.s{font-weight:700;font-size:30px;color:#55555c}
+.chip{display:inline-block;font-weight:700;font-size:28px;padding:10px 20px;border-radius:999px;background:#EEF4FD;
+ color:#1A191A;margin:0 10px 12px 0;opacity:0}
+.blue{background:#0582F9!important;color:#fff!important}
+.stamp{position:absolute;font-weight:900;font-size:30px;letter-spacing:.06em;color:#fff;background:#E5484D;
+ padding:8px 18px;border-radius:12px;opacity:0}
+.ok{background:#1DB954}
+.row{display:flex;align-items:center;gap:18px;margin-top:16px;opacity:0}
+.bar{position:relative;height:18px;border-radius:9px;background:#E6EAF0;overflow:hidden}
+.fill{position:absolute;left:0;top:0;bottom:0;width:100%;background:#0582F9;border-radius:9px;transform-origin:0 50%}
+.ml{font-family:'Nirmala UI','Inter',sans-serif}
+</style>
+  <div id="g07" data-composition-id="g07" data-width="1920" data-height="1080" data-layout-allow-overlap>
+
+<div class="card R c7a" style="width:600px">
+ <div class="k">Progress so far</div>
+ <div class="row p1"><div style="width:190px" class="s">1 pavilion</div><div class="bar" style="width:240px"><div class="fill pf1"></div></div><span class="chip x1" style="background:#FDE8E8;color:#E5484D;margin:0">✗</span></div>
+ <div class="row p2"><div style="width:190px" class="s">1 hall</div><div class="bar" style="width:240px"><div class="fill pf2"></div></div><span class="chip x2" style="background:#FDE8E8;color:#E5484D;margin:0">✗</span></div>
+ <div class="s" style="margin-top:16px;font-size:28px">not even one finished</div>
+</div>
+<div class="card R c7b" style="width:600px">
+ <div class="k">Shock meter</div>
+ <svg width="400" height="215" viewBox="0 0 400 215" style="display:block;margin:0 auto">
+  <path d="M40 200 A160 160 0 0 1 360 200" fill="none" stroke="#E6EAF0" stroke-width="26" stroke-linecap="round"/>
+  <path class="arc" d="M40 200 A160 160 0 0 1 360 200" fill="none" stroke="#E5484D" stroke-width="26" stroke-linecap="round" stroke-dasharray="503" stroke-dashoffset="503"/>
+  <line x1="200" y1="30" x2="200" y2="44" stroke="#C5CCD8" stroke-width="4" transform="rotate(-80 200 200)"/><line x1="200" y1="30" x2="200" y2="44" stroke="#C5CCD8" stroke-width="4" transform="rotate(-60 200 200)"/><line x1="200" y1="30" x2="200" y2="44" stroke="#C5CCD8" stroke-width="4" transform="rotate(-40 200 200)"/><line x1="200" y1="30" x2="200" y2="44" stroke="#C5CCD8" stroke-width="4" transform="rotate(-20 200 200)"/><line x1="200" y1="30" x2="200" y2="44" stroke="#C5CCD8" stroke-width="4" transform="rotate(0 200 200)"/><line x1="200" y1="30" x2="200" y2="44" stroke="#C5CCD8" stroke-width="4" transform="rotate(20 200 200)"/><line x1="200" y1="30" x2="200" y2="44" stroke="#C5CCD8" stroke-width="4" transform="rotate(40 200 200)"/><line x1="200" y1="30" x2="200" y2="44" stroke="#C5CCD8" stroke-width="4" transform="rotate(60 200 200)"/><line x1="200" y1="30" x2="200" y2="44" stroke="#C5CCD8" stroke-width="4" transform="rotate(80 200 200)"/>
+  <g class="needle"><line x1="200" y1="200" x2="200" y2="62" stroke="#1A191A" stroke-width="8" stroke-linecap="round"/></g>
+  <circle cx="200" cy="200" r="16" fill="#1A191A"/>
+ </svg>
+ <div class="lv" style="position:relative;height:56px;margin-top:6px;text-align:center">
+  <div class="t la" style="position:absolute;left:0;right:0;font-size:44px">literally</div>
+  <div class="t lb" style="position:absolute;left:0;right:0;font-size:44px;opacity:0">so, so, so…</div>
+  <div class="t lc" style="position:absolute;left:0;right:0;font-size:48px;opacity:0;color:#E5484D">SHOCKING</div></div>
+ <div class="stamp st7" style="left:50%;top:-24px;margin-left:-150px;width:300px;text-align:center">OFF THE CHARTS</div>
+</div>
+  </div>
+  <script>
+const tl = gsap.timeline({ paused: true });
+const R = (s) => "#g07 " + s;
+const cardIn = (s, t) => tl.fromTo(R(s), {opacity:0, y:34, scale:.94}, {opacity:1, y:0, scale:1, duration:.45, ease:"back.out(1.5)"}, t);
+const cardOut = (s, t) => tl.fromTo(R(s), {opacity:1}, {opacity:0, y:-14, duration:.32, ease:"power2.in", immediateRender:false}, t);
+const pop = (s, t, d=.34) => tl.fromTo(R(s), {opacity:0, scale:.55}, {opacity:1, scale:1, duration:d, ease:"back.out(2.2)"}, t);
+const slide = (s, t) => tl.fromTo(R(s), {opacity:0, x:-26}, {opacity:1, x:0, duration:.34, ease:"power3.out"}, t);
+const rise = (s, t) => tl.fromTo(R(s), {opacity:0, y:18}, {opacity:1, y:0, duration:.34, ease:"power3.out"}, t);
+const fill = (s, t, a, b, d) => tl.fromTo(R(s), {scaleX:a}, {scaleX:b, duration:d, ease:"power1.inOut"}, t);
+const hide = (s, t, d=.22) => tl.fromTo(R(s), {opacity:1}, {opacity:0, duration:d, ease:"power2.in", immediateRender:false}, t);
+
+cardIn(".c7a", 0.120);
+slide(".p1", 0.370); fill(".pf1", 0.470, 0, .62, .9); pop(".x1", 1.520);
+slide(".p2", 3.170); fill(".pf2", 3.270, 0, .35, .7); pop(".x2", 4.170);
+hide(".c7a", 5.270);
+cardIn(".c7b", 5.470);
+const hits = [6.770, 7.410, 7.870, 8.490, 8.910, 9.510];
+const ang  = [-55, -30, -8, 14, 34, 52];
+tl.set(R(".needle"), {svgOrigin:"200 200", rotation:-85}, 5.470);
+hits.forEach((t, i) => {
+  tl.to(R(".needle"), {rotation:ang[i], duration:.28, ease:"back.out(2.4)"}, t);
+  tl.to(R(".arc"), {strokeDashoffset:503 - 503*(ang[i]+90)/180, duration:.28, ease:"power2.out"}, t);
+  tl.fromTo(R(".lv"), {scale:1.18}, {scale:1, duration:.25, ease:"power2.out"}, t);
+});
+hide(".la", 8.370, .12); tl.fromTo(R(".lb"), {opacity:0}, {opacity:1, duration:.12}, 8.490);
+tl.to(R(".needle"), {rotation:88, duration:.35, ease:"elastic.out(1.2,.4)"}, 11.270);
+tl.to(R(".arc"), {strokeDashoffset:0, duration:.3}, 11.270);
+hide(".lb", 11.170, .1); pop(".lc", 11.290, .25);
+pop(".st7", 11.310, .25);
+cardOut(".c7b", 11.620);
+
+    window.__timelines["g07"] = tl;
+  </script>
+</template>

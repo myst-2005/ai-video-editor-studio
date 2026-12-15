@@ -1,0 +1,57 @@
+{
+ "text": "Spark shows you, in seconds. Here's how to use it.",
+ "voice": "en-IN-PrabhatNeural",
+ "dur": 5.208,
+ "words": [
+  {
+   "text": "Spark",
+   "start": 0.098,
+   "end": 0.507
+  },
+  {
+   "text": "shows",
+   "start": 0.507,
+   "end": 0.891
+  },
+  {
+   "text": "you",
+   "start": 0.891,
+   "end": 1.18
+  },
+  {
+   "text": "in",
+   "start": 1.432,
+   "end": 1.624
+  },
+  {
+   "text": "seconds",
+   "start": 1.637,
+   "end": 2.189
+  },
+  {
+   "text": "Here's",
+   "start": 3.029,
+   "end": 3.413
+  },
+  {
+   "text": "how",
+   "start": 3.413,
+   "end": 3.654
+  },
+  {
+   "text": "to",
+   "start": 3.654,
+   "end": 3.786
+  },
+  {
+   "text": "use",
+   "start": 3.786,
+   "end": 4.111
+  },
+  {
+   "text": "it",
+   "start": 4.111,
+   "end": 4.315
+  }
+ ]
+}

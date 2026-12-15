@@ -1,0 +1,114 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "Spark by Edge ഓരോ ലൈവ് ക്ലാസും Engaging ആക്കാം",
+ "words": [
+  {
+   "text": "Spark",
+   "start": 0.14,
+   "end": 0.58,
+   "type": "word",
+   "logprob": -0.21
+  },
+  {
+   "text": " ",
+   "start": 0.58,
+   "end": 0.76,
+   "type": "spacing",
+   "logprob": -0.11
+  },
+  {
+   "text": "by",
+   "start": 0.76,
+   "end": 0.9,
+   "type": "word",
+   "logprob": -0.11
+  },
+  {
+   "text": " ",
+   "start": 0.9,
+   "end": 1.02,
+   "type": "spacing",
+   "logprob": -0.04
+  },
+  {
+   "text": "Edge",
+   "start": 1.02,
+   "end": 1.36,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 1.36,
+   "end": 1.74,
+   "type": "spacing",
+   "logprob": -0.17
+  },
+  {
+   "text": "ഓരോ",
+   "start": 1.76,
+   "end": 2.12,
+   "type": "word",
+   "logprob": -0.17
+  },
+  {
+   "text": " ",
+   "start": 2.12,
+   "end": 2.18,
+   "type": "spacing",
+   "logprob": -0.76
+  },
+  {
+   "text": "ലൈവ്",
+   "start": 2.2,
+   "end": 2.42,
+   "type": "word",
+   "logprob": -0.39
+  },
+  {
+   "text": " ",
+   "start": 2.42,
+   "end": 2.46,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "ക്ലാസും",
+   "start": 2.48,
+   "end": 2.88,
+   "type": "word",
+   "logprob": -0.09
+  },
+  {
+   "text": " ",
+   "start": 2.88,
+   "end": 2.98,
+   "type": "spacing",
+   "logprob": -0.35
+  },
+  {
+   "text": "Engaging",
+   "start": 3.0,
+   "end": 3.5,
+   "type": "word",
+   "logprob": -0.35
+  },
+  {
+   "text": " ",
+   "start": 3.5,
+   "end": 3.56,
+   "type": "spacing",
+   "logprob": -0.03
+  },
+  {
+   "text": "ആക്കാം",
+   "start": 3.56,
+   "end": 3.82,
+   "type": "word",
+   "logprob": -0.01
+  }
+ ],
+ "transcription_id": "rJQUu5wtyCmcHQXJHGrA",
+ "audio_duration_secs": 3.92
+}

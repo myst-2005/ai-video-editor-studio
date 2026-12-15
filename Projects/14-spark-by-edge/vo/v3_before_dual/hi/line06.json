@@ -1,0 +1,156 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "Class के बीच में एक quick quiz. बस pin share कीजिए।",
+ "words": [
+  {
+   "text": "Class",
+   "start": 0.1,
+   "end": 0.42,
+   "type": "word",
+   "logprob": -0.0007201223634183407
+  },
+  {
+   "text": " ",
+   "start": 0.42,
+   "end": 0.46,
+   "type": "spacing",
+   "logprob": -3.8265450712060556e-05
+  },
+  {
+   "text": "के",
+   "start": 0.46,
+   "end": 0.56,
+   "type": "word",
+   "logprob": -3.8265450712060556e-05
+  },
+  {
+   "text": " ",
+   "start": 0.56,
+   "end": 0.6,
+   "type": "spacing",
+   "logprob": -5.519237674889155e-05
+  },
+  {
+   "text": "बीच",
+   "start": 0.6,
+   "end": 0.84,
+   "type": "word",
+   "logprob": -5.519237674889155e-05
+  },
+  {
+   "text": " ",
+   "start": 0.84,
+   "end": 0.88,
+   "type": "spacing",
+   "logprob": -1.4662635294371285e-05
+  },
+  {
+   "text": "में",
+   "start": 0.88,
+   "end": 1.08,
+   "type": "word",
+   "logprob": -1.4662635294371285e-05
+  },
+  {
+   "text": " ",
+   "start": 1.08,
+   "end": 1.14,
+   "type": "spacing",
+   "logprob": -0.00022098960471339524
+  },
+  {
+   "text": "एक",
+   "start": 1.14,
+   "end": 1.3,
+   "type": "word",
+   "logprob": -0.00022098960471339524
+  },
+  {
+   "text": " ",
+   "start": 1.3,
+   "end": 1.36,
+   "type": "spacing",
+   "logprob": -0.0004058252670802176
+  },
+  {
+   "text": "quick",
+   "start": 1.36,
+   "end": 1.58,
+   "type": "word",
+   "logprob": -0.0004058252670802176
+  },
+  {
+   "text": " ",
+   "start": 1.58,
+   "end": 1.64,
+   "type": "spacing",
+   "logprob": -0.00013147920253686607
+  },
+  {
+   "text": "quiz.",
+   "start": 1.64,
+   "end": 2.0,
+   "type": "word",
+   "logprob": -0.09029982590582222
+  },
+  {
+   "text": " ",
+   "start": 2.0,
+   "end": 2.58,
+   "type": "spacing",
+   "logprob": -0.0006547214579768479
+  },
+  {
+   "text": "बस",
+   "start": 2.58,
+   "end": 2.76,
+   "type": "word",
+   "logprob": -0.0006547214579768479
+  },
+  {
+   "text": " ",
+   "start": 2.76,
+   "end": 2.82,
+   "type": "spacing",
+   "logprob": -0.22327324748039246
+  },
+  {
+   "text": "pin",
+   "start": 2.82,
+   "end": 2.98,
+   "type": "word",
+   "logprob": -0.22327324748039246
+  },
+  {
+   "text": " ",
+   "start": 2.98,
+   "end": 3.04,
+   "type": "spacing",
+   "logprob": -0.001453415839932859
+  },
+  {
+   "text": "share",
+   "start": 3.04,
+   "end": 3.2,
+   "type": "word",
+   "logprob": -0.001453415839932859
+  },
+  {
+   "text": " ",
+   "start": 3.2,
+   "end": 3.26,
+   "type": "spacing",
+   "logprob": -0.003239148296415806
+  },
+  {
+   "text": "कीजिए।",
+   "start": 3.26,
+   "end": 3.58,
+   "type": "word",
+   "logprob": -0.0027892491101132086
+  }
+ ],
+ "transcription_id": "iSUvVI8LHI9Judh4uCKn",
+ "audio_duration_secs": 3.6
+}

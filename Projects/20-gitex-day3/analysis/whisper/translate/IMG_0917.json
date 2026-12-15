@@ -1,0 +1,112 @@
+{
+"clip": "IMG_0917",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 1.04,
+"end": 5.2,
+"text": "I don't know whether you can see it or not, but this is the Lexi projector.",
+"avg_logprob": -0.67,
+"no_speech_prob": 0.3,
+"words": [
+{
+"text": "I",
+"start": 1.04,
+"end": 1.38,
+"p": 0.14
+},
+{
+"text": "don't",
+"start": 1.38,
+"end": 1.48,
+"p": 0.65
+},
+{
+"text": "know",
+"start": 1.48,
+"end": 1.48,
+"p": 0.98
+},
+{
+"text": "whether",
+"start": 1.48,
+"end": 1.48,
+"p": 0.21
+},
+{
+"text": "you",
+"start": 1.48,
+"end": 1.48,
+"p": 0.94
+},
+{
+"text": "can",
+"start": 1.48,
+"end": 1.6,
+"p": 0.78
+},
+{
+"text": "see",
+"start": 1.6,
+"end": 1.96,
+"p": 0.99
+},
+{
+"text": "it",
+"start": 1.96,
+"end": 1.96,
+"p": 0.42
+},
+{
+"text": "or",
+"start": 1.96,
+"end": 2.02,
+"p": 0.47
+},
+{
+"text": "not,",
+"start": 2.02,
+"end": 2.4,
+"p": 0.99
+},
+{
+"text": "but",
+"start": 2.42,
+"end": 2.68,
+"p": 0.83
+},
+{
+"text": "this",
+"start": 2.68,
+"end": 2.88,
+"p": 0.39
+},
+{
+"text": "is",
+"start": 2.88,
+"end": 3.02,
+"p": 0.98
+},
+{
+"text": "the",
+"start": 3.02,
+"end": 3.02,
+"p": 0.32
+},
+{
+"text": "Lexi",
+"start": 3.02,
+"end": 3.56,
+"p": 0.51
+},
+{
+"text": "projector.",
+"start": 4.62,
+"end": 5.2,
+"p": 0.83
+}
+]
+}
+]
+}

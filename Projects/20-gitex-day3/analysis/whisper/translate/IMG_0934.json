@@ -1,0 +1,424 @@
+{
+"clip": "IMG_0934",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.21,
+"end": 6.03,
+"text": "We got a nice cookie. It was actually very crazy.",
+"avg_logprob": -0.55,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "We",
+"start": 0.21,
+"end": 1.43,
+"p": 0.06
+},
+{
+"text": "got",
+"start": 1.43,
+"end": 1.69,
+"p": 0.49
+},
+{
+"text": "a",
+"start": 1.69,
+"end": 3.47,
+"p": 0.23
+},
+{
+"text": "nice",
+"start": 3.47,
+"end": 3.63,
+"p": 0.38
+},
+{
+"text": "cookie.",
+"start": 3.63,
+"end": 3.95,
+"p": 0.92
+},
+{
+"text": "It",
+"start": 4.25,
+"end": 4.91,
+"p": 0.39
+},
+{
+"text": "was",
+"start": 4.91,
+"end": 5.05,
+"p": 0.83
+},
+{
+"text": "actually",
+"start": 5.05,
+"end": 5.29,
+"p": 0.25
+},
+{
+"text": "very",
+"start": 5.29,
+"end": 5.55,
+"p": 0.81
+},
+{
+"text": "crazy.",
+"start": 5.55,
+"end": 6.03,
+"p": 0.96
+}
+]
+},
+{
+"start": 6.55,
+"end": 12.03,
+"text": "There was a lot of sound and light therapy inside.",
+"avg_logprob": -0.55,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "There",
+"start": 6.55,
+"end": 7.21,
+"p": 0.12
+},
+{
+"text": "was",
+"start": 7.21,
+"end": 7.65,
+"p": 0.35
+},
+{
+"text": "a",
+"start": 7.65,
+"end": 8.15,
+"p": 0.36
+},
+{
+"text": "lot",
+"start": 8.15,
+"end": 8.43,
+"p": 0.4
+},
+{
+"text": "of",
+"start": 8.43,
+"end": 8.43,
+"p": 0.87
+},
+{
+"text": "sound",
+"start": 8.43,
+"end": 8.43,
+"p": 0.3
+},
+{
+"text": "and",
+"start": 8.43,
+"end": 8.85,
+"p": 0.24
+},
+{
+"text": "light",
+"start": 8.85,
+"end": 10.53,
+"p": 0.53
+},
+{
+"text": "therapy",
+"start": 10.53,
+"end": 11.53,
+"p": 0.59
+},
+{
+"text": "inside.",
+"start": 11.53,
+"end": 12.03,
+"p": 0.45
+}
+]
+},
+{
+"start": 12.03,
+"end": 15.01,
+"text": "You get to talk to the future. It's really crazy.",
+"avg_logprob": -0.55,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "You",
+"start": 12.03,
+"end": 12.65,
+"p": 0.25
+},
+{
+"text": "get",
+"start": 12.65,
+"end": 12.85,
+"p": 0.46
+},
+{
+"text": "to",
+"start": 12.85,
+"end": 12.85,
+"p": 0.69
+},
+{
+"text": "talk",
+"start": 12.85,
+"end": 12.85,
+"p": 0.67
+},
+{
+"text": "to",
+"start": 12.85,
+"end": 12.85,
+"p": 0.8
+},
+{
+"text": "the",
+"start": 12.85,
+"end": 12.85,
+"p": 0.51
+},
+{
+"text": "future.",
+"start": 12.85,
+"end": 13.29,
+"p": 0.94
+},
+{
+"text": "It's",
+"start": 13.79,
+"end": 14.33,
+"p": 0.38
+},
+{
+"text": "really",
+"start": 14.33,
+"end": 14.49,
+"p": 0.63
+},
+{
+"text": "crazy.",
+"start": 14.49,
+"end": 15.01,
+"p": 0.94
+}
+]
+},
+{
+"start": 15.49,
+"end": 17.01,
+"text": "And also very emotional.",
+"avg_logprob": -0.55,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "And",
+"start": 15.49,
+"end": 16.15,
+"p": 0.21
+},
+{
+"text": "also",
+"start": 16.15,
+"end": 16.29,
+"p": 0.65
+},
+{
+"text": "very",
+"start": 16.29,
+"end": 16.53,
+"p": 0.88
+},
+{
+"text": "emotional.",
+"start": 16.53,
+"end": 17.01,
+"p": 0.99
+}
+]
+},
+{
+"start": 17.37,
+"end": 20.29,
+"text": "You get a cookie and inside there are many things written.",
+"avg_logprob": -0.55,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "You",
+"start": 17.37,
+"end": 17.99,
+"p": 0.4
+},
+{
+"text": "get",
+"start": 17.99,
+"end": 18.21,
+"p": 0.89
+},
+{
+"text": "a",
+"start": 18.21,
+"end": 18.33,
+"p": 0.84
+},
+{
+"text": "cookie",
+"start": 18.33,
+"end": 18.57,
+"p": 0.99
+},
+{
+"text": "and",
+"start": 18.57,
+"end": 18.71,
+"p": 0.57
+},
+{
+"text": "inside",
+"start": 18.71,
+"end": 19.01,
+"p": 0.47
+},
+{
+"text": "there",
+"start": 19.01,
+"end": 19.53,
+"p": 0.25
+},
+{
+"text": "are",
+"start": 19.53,
+"end": 19.63,
+"p": 0.6
+},
+{
+"text": "many",
+"start": 19.63,
+"end": 19.75,
+"p": 0.29
+},
+{
+"text": "things",
+"start": 19.75,
+"end": 19.93,
+"p": 0.77
+},
+{
+"text": "written.",
+"start": 19.93,
+"end": 20.29,
+"p": 0.56
+}
+]
+},
+{
+"start": 20.65,
+"end": 27.41,
+"text": "It's about me, my future, patience, kindness, all those things.",
+"avg_logprob": -0.55,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "It's",
+"start": 20.65,
+"end": 20.85,
+"p": 0.68
+},
+{
+"text": "about",
+"start": 20.85,
+"end": 22.01,
+"p": 0.62
+},
+{
+"text": "me,",
+"start": 22.01,
+"end": 22.49,
+"p": 0.92
+},
+{
+"text": "my",
+"start": 22.63,
+"end": 23.67,
+"p": 0.76
+},
+{
+"text": "future,",
+"start": 23.67,
+"end": 24.51,
+"p": 0.99
+},
+{
+"text": "patience,",
+"start": 24.95,
+"end": 26.19,
+"p": 0.86
+},
+{
+"text": "kindness,",
+"start": 26.39,
+"end": 26.73,
+"p": 0.96
+},
+{
+"text": "all",
+"start": 26.91,
+"end": 26.99,
+"p": 0.88
+},
+{
+"text": "those",
+"start": 26.99,
+"end": 27.19,
+"p": 0.89
+},
+{
+"text": "things.",
+"start": 27.19,
+"end": 27.41,
+"p": 0.95
+}
+]
+},
+{
+"start": 27.57,
+"end": 28.33,
+"text": "It was very crazy.",
+"avg_logprob": -0.55,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "It",
+"start": 27.57,
+"end": 27.57,
+"p": 0.82
+},
+{
+"text": "was",
+"start": 27.57,
+"end": 27.67,
+"p": 0.78
+},
+{
+"text": "very",
+"start": 27.67,
+"end": 27.89,
+"p": 0.85
+},
+{
+"text": "crazy.",
+"start": 27.89,
+"end": 28.33,
+"p": 0.99
+}
+]
+}
+]
+}

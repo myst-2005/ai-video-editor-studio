@@ -1,0 +1,499 @@
+{
+ "0": {
+  "text": "8 AM. Your wardrobe is full.",
+  "file": "vo\\clips\\u00.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Eight",
+    "s": 0.0,
+    "e": 0.36
+   },
+   {
+    "w": "A",
+    "s": 0.476,
+    "e": 0.639
+   },
+   {
+    "w": "M.",
+    "s": 0.708,
+    "e": 1.091
+   },
+   {
+    "w": "Your",
+    "s": 1.254,
+    "e": 1.416
+   },
+   {
+    "w": "wardrobe",
+    "s": 1.463,
+    "e": 1.846
+   },
+   {
+    "w": "is",
+    "s": 1.869,
+    "e": 1.95
+   },
+   {
+    "w": "full.",
+    "s": 2.032,
+    "e": 2.74
+   }
+  ]
+ },
+ "1": {
+  "text": "And you still have nothing to wear.",
+  "file": "vo\\clips\\u01.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "And",
+    "s": 0.0,
+    "e": 0.197
+   },
+   {
+    "w": "you",
+    "s": 0.267,
+    "e": 0.36
+   },
+   {
+    "w": "still",
+    "s": 0.418,
+    "e": 0.662
+   },
+   {
+    "w": "have",
+    "s": 0.731,
+    "e": 0.894
+   },
+   {
+    "w": "nothing",
+    "s": 0.952,
+    "e": 1.265
+   },
+   {
+    "w": "to",
+    "s": 1.324,
+    "e": 1.393
+   },
+   {
+    "w": "wear.",
+    "s": 1.451,
+    "e": 2.043
+   }
+  ]
+ },
+ "2": {
+  "text": "So you end up looking mid.",
+  "file": "vo\\clips\\u02.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "So",
+    "s": 0.0,
+    "e": 0.174
+   },
+   {
+    "w": "you",
+    "s": 0.232,
+    "e": 0.302
+   },
+   {
+    "w": "end",
+    "s": 0.372,
+    "e": 0.488
+   },
+   {
+    "w": "up",
+    "s": 0.546,
+    "e": 0.639
+   },
+   {
+    "w": "looking",
+    "s": 0.697,
+    "e": 0.975
+   },
+   {
+    "w": "mid.",
+    "s": 1.033,
+    "e": 1.393
+   }
+  ]
+ },
+ "3": {
+  "text": "Meet",
+  "file": "vo\\clips\\u03.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Meet",
+    "s": 0.0,
+    "e": 0.372
+   }
+  ]
+ },
+ "4": {
+  "text": "Anti Mid. Your AI personal stylist.",
+  "file": "vo\\clips\\u04.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Anti",
+    "s": 0.0,
+    "e": 0.488
+   },
+   {
+    "w": "Mid.",
+    "s": 0.58,
+    "e": 0.964
+   },
+   {
+    "w": "Your",
+    "s": 1.126,
+    "e": 1.312
+   },
+   {
+    "w": "AI",
+    "s": 1.37,
+    "e": 1.614
+   },
+   {
+    "w": "personal",
+    "s": 1.73,
+    "e": 2.194
+   },
+   {
+    "w": "stylist.",
+    "s": 2.252,
+    "e": 3.111
+   }
+  ]
+ },
+ "5": {
+  "text": "Snap your wardrobe once.",
+  "file": "vo\\clips\\u05.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Snap",
+    "s": 0.0,
+    "e": 0.313
+   },
+   {
+    "w": "your",
+    "s": 0.372,
+    "e": 0.488
+   },
+   {
+    "w": "wardrobe",
+    "s": 0.546,
+    "e": 1.022
+   },
+   {
+    "w": "once.",
+    "s": 1.057,
+    "e": 1.718
+   }
+  ]
+ },
+ "6": {
+  "text": "Add your skin tone and style.",
+  "file": "vo\\clips\\u06.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Add",
+    "s": 0.0,
+    "e": 0.209
+   },
+   {
+    "w": "your",
+    "s": 0.255,
+    "e": 0.395
+   },
+   {
+    "w": "skin",
+    "s": 0.441,
+    "e": 0.673
+   },
+   {
+    "w": "tone,",
+    "s": 0.743,
+    "e": 1.091
+   },
+   {
+    "w": "and",
+    "s": 1.149,
+    "e": 1.358
+   },
+   {
+    "w": "your",
+    "s": 1.428,
+    "e": 1.556
+   },
+   {
+    "w": "style.",
+    "s": 1.602,
+    "e": 2.508
+   }
+  ]
+ },
+ "7": {
+  "text": "Every morning, you get a complete look.",
+  "file": "vo\\clips\\u07.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Every",
+    "s": 0.0,
+    "e": 0.325
+   },
+   {
+    "w": "morning,",
+    "s": 0.383,
+    "e": 0.708
+   },
+   {
+    "w": "you",
+    "s": 0.731,
+    "e": 0.813
+   },
+   {
+    "w": "get",
+    "s": 0.882,
+    "e": 1.033
+   },
+   {
+    "w": "a",
+    "s": 1.068,
+    "e": 1.091
+   },
+   {
+    "w": "complete",
+    "s": 1.138,
+    "e": 1.707
+   },
+   {
+    "w": "look.",
+    "s": 1.753,
+    "e": 2.322
+   }
+  ]
+ },
+ "8": {
+  "text": "Outfit, shoes, skincare, even fragrance.",
+  "file": "vo\\clips\\u08.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Outfit,",
+    "s": 0.0,
+    "e": 0.569
+   },
+   {
+    "w": "shoes,",
+    "s": 0.592,
+    "e": 0.975
+   },
+   {
+    "w": "skincare,",
+    "s": 0.998,
+    "e": 1.695
+   },
+   {
+    "w": "even",
+    "s": 1.927,
+    "e": 2.194
+   },
+   {
+    "w": "fragrance.",
+    "s": 2.31,
+    "e": 3.204
+   }
+  ]
+ },
+ "9": {
+  "text": "Planned around your calendar.",
+  "file": "vo\\clips\\u09.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Planned",
+    "s": 0.0,
+    "e": 0.348
+   },
+   {
+    "w": "around",
+    "s": 0.372,
+    "e": 0.592
+   },
+   {
+    "w": "your",
+    "s": 0.639,
+    "e": 0.755
+   },
+   {
+    "w": "calendar.",
+    "s": 0.801,
+    "e": 1.533
+   }
+  ]
+ },
+ "10": {
+  "text": "Missing a piece? Buy it in one tap.",
+  "file": "vo\\clips\\u10.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Missing",
+    "s": 0.0,
+    "e": 0.348
+   },
+   {
+    "w": "a",
+    "s": 0.395,
+    "e": 0.418
+   },
+   {
+    "w": "piece?",
+    "s": 0.476,
+    "e": 0.917
+   },
+   {
+    "w": "Buy",
+    "s": 1.08,
+    "e": 1.289
+   },
+   {
+    "w": "it",
+    "s": 1.347,
+    "e": 1.428
+   },
+   {
+    "w": "in",
+    "s": 1.498,
+    "e": 1.567
+   },
+   {
+    "w": "one",
+    "s": 1.66,
+    "e": 1.846
+   },
+   {
+    "w": "tap.",
+    "s": 1.892,
+    "e": 2.554
+   }
+  ]
+ },
+ "11": {
+  "text": "From Myntra, Amazon and Flipkart.",
+  "file": "vo\\clips\\u11.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "From",
+    "s": 0.0,
+    "e": 0.232
+   },
+   {
+    "w": "Myntra,",
+    "s": 0.302,
+    "e": 0.72
+   },
+   {
+    "w": "Amazon,",
+    "s": 0.755,
+    "e": 1.254
+   },
+   {
+    "w": "and",
+    "s": 1.289,
+    "e": 1.428
+   },
+   {
+    "w": "Flipkart.",
+    "s": 1.498,
+    "e": 2.322
+   }
+  ]
+ },
+ "12": {
+  "text": "And next, virtual try-on.",
+  "file": "vo\\clips\\u12.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "And",
+    "s": 0.0,
+    "e": 0.209
+   },
+   {
+    "w": "next,",
+    "s": 0.279,
+    "e": 0.673
+   },
+   {
+    "w": "virtual",
+    "s": 0.766,
+    "e": 1.207
+   },
+   {
+    "w": "try-on.",
+    "s": 1.265,
+    "e": 2.043
+   }
+  ]
+ },
+ "13": {
+  "text": "Anti Mid. Never look mid again.",
+  "file": "vo\\clips\\u13.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Anti",
+    "s": 0.0,
+    "e": 0.383
+   },
+   {
+    "w": "Mid.",
+    "s": 0.43,
+    "e": 0.766
+   },
+   {
+    "w": "Never",
+    "s": 0.882,
+    "e": 1.103
+   },
+   {
+    "w": "look",
+    "s": 1.138,
+    "e": 1.3
+   },
+   {
+    "w": "mid",
+    "s": 1.358,
+    "e": 1.521
+   },
+   {
+    "w": "again.",
+    "s": 1.556,
+    "e": 2.276
+   }
+  ]
+ }
+}

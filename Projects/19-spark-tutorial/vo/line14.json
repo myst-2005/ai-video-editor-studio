@@ -1,0 +1,97 @@
+{
+ "text": "Check every question and answer, then save. You can import up to one hundred questions at a time.",
+ "voice": "en-IN-PrabhatNeural",
+ "dur": 8.232,
+ "words": [
+  {
+   "text": "Check",
+   "start": 0.098,
+   "end": 0.338
+  },
+  {
+   "text": "every",
+   "start": 0.423,
+   "end": 0.759
+  },
+  {
+   "text": "question",
+   "start": 0.759,
+   "end": 1.336
+  },
+  {
+   "text": "and",
+   "start": 1.432,
+   "end": 1.685
+  },
+  {
+   "text": "answer",
+   "start": 1.745,
+   "end": 2.262
+  },
+  {
+   "text": "then",
+   "start": 2.514,
+   "end": 2.802
+  },
+  {
+   "text": "save",
+   "start": 2.802,
+   "end": 3.187
+  },
+  {
+   "text": "You",
+   "start": 4.002,
+   "end": 4.111
+  },
+  {
+   "text": "can",
+   "start": 4.159,
+   "end": 4.423
+  },
+  {
+   "text": "import",
+   "start": 4.495,
+   "end": 4.976
+  },
+  {
+   "text": "up",
+   "start": 5.024,
+   "end": 5.24
+  },
+  {
+   "text": "to",
+   "start": 5.252,
+   "end": 5.349
+  },
+  {
+   "text": "one",
+   "start": 5.349,
+   "end": 5.637
+  },
+  {
+   "text": "hundred",
+   "start": 5.637,
+   "end": 6.034
+  },
+  {
+   "text": "questions",
+   "start": 6.046,
+   "end": 6.647
+  },
+  {
+   "text": "at",
+   "start": 6.719,
+   "end": 6.935
+  },
+  {
+   "text": "a",
+   "start": 6.935,
+   "end": 6.971
+  },
+  {
+   "text": "time",
+   "start": 6.971,
+   "end": 7.392
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+<template>
+  <style>
+    @font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+    @font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; }
+    @font-face { font-family: "Source Sans 3"; src: url("fonts/SourceSans3-Variable.ttf") format("truetype"); font-weight: 200 900; font-style: normal; }
+
+    #root {
+      --bg: #171D1E; --deep: #102426; --card: #1E2729; --card2: #233033; --line: #34413F;
+      --text: #EBF0EC; --muted: #A9BDB7; --mint: #A1E6CD; --ink: #102426;
+      --peach: #F0B58D; --bar: #79B98A; --track: #2F3B3C; --live: #FF8A7A;
+      position: absolute; inset: 0; overflow: hidden;
+      font-family: "Source Sans 3", sans-serif; color: var(--text);
+    }
+    #root .serif { font-family: "Instrument Serif", serif; font-weight: 400; letter-spacing: -0.01em; }
+    #root .abs { position: absolute; }
+
+    #p-meta { left: 90px; top: 292px; width: 900px; font-size: 28px; color: var(--muted); letter-spacing: 0.02em; display: flex; align-items: center; }
+    .p-live { width: 14px; height: 14px; border-radius: 50%; background: var(--live); margin-right: 14px; }
+    .p-incall { margin-left: auto; }
+    .p-hook { left: 90px; top: 326px; width: 900px; font-size: 86px; line-height: 1.0; opacity: 0; }
+    #p-hook1 { opacity: 1; }
+    .p-sub { left: 92px; top: 418px; font-size: 30px; font-style: italic; color: var(--muted); }
+    .p-teacher { left: 90px; top: 478px; width: 900px; height: 252px; border-radius: 22px; background: var(--card2);
+                 border: 3px solid var(--line); overflow: hidden; }
+    .p-avatar { position: absolute; left: 385px; top: 36px; width: 130px; height: 130px; border-radius: 50%;
+                 background: var(--peach); color: var(--ink); font-size: 64px; display: flex; align-items: center; justify-content: center; }
+    .p-ring { position: absolute; left: 375px; top: 26px; width: 150px; height: 150px; border-radius: 50%; border: 4px solid var(--mint); opacity: 0; }
+    .p-name { position: absolute; left: 24px; bottom: 20px; font-size: 28px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+    .p-mic { color: var(--mint); display: flex; }
+    .p-count { position: absolute; right: 22px; top: 20px; padding: 8px 18px; border-radius: 999px; background: var(--deep);
+                border: 2px solid var(--line); font-size: 28px; color: var(--muted); opacity: 0; }
+    .p-count b { color: var(--mint); }
+    .p-next { position: absolute; right: 22px; bottom: 18px; padding: 10px 22px; border-radius: 8px; background: var(--mint);
+               color: var(--ink); font-size: 30px; font-weight: 700; opacity: 0; }
+    .p-tile { width: 140px; height: 92px; border-radius: 14px; background: var(--card); border: 2px solid var(--line);
+               display: flex; align-items: center; justify-content: center; }
+    .p-ini { font-size: 34px; font-weight: 600; color: var(--muted); }
+    .p-mute { position: absolute; right: 8px; bottom: 6px; width: 30px; height: 30px; opacity: 0;
+               background: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23FF8A7A%27 stroke-width=%272%27 stroke-linecap=%27round%27%3E%3Crect x=%279%27 y=%273%27 width=%276%27 height=%2711%27 rx=%273%27/%3E%3Cpath d=%27M5 11a7 7 0 0 0 11 5.7M19 11a7 7 0 0 1-.6 2.8M12 18v3M3 3l18 18%27/%3E%3C/svg%3E") center / contain no-repeat; }
+    .p-q { position: absolute; left: 10px; top: 2px; font-family: "Instrument Serif", serif; font-size: 52px; color: var(--peach); opacity: 0; }
+    .p-yes { position: absolute; left: 50%; top: -30px; white-space: nowrap; padding: 6px 14px; border-radius: 10px; background: var(--mint);
+              color: var(--ink); font-size: 28px; font-weight: 700; opacity: 0; }
+    .p-qpanel { left: 70px; top: 740px; width: 940px; height: 524px; border-radius: 28px; background: rgba(16,36,38,0.94); opacity: 0; }
+    .p-qline { left: 90px; width: 900px; text-align: center; font-size: 104px; line-height: 1.1; opacity: 0; }
+    .p-dot { left: 526px; top: 886px; width: 28px; height: 28px; border-radius: 50%; background: var(--mint);
+              box-shadow: 0 0 40px 12px rgba(161,230,205,0.55); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="problem" data-width="1080" data-height="1920">
+    <!-- ===== SCENE 1 · PROBLEM: the online class goes quiet ===== -->
+    <div class="p-meta abs" id="p-meta"><span class="p-live"></span>LIVE · Class 8 Science · Online class<span class="p-incall">32 in call</span></div>
+
+    <!-- headline lines (one per voice line) -->
+    <div class="p-hook abs serif" data-layout-allow-overlap id="p-hook1">“Ellarkkum manassilaayo?”</div>
+    <div class="p-sub abs" id="p-hook1en">Did everyone understand?</div>
+    <div class="p-hook abs serif" data-layout-allow-overlap id="p-hook2">Aa silence-inte artham?</div>
+    <div class="p-hook abs serif" data-layout-allow-overlap id="p-hook3">Ariyathe… next topic.</div>
+
+    <!-- teacher tile -->
+    <div class="p-teacher abs" id="p-teacher">
+      <div class="p-ring" id="p-ring"></div>
+      <div class="p-avatar serif" id="p-avatar">AT</div>
+      <div class="p-name"><span class="p-mic" id="p-mic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></span>Anitha teacher</div>
+      <div class="p-count" id="p-count"><b>2</b> / 32 replied</div>
+      <div class="p-next" id="p-next">Next topic →</div>
+    </div>
+
+    <!-- 30 student tiles -->
+      <div class="p-tile abs" id="p-t0" style="left:90px;top:752px">
+        <span class="p-ini" data-layout-ignore>AR</span>
+        <span class="p-mute" id="p-m0"></span>
+        <span class="p-q" id="p-q0" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t1" style="left:242px;top:752px">
+        <span class="p-ini" data-layout-ignore>FN</span>
+        <span class="p-mute" id="p-m1"></span>
+        <span class="p-q" id="p-q1" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t2" style="left:394px;top:752px">
+        <span class="p-ini" data-layout-ignore>JM</span>
+        <span class="p-mute" id="p-m2"></span>
+        <span class="p-q" id="p-q2" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t3" style="left:546px;top:752px">
+        <span class="p-ini" data-layout-ignore>SK</span>
+        <span class="p-mute" id="p-m3"></span>
+        <span class="p-q" id="p-q3" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t4" style="left:698px;top:752px">
+        <span class="p-ini" data-layout-ignore>AV</span>
+        <span class="p-mute" id="p-m4"></span>
+        <span class="p-q" id="p-q4" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t5" style="left:850px;top:752px">
+        <span class="p-ini" data-layout-ignore>NS</span>
+        <span class="p-mute" id="p-m5"></span>
+        <span class="p-q" id="p-q5" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t6" style="left:90px;top:854px">
+        <span class="p-ini" data-layout-ignore>RM</span>
+        <span class="p-mute" id="p-m6"></span>
+        <span class="p-q" id="p-q6" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t7" style="left:242px;top:854px">
+        <span class="p-ini" data-layout-ignore>HB</span>
+        <span class="p-mute" id="p-m7"></span>
+        <span class="p-q" id="p-q7" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t8" style="left:394px;top:854px">
+        <span class="p-ini" data-layout-ignore>MT</span>
+        <span class="p-mute" id="p-m8"></span>
+        <span class="p-q" id="p-q8" data-layout-ignore>?</span>
+        <div class="p-yes" data-layout-allow-overflow id="p-yes8">Yes ma'am</div>
+      </div>
+      <div class="p-tile abs" id="p-t9" style="left:546px;top:854px">
+        <span class="p-ini" data-layout-ignore>DK</span>
+        <span class="p-mute" id="p-m9"></span>
+        <span class="p-q" id="p-q9" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t10" style="left:698px;top:854px">
+        <span class="p-ini" data-layout-ignore>AJ</span>
+        <span class="p-mute" id="p-m10"></span>
+        <span class="p-q" id="p-q10" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t11" style="left:850px;top:854px">
+        <span class="p-ini" data-layout-ignore>LS</span>
+        <span class="p-mute" id="p-m11"></span>
+        <span class="p-q" id="p-q11" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t12" style="left:90px;top:956px">
+        <span class="p-ini" data-layout-ignore>VP</span>
+        <span class="p-mute" id="p-m12"></span>
+        <span class="p-q" id="p-q12" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t13" style="left:242px;top:956px">
+        <span class="p-ini" data-layout-ignore>SR</span>
+        <span class="p-mute" id="p-m13"></span>
+        <span class="p-q" id="p-q13" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t14" style="left:394px;top:956px">
+        <span class="p-ini" data-layout-ignore>NK</span>
+        <span class="p-mute" id="p-m14"></span>
+        <span class="p-q" id="p-q14" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t15" style="left:546px;top:956px">
+        <span class="p-ini" data-layout-ignore>AF</span>
+        <span class="p-mute" id="p-m15"></span>
+        <span class="p-q" id="p-q15" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t16" style="left:698px;top:956px">
+        <span class="p-ini" data-layout-ignore>GM</span>
+        <span class="p-mute" id="p-m16"></span>
+        <span class="p-q" id="p-q16" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t17" style="left:850px;top:956px">
+        <span class="p-ini" data-layout-ignore>RS</span>
+        <span class="p-mute" id="p-m17"></span>
+        <span class="p-q" id="p-q17" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t18" style="left:90px;top:1058px">
+        <span class="p-ini" data-layout-ignore>TJ</span>
+        <span class="p-mute" id="p-m18"></span>
+        <span class="p-q" id="p-q18" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t19" style="left:242px;top:1058px">
+        <span class="p-ini" data-layout-ignore>IK</span>
+        <span class="p-mute" id="p-m19"></span>
+        <span class="p-q" id="p-q19" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t20" style="left:394px;top:1058px">
+        <span class="p-ini" data-layout-ignore>PA</span>
+        <span class="p-mute" id="p-m20"></span>
+        <span class="p-q" id="p-q20" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t21" style="left:546px;top:1058px">
+        <span class="p-ini" data-layout-ignore>SV</span>
+        <span class="p-mute" id="p-m21"></span>
+        <span class="p-q" id="p-q21" data-layout-ignore>?</span>
+        <div class="p-yes" data-layout-allow-overflow id="p-yes21">Yes ma'am</div>
+      </div>
+      <div class="p-tile abs" id="p-t22" style="left:698px;top:1058px">
+        <span class="p-ini" data-layout-ignore>MR</span>
+        <span class="p-mute" id="p-m22"></span>
+        <span class="p-q" id="p-q22" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t23" style="left:850px;top:1058px">
+        <span class="p-ini" data-layout-ignore>KA</span>
+        <span class="p-mute" id="p-m23"></span>
+        <span class="p-q" id="p-q23" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t24" style="left:90px;top:1160px">
+        <span class="p-ini" data-layout-ignore>BN</span>
+        <span class="p-mute" id="p-m24"></span>
+        <span class="p-q" id="p-q24" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t25" style="left:242px;top:1160px">
+        <span class="p-ini" data-layout-ignore>AS</span>
+        <span class="p-mute" id="p-m25"></span>
+        <span class="p-q" id="p-q25" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t26" style="left:394px;top:1160px">
+        <span class="p-ini" data-layout-ignore>YM</span>
+        <span class="p-mute" id="p-m26"></span>
+        <span class="p-q" id="p-q26" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t27" style="left:546px;top:1160px">
+        <span class="p-ini" data-layout-ignore>ZH</span>
+        <span class="p-mute" id="p-m27"></span>
+        <span class="p-q" id="p-q27" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t28" style="left:698px;top:1160px">
+        <span class="p-ini" data-layout-ignore>EP</span>
+        <span class="p-mute" id="p-m28"></span>
+        <span class="p-q" id="p-q28" data-layout-ignore>?</span>
+      </div>
+      <div class="p-tile abs" id="p-t29" style="left:850px;top:1160px">
+        <span class="p-ini" data-layout-ignore>CJ</span>
+        <span class="p-mute" id="p-m29"></span>
+        <span class="p-q" id="p-q29" data-layout-ignore>?</span>
+      </div>
+
+    <!-- what the silence could mean -->
+    <div class="p-qpanel abs" id="p-qpanel"></div>
+    <div class="p-qline abs serif" data-layout-allow-overlap id="p-ql1" style="top:770px">Manassilaayo?</div>
+    <div class="p-qline abs serif" data-layout-allow-overlap id="p-ql2" style="top:925px">Confused aano?</div>
+    <div class="p-qline abs serif" data-layout-allow-overlap id="p-ql3" style="top:1080px">Chodikkan madiyaano?</div>
+
+    <!-- the seed that becomes the spark -->
+    <div class="p-dot abs" id="p-dot"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const DIM = ["#p-t0", "#p-t1", "#p-t2", "#p-t3", "#p-t4", "#p-t5", "#p-t6", "#p-t7", "#p-t9", "#p-t10", "#p-t11", "#p-t12", "#p-t13", "#p-t14", "#p-t15", "#p-t16", "#p-t17", "#p-t18", "#p-t19", "#p-t20", "#p-t22", "#p-t23", "#p-t24", "#p-t25", "#p-t26", "#p-t27", "#p-t28", "#p-t29"];
+    // --- hook on frame 0; teacher speaks 0.4–5.2
+    tl.fromTo("#p-hook1", { opacity: 1, y: 0 }, { opacity: 1, y: 0, duration: 0.01 }, 0);
+    tl.fromTo("#p-ring", { opacity: 0, scale: 1 }, { opacity: 0.9, scale: 1.08, duration: 0.45, repeat: 9, yoyo: true, ease: "sine.inOut" }, 0.362);
+    tl.to("#p-ring", { opacity: 0, duration: 0.3 }, 5.188);
+    tl.fromTo("#p-teacher", { borderColor: "#34413F" }, { borderColor: "#A1E6CD", duration: 0.3 }, 4.023);
+    tl.to("#p-teacher", { borderColor: "#34413F", duration: 0.4 }, 5.404);
+    tl.fromTo("#p-hook1", { scale: 1 }, { scale: 1.04, transformOrigin: "left center", duration: 0.5, ease: "power2.out", immediateRender: false }, 4.14);
+    // --- two answer, thirty mute
+    tl.fromTo("#p-t8", { borderColor: "#34413F" }, { borderColor: "#A1E6CD", duration: 0.2 }, 6.698);
+    tl.fromTo("#p-yes8", { opacity: 0, xPercent: -50, y: 16, scale: 0.7 }, { opacity: 1, xPercent: -50, y: 0, scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 6.698);
+    tl.to("#p-yes8", { opacity: 0, duration: 0.3 }, 8.729);
+    tl.fromTo("#p-t21", { borderColor: "#34413F" }, { borderColor: "#A1E6CD", duration: 0.2 }, 6.951);
+    tl.fromTo("#p-yes21", { opacity: 0, xPercent: -50, y: 16, scale: 0.7 }, { opacity: 1, xPercent: -50, y: 0, scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 6.951);
+    tl.to("#p-yes21", { opacity: 0, duration: 0.3 }, 8.729);
+    tl.fromTo("#p-count", { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.3 }, 7.459);
+    tl.to(DIM, { opacity: 0.4, duration: 0.6, stagger: 0.012 }, 8.859);
+    tl.to("#p-mic", { color: "#FF8A7A", duration: 0.3 }, 8.859);
+    tl.fromTo("#p-m0", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 8.859);
+    tl.fromTo("#p-m1", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 8.881);
+    tl.fromTo("#p-m2", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 8.903);
+    tl.fromTo("#p-m3", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 8.924);
+    tl.fromTo("#p-m4", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 8.946);
+    tl.fromTo("#p-m5", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 8.968);
+    tl.fromTo("#p-m6", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.008);
+    tl.fromTo("#p-m7", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.052);
+    tl.fromTo("#p-m9", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.097);
+    tl.fromTo("#p-m10", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.142);
+    tl.fromTo("#p-m11", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.186);
+    tl.fromTo("#p-m12", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.231);
+    tl.fromTo("#p-m13", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.276);
+    tl.fromTo("#p-m14", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.32);
+    tl.fromTo("#p-m15", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.365);
+    tl.fromTo("#p-m16", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.41);
+    tl.fromTo("#p-m17", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.446);
+    tl.fromTo("#p-m18", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.471);
+    tl.fromTo("#p-m19", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.496);
+    tl.fromTo("#p-m20", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.521);
+    tl.fromTo("#p-m22", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.546);
+    tl.fromTo("#p-m23", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.571);
+    tl.fromTo("#p-m24", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.596);
+    tl.fromTo("#p-m25", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.621);
+    tl.fromTo("#p-m26", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.646);
+    tl.fromTo("#p-m27", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.671);
+    tl.fromTo("#p-m28", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.696);
+    tl.fromTo("#p-m29", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 9.721);
+    // --- what does the silence mean
+    tl.to(["#p-hook1", "#p-hook1en"], { opacity: 0, y: -20, duration: 0.35 }, 9.846);
+    tl.fromTo("#p-hook2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 9.968);
+    tl.fromTo("#p-qpanel", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 11.181);
+    tl.fromTo("#p-q3", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 12.393);
+    tl.fromTo("#p-q14", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 12.508);
+    tl.fromTo("#p-q26", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 12.622);
+    tl.fromTo("#p-q6", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 13.651);
+    tl.fromTo("#p-q17", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 13.769);
+    tl.fromTo("#p-q29", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 13.887);
+    tl.fromTo("#p-q1", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 15.318);
+    tl.fromTo("#p-q11", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 15.421);
+    tl.fromTo("#p-q24", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 15.525);
+    tl.fromTo("#p-ql1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 12.221);
+    tl.to("#p-ql1", { opacity: 0.35, duration: 0.3 }, 13.477);
+    tl.fromTo("#p-ql2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 13.534);
+    tl.to("#p-ql2", { opacity: 0.35, duration: 0.3 }, 15.04);
+    tl.fromTo("#p-ql3", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 15.111);
+    // --- she moves on: everything collapses into one dot
+    tl.to(["#p-hook2", "#p-qpanel", "#p-ql1", "#p-ql2", "#p-ql3"], { opacity: 0, duration: 0.35 }, 16.876);
+    tl.fromTo("#p-hook3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 17.065);
+    tl.fromTo("#p-next", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 18.179);
+    tl.to("#p-teacher", { x: -1100, duration: 0.6, ease: "power3.in" }, 18.462);
+    tl.to("#p-teacher", { opacity: 0, duration: 0.05 }, 19.222);
+    tl.to(["#p-meta", "#p-hook3"], { opacity: 0, duration: 0.4 }, 19.212);
+    tl.to("#p-t0", { x: 380, y: 102, scale: 0.12, opacity: 0, duration: 0.777, ease: "power3.in" }, 19.035);
+    tl.to("#p-t1", { x: 228, y: 102, scale: 0.12, opacity: 0, duration: 0.8, ease: "power3.in" }, 18.982);
+    tl.to("#p-t2", { x: 76, y: 102, scale: 0.12, opacity: 0, duration: 0.824, ease: "power3.in" }, 18.928);
+    tl.to("#p-t3", { x: -76, y: 102, scale: 0.12, opacity: 0, duration: 0.824, ease: "power3.in" }, 18.928);
+    tl.to("#p-t4", { x: -228, y: 102, scale: 0.12, opacity: 0, duration: 0.8, ease: "power3.in" }, 18.982);
+    tl.to("#p-t5", { x: -380, y: 102, scale: 0.12, opacity: 0, duration: 0.777, ease: "power3.in" }, 19.035);
+    tl.to("#p-t6", { x: 380, y: 0, scale: 0.12, opacity: 0, duration: 0.8, ease: "power3.in" }, 18.982);
+    tl.to("#p-t7", { x: 228, y: 0, scale: 0.12, opacity: 0, duration: 0.824, ease: "power3.in" }, 18.928);
+    tl.to("#p-t8", { x: 76, y: 0, scale: 0.12, opacity: 0, duration: 0.847, ease: "power3.in" }, 18.875);
+    tl.to("#p-t9", { x: -76, y: 0, scale: 0.12, opacity: 0, duration: 0.847, ease: "power3.in" }, 18.875);
+    tl.to("#p-t10", { x: -228, y: 0, scale: 0.12, opacity: 0, duration: 0.824, ease: "power3.in" }, 18.928);
+    tl.to("#p-t11", { x: -380, y: 0, scale: 0.12, opacity: 0, duration: 0.8, ease: "power3.in" }, 18.982);
+    tl.to("#p-t12", { x: 380, y: -102, scale: 0.12, opacity: 0, duration: 0.824, ease: "power3.in" }, 18.928);
+    tl.to("#p-t13", { x: 228, y: -102, scale: 0.12, opacity: 0, duration: 0.847, ease: "power3.in" }, 18.875);
+    tl.to("#p-t14", { x: 76, y: -102, scale: 0.12, opacity: 0, duration: 0.871, ease: "power3.in" }, 18.821);
+    tl.to("#p-t15", { x: -76, y: -102, scale: 0.12, opacity: 0, duration: 0.871, ease: "power3.in" }, 18.821);
+    tl.to("#p-t16", { x: -228, y: -102, scale: 0.12, opacity: 0, duration: 0.847, ease: "power3.in" }, 18.875);
+    tl.to("#p-t17", { x: -380, y: -102, scale: 0.12, opacity: 0, duration: 0.824, ease: "power3.in" }, 18.928);
+    tl.to("#p-t18", { x: 380, y: -204, scale: 0.12, opacity: 0, duration: 0.8, ease: "power3.in" }, 18.982);
+    tl.to("#p-t19", { x: 228, y: -204, scale: 0.12, opacity: 0, duration: 0.824, ease: "power3.in" }, 18.928);
+    tl.to("#p-t20", { x: 76, y: -204, scale: 0.12, opacity: 0, duration: 0.847, ease: "power3.in" }, 18.875);
+    tl.to("#p-t21", { x: -76, y: -204, scale: 0.12, opacity: 0, duration: 0.847, ease: "power3.in" }, 18.875);
+    tl.to("#p-t22", { x: -228, y: -204, scale: 0.12, opacity: 0, duration: 0.824, ease: "power3.in" }, 18.928);
+    tl.to("#p-t23", { x: -380, y: -204, scale: 0.12, opacity: 0, duration: 0.8, ease: "power3.in" }, 18.982);
+    tl.to("#p-t24", { x: 380, y: -306, scale: 0.12, opacity: 0, duration: 0.777, ease: "power3.in" }, 19.035);
+    tl.to("#p-t25", { x: 228, y: -306, scale: 0.12, opacity: 0, duration: 0.8, ease: "power3.in" }, 18.982);
+    tl.to("#p-t26", { x: 76, y: -306, scale: 0.12, opacity: 0, duration: 0.824, ease: "power3.in" }, 18.928);
+    tl.to("#p-t27", { x: -76, y: -306, scale: 0.12, opacity: 0, duration: 0.824, ease: "power3.in" }, 18.928);
+    tl.to("#p-t28", { x: -228, y: -306, scale: 0.12, opacity: 0, duration: 0.8, ease: "power3.in" }, 18.982);
+    tl.to("#p-t29", { x: -380, y: -306, scale: 0.12, opacity: 0, duration: 0.777, ease: "power3.in" }, 19.035);
+    tl.fromTo("#p-dot", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out" }, 19.432);
+    tl.to("#p-dot", { scale: 0.8, duration: 0.32, ease: "sine.inOut" }, 19.937);
+    window.__timelines["problem"] = tl;
+  </script>
+</template>

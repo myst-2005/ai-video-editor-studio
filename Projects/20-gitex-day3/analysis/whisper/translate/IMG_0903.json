@@ -1,0 +1,52 @@
+{
+"clip": "IMG_0903",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 3.4,
+"text": "See again no UX only features",
+"avg_logprob": -0.43,
+"no_speech_prob": 0.45,
+"words": [
+{
+"text": "See",
+"start": 0.0,
+"end": 0.42,
+"p": 0.85
+},
+{
+"text": "again",
+"start": 0.42,
+"end": 0.76,
+"p": 0.71
+},
+{
+"text": "no",
+"start": 0.76,
+"end": 1.66,
+"p": 0.53
+},
+{
+"text": "UX",
+"start": 1.66,
+"end": 2.04,
+"p": 0.76
+},
+{
+"text": "only",
+"start": 2.04,
+"end": 2.86,
+"p": 0.67
+},
+{
+"text": "features",
+"start": 2.86,
+"end": 3.4,
+"p": 0.97
+}
+]
+}
+]
+}

@@ -1,0 +1,44 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "Ask, Answer, Learn.",
+ "words": [
+  {
+   "text": "Ask,",
+   "start": 0.12,
+   "end": 0.48,
+   "type": "word",
+   "logprob": -0.21
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 1.06,
+   "type": "spacing",
+   "logprob": -0.15
+  },
+  {
+   "text": "Answer,",
+   "start": 1.06,
+   "end": 1.52,
+   "type": "word",
+   "logprob": -0.13
+  },
+  {
+   "text": " ",
+   "start": 1.52,
+   "end": 2.12,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Learn.",
+   "start": 2.14,
+   "end": 2.54,
+   "type": "word",
+   "logprob": -0.01
+  }
+ ],
+ "transcription_id": "k7VGXlckLbBWLHDlp3kG",
+ "audio_duration_secs": 2.72
+}

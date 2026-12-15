@@ -1,0 +1,114 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "Teaching live on YouTube. Hundreds watch. Two reply.",
+ "words": [
+  {
+   "text": "Teaching",
+   "start": 0.18,
+   "end": 0.58,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.58,
+   "end": 0.7,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "live",
+   "start": 0.7,
+   "end": 1.12,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.12,
+   "end": 1.24,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "on",
+   "start": 1.24,
+   "end": 1.36,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.36,
+   "end": 1.5,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "YouTube.",
+   "start": 1.5,
+   "end": 2.02,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 2.02,
+   "end": 2.02,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Hundreds",
+   "start": 3.12,
+   "end": 3.5,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.5,
+   "end": 3.56,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "watch.",
+   "start": 3.56,
+   "end": 3.88,
+   "type": "word",
+   "logprob": -0.02
+  },
+  {
+   "text": " ",
+   "start": 3.88,
+   "end": 3.88,
+   "type": "spacing",
+   "logprob": -0.03
+  },
+  {
+   "text": "Two",
+   "start": 4.56,
+   "end": 4.72,
+   "type": "word",
+   "logprob": -0.03
+  },
+  {
+   "text": " ",
+   "start": 4.72,
+   "end": 4.92,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "reply.",
+   "start": 4.92,
+   "end": 5.36,
+   "type": "word",
+   "logprob": 0.0
+  }
+ ],
+ "transcription_id": "JgsO8NxVnG64VPqJ28t5",
+ "audio_duration_secs": 5.44
+}

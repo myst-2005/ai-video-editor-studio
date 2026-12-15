@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>The Monet Experiment</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<style>
+  :root {
+    --navy: #12100E; --purple: #C9963A; --violet: #E2B865; --blue: #C9A35A;
+    --white: #F6EFE2; --silver: #CFC3AE; --ink: #1B1712; --red: #E4572E;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--navy); }
+  #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "Inter", sans-serif; color: var(--white); }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 1; }
+  .host { position: absolute; inset: 0; }
+  .glass {
+    background: rgba(18, 16, 14, 0.62);
+    -webkit-backdrop-filter: blur(20px) saturate(130%); backdrop-filter: blur(20px) saturate(130%);
+    border: 1.5px solid rgba(226, 184, 101, 0.35); border-radius: 22px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 240, 210, 0.15);
+  }
+  .glass.light { background: rgba(246, 239, 226, 0.92); color: var(--ink); border-color: rgba(201, 150, 58, 0.6); }
+  .top { position: absolute; left: 90px; right: 90px; top: 290px; text-align: center; }
+  .card { display: inline-block; padding: 26px 40px 30px; }
+  .kicker { font-size: 30px; font-weight: 600; letter-spacing: 0.22em; color: var(--silver); text-transform: uppercase; }
+  .big { font-family: "Playfair Display", serif; font-size: 82px; font-weight: 700; line-height: 1.04; letter-spacing: -0.01em; }
+  .mid { font-family: "Playfair Display", serif; font-size: 58px; font-weight: 700; line-height: 1.1; letter-spacing: 0; }
+  .accent { color: var(--violet); }
+  .accent2 { color: #F0D9A8; font-style: italic; }
+  .w { display: inline-block; }
+  .bubble { position: absolute; padding: 18px 28px; font-size: 34px; font-weight: 700; border-radius: 26px; }
+  .bubble .who { display: block; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #6E6252; margin-bottom: 4px; }
+  .bubble .x { color: #C2381B; }
+  .numcard { display: inline-flex; align-items: center; gap: 22px; padding: 22px 36px; }
+  .num { font-family: "Playfair Display", serif; font-size: 70px; font-weight: 700; font-style: italic; color: var(--violet); }
+  .sub { margin-top: 16px; display: inline-block; padding: 16px 30px; font-size: 34px; font-weight: 600; line-height: 1.25; }
+  .pill { display: inline-block; padding: 16px 34px; border-radius: 999px; font-size: 34px; font-weight: 700; letter-spacing: 0.06em; }
+  .logo { position: absolute; left: 50%; top: 300px; width: 640px; margin-left: -320px; padding: 30px 40px 34px; text-align: center; }
+  .wordmark { font-family: "Playfair Display", serif; font-style: italic; font-weight: 700; font-size: 150px; line-height: 1; color: var(--white); }
+  .wordmark .dot { color: var(--violet); }
+  .rule { width: 120px; height: 3px; background: var(--violet); margin: 14px auto 16px; border-radius: 2px; }
+  .credit { position: absolute; left: 0; right: 0; top: 1225px; text-align: center; font-size: 26px; font-weight: 500; color: rgba(255,255,255,0.72); letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="57.6" data-width="1080" data-height="1920" data-fps="30">
+
+  <canvas id="gl" class="clip" data-start="0" data-duration="57.6" data-track-index="0" width="1080" height="1920" data-layout-allow-overflow></canvas>
+
+  <!-- S1 hook (on screen from frame 0) -->
+  <div id="o-hook" class="clip host" data-start="0" data-duration="2.75" data-track-index="2" style="z-index:20">
+    <div class="top"><div class="glass card" id="o-hook-g"><div class="kicker">An interesting</div>
+      <div class="big"><span class="w">PSYCHOLOGICAL</span><br><span class="w accent">EXPERIMENT</span></div></div></div>
+  </div>
+
+  <!-- S2 post on X -->
+  <div id="o-post" class="clip host" data-start="3.2" data-duration="4.5" data-track-index="2" style="z-index:21">
+    <div class="top"><div class="glass card" id="o-post-g"><div class="kicker">A post on X</div>
+      <div class="mid" id="o-post-1">SOMEONE POSTED<br>AN ARTWORK…</div>
+      <div class="mid accent2" id="o-post-2" style="margin-top:10px">AND CALLED IT<br>AI-GENERATED</div></div></div>
+  </div>
+
+  <!-- S3 flaws -->
+  <div id="o-flaws" class="clip host" data-start="7.9" data-duration="6.75" data-track-index="2" style="z-index:22">
+    <div class="top"><div class="glass card" id="o-flaws-g"><div class="mid">PEOPLE STARTED<br><span class="accent2">FINDING FLAWS</span></div></div></div>
+  </div>
+  <div id="o-b1" class="clip host" data-start="10.55" data-duration="4.1" data-track-index="3" style="z-index:23">
+    <div class="glass light bubble" id="o-b1-g" style="left:70px;top:820px"><span class="who">COMMENT</span>Colours <span class="x">aren't right</span></div></div>
+  <div id="o-b2" class="clip host" data-start="11.45" data-duration="3.2" data-track-index="3" style="z-index:24">
+    <div class="glass light bubble" id="o-b2-g" style="right:70px;top:1010px"><span class="who">COMMENT</span>Brush strokes<br><span class="x">not convincing</span></div></div>
+  <div id="o-b3" class="clip host" data-start="13.05" data-duration="1.6" data-track-index="3" style="z-index:25">
+    <div class="glass light bubble" id="o-b3-g" style="left:110px;top:1190px"><span class="who">COMMENT</span>Composition <span class="x">is bad</span></div></div>
+
+  <!-- S5 reveal setup -->
+  <div id="o-rev" class="clip host" data-start="14.95" data-duration="2.95" data-track-index="2" style="z-index:26">
+    <div class="top"><div class="glass card" id="o-rev-g"><div class="mid">BUT IN THE END,<br><span class="accent2">A REVEAL…</span></div></div></div>
+  </div>
+
+  <!-- S6/S7 twist -->
+  <div id="o-twist" class="clip host" data-start="18.1" data-duration="5.2" data-track-index="2" style="z-index:27">
+    <div class="top"><div class="glass card" id="o-twist-g"><div class="big" id="o-twist-1">IT WAS <span class="accent2">NOT</span> AI.</div></div><br>
+      <div class="glass card" id="o-twist-2" style="margin-top:18px"><div class="mid">IT WAS A REAL<br><span class="accent">CLAUDE MONET</span></div></div></div>
+  </div>
+
+  <!-- S8 two concepts -->
+  <div id="o-two" class="clip host" data-start="23.35" data-duration="2.6" data-track-index="2" style="z-index:28">
+    <div class="top"><div class="glass card" id="o-two-g"><div class="kicker">The psychology</div><div class="big"><span class="accent">2</span> CONCEPTS</div></div></div>
+  </div>
+
+  <!-- S9/S10 label bias -->
+  <div id="o-label" class="clip host" data-start="26.05" data-duration="7.15" data-track-index="2" style="z-index:29">
+    <div class="top"><div class="glass numcard" id="o-label-g"><span class="num">01</span><span class="mid">LABEL BIAS</span></div><br>
+      <div class="glass sub" id="o-label-s">Call it <span class="accent2">"AI"</span> and our<br><b>perception</b> changes</div></div>
+  </div>
+
+  <!-- S11/S12 confirmation bias -->
+  <div id="o-conf" class="clip host" data-start="33.35" data-duration="7.6" data-track-index="2" style="z-index:30">
+    <div class="top"><div class="glass numcard" id="o-conf-g"><span class="num">02</span><span class="mid">CONFIRMATION BIAS</span></div><br>
+      <div class="glass sub" id="o-conf-s">We notice only what proves<br>what we <b>already believe</b></div></div>
+  </div>
+
+  <!-- S13 objective vs origin -->
+  <div id="o-q" class="clip host" data-start="41.1" data-duration="6.2" data-track-index="2" style="z-index:31">
+    <div class="top"><div class="glass card" id="o-q-g">
+      <div class="mid" id="o-q-1">JUDGED <span class="accent2">OBJECTIVELY?</span></div>
+      <div class="mid" id="o-q-2" style="margin-top:10px">OR BY ITS <span class="accent">ORIGIN?</span></div></div></div>
+  </div>
+
+  <!-- S14 the question -->
+  <div id="o-era" class="clip host" data-start="47.5" data-duration="3.4" data-track-index="2" style="z-index:32">
+    <div class="top"><div class="glass card" id="o-era-g"><div class="kicker">In the age of AI</div>
+      <div class="mid">A QUESTION<br><span class="accent2">WORTH ASKING</span></div></div></div>
+  </div>
+
+  <!-- S15 CTA -->
+  <div id="o-cta" class="clip host" data-start="51.05" data-duration="6.55" data-track-index="2" style="z-index:33">
+    <div class="glass logo" id="o-cta-logo"><div class="wordmark">Nazil<span class="dot">.</span></div><div class="rule"></div><div class="kicker">AI · Psychology · Tech</div></div>
+    <div style="position:absolute;left:90px;right:90px;top:700px;text-align:center">
+      <div class="glass sub" id="o-cta-1" style="font-size:38px">AI experiments · Psychology<br>Technology insights</div><br>
+      <div class="pill" id="o-cta-2" style="margin-top:24px;background:#E2B865;color:#12100E;box-shadow:0 14px 34px rgba(226,184,101,.4)">FOLLOW FOR MORE</div>
+    </div>
+  </div>
+
+  <audio id="soundtrack" class="clip" data-start="0" data-duration="57.6" data-track-index="9" data-volume="1" src="assets/audio/soundtrack.wav"></audio>
+</div>
+
+<script>
+/* ---------------- timings (seconds on the film; VO placed at +0.1) ---------------- */
+const O = 0.1;
+const T = {
+  s2: 3.17+O, ai: 6.05+O, s3: 7.83+O, colours: 10.51+O, brush: 11.4+O, comp: 13.0+O,
+  s5: 14.91+O, s6: 18.07+O, notai: 18.95+O, s7: 20.11+O, monet: 20.8+O, s8: 23.3+O,
+  s9: 26.0+O, s10: 27.55+O, perception: 32.1+O, s11: 33.29+O, s12: 35.14+O, s12e: 40.7+O,
+  s13: 41.04+O, obj: 42.3+O, origin: 45.3+O, s14: 47.45+O, s15: 51.02+O, follow: 55.7+O, end: 57.6
+};
+
+/* ---------------- 3D gallery (Three.js r149), drawn from time only ---------------- */
+const canvas = document.getElementById("gl");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(1080, 1920, false);
+renderer.outputEncoding = THREE.sRGBEncoding;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x141210);
+scene.fog = new THREE.Fog(0x141210, 13, 32);
+const camera = new THREE.PerspectiveCamera(50, 1080 / 1920, 0.05, 60);
+
+// room
+const wallMat = new THREE.MeshStandardMaterial({ color: 0x2e2822, roughness: 0.92 });
+const floorMat = new THREE.MeshStandardMaterial({ color: 0x1a1612, roughness: 0.6, metalness: 0.05 });
+const back = new THREE.Mesh(new THREE.PlaneGeometry(9, 7), wallMat); back.position.set(0, 3.0, -0.05); back.receiveShadow = true; scene.add(back);
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(9, 36), floorMat); floor.rotation.x = -Math.PI / 2; floor.position.set(0, 0, 16); floor.receiveShadow = true; scene.add(floor);
+const ceil = new THREE.Mesh(new THREE.PlaneGeometry(9, 36), new THREE.MeshStandardMaterial({ color: 0x110f0d, roughness: 1 })); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, 5.2, 16); scene.add(ceil);
+for (const sx of [-2.75, 2.75]) {
+  const w = new THREE.Mesh(new THREE.PlaneGeometry(36, 7), wallMat); w.rotation.y = sx < 0 ? Math.PI / 2 : -Math.PI / 2; w.position.set(sx, 3.0, 16); w.receiveShadow = true; scene.add(w);
+}
+// soft ceiling light strips
+const stripMat = new THREE.MeshBasicMaterial({ color: 0x7a6440 });
+for (let i = 0; i < 9; i++) {
+  
+}
+// floor guide line (gold)
+const line = new THREE.Mesh(new THREE.PlaneGeometry(0.035, 34), new THREE.MeshBasicMaterial({ color: 0xc9a35a })); line.rotation.x = -Math.PI / 2; line.position.set(0, 0.003, 17); scene.add(line);
+
+// lights
+const amb = new THREE.AmbientLight(0x8a7a66, 0.32); scene.add(amb);
+const spot = new THREE.SpotLight(0xffe2bb, 2.4, 16, 0.42, 0.55, 1.2);
+spot.position.set(0, 4.9, 3.6); spot.target.position.set(0, 1.6, 0); spot.castShadow = true; spot.shadow.mapSize.set(1024, 1024);
+scene.add(spot, spot.target);
+const rim = new THREE.PointLight(0x9fb0ff, 0.55, 12, 2); rim.position.set(3.2, 2.8, 2.5); scene.add(rim);
+const fill = new THREE.PointLight(0xd9b26a, 0.4, 14, 2); fill.position.set(-3.2, 1.2, 6); scene.add(fill);
+
+// helpers
+function canvasTex(w, h, draw) {
+  const c = document.createElement("canvas"); c.width = w; c.height = h; draw(c.getContext("2d"), w, h);
+  const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 8; return t;
+}
+function roundRect(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+const PW = 2.4, PH = 2.4 * 1482 / 2000;
+function framedPainting(tex) {
+  const g = new THREE.Group();
+  const paint = new THREE.Mesh(new THREE.PlaneGeometry(PW, PH), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.75 }));
+  paint.position.z = 0.06; paint.castShadow = false; g.add(paint);
+  const fm = new THREE.MeshStandardMaterial({ color: 0xb08d57, metalness: 0.6, roughness: 0.45 });
+  const b = 0.11, d = 0.12;
+  for (const [w, h, x, y] of [[PW + 2 * b, b, 0, PH / 2 + b / 2], [PW + 2 * b, b, 0, -PH / 2 - b / 2], [b, PH, -PW / 2 - b / 2, 0], [b, PH, PW / 2 + b / 2, 0]]) {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), fm); m.position.set(x, y, 0.06); m.castShadow = true; g.add(m);
+  }
+  const dim = new THREE.Mesh(new THREE.PlaneGeometry(PW, PH), new THREE.MeshBasicMaterial({ color: 0x1a1a2e, transparent: true, opacity: 0 }));
+  dim.position.z = 0.065; g.add(dim);
+  g.userData = { paint, dim };
+  return g;
+}
+function ring(color) {
+  const m = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.016, 12, 64), new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0 }));
+  return m;
+}
+const ease = (x) => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
+const eo = (x) => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3);
+const prog = (t, a, d) => Math.min(1, Math.max(0, (t - a) / d));
+const lerp = (a, b, k) => a + (b - a) * k;
+function back1(x) { if (x <= 0) return 0; if (x >= 1) return 1; const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); }
+
+let G1, G2, tagAI, tagAI2, tagMonet, plaque, ringsA = [], ringsB = [], lens, dust; const GALLERY = [], DUST = [];
+
+const ready = (async () => {
+  if (document.fonts && document.fonts.ready) await document.fonts.ready;
+  const loader = new THREE.TextureLoader();
+  const [tex, tex2] = await Promise.all([loader.loadAsync("assets/img/monet_waterlilies.jpg"), loader.loadAsync("assets/img/monet_1906.jpg")]);
+  for (const t of [tex, tex2]) { t.encoding = THREE.sRGBEncoding; t.anisotropy = 8; }
+  G1 = framedPainting(tex); G1.position.set(0, 1.6, 0); scene.add(G1);
+  G2 = framedPainting(tex); G2.position.set(0, 0.85, 0); G2.visible = false; scene.add(G2);
+  // the gallery: six more Monets, each with a plaque and its own spot
+  const GAL = [
+    ["assets/img/m_impression_sunrise.jpg", 1000, 776, "Impression, Sunrise", -1, 4.6],
+    ["assets/img/m_woman_parasol.jpg", 1000, 1242, "Woman with a Parasol", 1, 4.6],
+    ["assets/img/m_japanese_bridge.jpg", 1000, 1250, "The Water-Lily Pond", -1, 10.2],
+    ["assets/img/m_parliament_sunset.jpg", 1000, 903, "Houses of Parliament, Sunset", 1, 10.2],
+    ["assets/img/m_poppy_field.jpg", 1000, 762, "Poppy Field", -1, 15.8],
+    ["assets/img/m_haystacks.jpg", 1000, 588, "Haystacks", 1, 15.8],
+  ];
+  const texs = await Promise.all(GAL.map((g) => loader.loadAsync(g[0])));
+  const fmG = new THREE.MeshStandardMaterial({ color: 0xb08d57, metalness: 0.6, roughness: 0.45 });
+  GAL.forEach(([src, iw, ih, title, side_, z], i) => {
+    const tx = texs[i]; tx.encoding = THREE.sRGBEncoding; tx.anisotropy = 8;
+    const maxW = 1.7, maxH = 1.8; const sc = Math.min(maxW / iw, maxH / ih); const w = iw * sc, h = ih * sc;
+    const g = new THREE.Group();
+    const p = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ map: tx, roughness: 0.78 })); p.position.z = 0.05; g.add(p);
+    const b = 0.08;
+    for (const [fw, fh, x, y] of [[w + 2 * b, b, 0, h / 2 + b / 2], [w + 2 * b, b, 0, -h / 2 - b / 2], [b, h, -w / 2 - b / 2, 0], [b, h, w / 2 + b / 2, 0]]) {
+      const m = new THREE.Mesh(new THREE.BoxGeometry(fw, fh, 0.09), fmG); m.position.set(x, y, 0.05); g.add(m);
+    }
+    const ptex = canvasTex(900, 220, (c, W, H) => {
+      c.fillStyle = "#F4EDE0"; c.fillRect(0, 0, W, H); c.strokeStyle = "#B08D57"; c.lineWidth = 10; c.strokeRect(5, 5, W - 10, H - 10);
+      c.fillStyle = "#1E1A12"; c.textAlign = "center"; c.textBaseline = "middle";
+      c.font = "700 64px 'Playfair Display', serif"; c.fillText("CLAUDE MONET", W / 2, 76);
+      c.font = "italic 400 50px 'Playfair Display', serif"; c.fillText(title, W / 2, 158);
+    });
+    const pl = new THREE.Mesh(new THREE.PlaneGeometry(0.82, 0.2), new THREE.MeshStandardMaterial({ map: ptex, roughness: 0.6 }));
+    pl.position.set(0, -h / 2 - 0.34, 0.03); g.add(pl);
+    g.rotation.y = side_ < 0 ? Math.PI / 2 : -Math.PI / 2;
+    g.position.set(side_ * 2.68, 1.85, z);
+    scene.add(g);
+    const sp = new THREE.SpotLight(0xffe2bb, 0, 5.2, 0.36, 0.7, 1.4);
+    sp.position.set(side_ * 1.25, 4.7, z); sp.target.position.set(side_ * 2.68, 1.75, z); scene.add(sp, sp.target);
+    GALLERY.push({ z, sp });
+  });
+  // dust in the light (seeded, drawn from time)
+  const N = 420, pos = new Float32Array(N * 3);
+  let seed = 7; const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+  for (let i = 0; i < N; i++) DUST.push([lerp(-1.6, 1.6, rnd()), lerp(0.4, 4.6, rnd()), lerp(0.3, 3.2, rnd()), rnd() * 6.28, 0.04 + rnd() * 0.08]);
+  const dg = new THREE.BufferGeometry(); dg.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  const dotTex = canvasTex(64, 64, (c, W, H) => { const gr = c.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, "rgba(255,240,215,1)"); gr.addColorStop(1, "rgba(255,240,215,0)"); c.fillStyle = gr; c.fillRect(0, 0, W, H); });
+  dust = new THREE.Points(dg, new THREE.PointsMaterial({ map: dotTex, color: 0xffe6bf, size: 0.03, transparent: true, opacity: 0.5, depthWrite: false, blending: THREE.AdditiveBlending }));
+  scene.add(dust);
+
+  const tagTex = canvasTex(1024, 300, (g, w, h) => {
+    roundRect(g, 8, 8, w - 16, h - 16, 60); g.fillStyle = "#E4572E"; g.fill();
+    g.lineWidth = 10; g.strokeStyle = "rgba(255,255,255,0.85)"; g.stroke();
+    g.fillStyle = "#fff"; g.font = "900 118px Inter, sans-serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("AI-GENERATED", w / 2, h / 2 + 6);
+  });
+  const monetTex = canvasTex(1024, 300, (g, w, h) => {
+    roundRect(g, 8, 8, w - 16, h - 16, 60); g.fillStyle = "#F4E6C8"; g.fill();
+    g.lineWidth = 10; g.strokeStyle = "#B08D57"; g.stroke();
+    g.fillStyle = "#3A2A10"; g.font = "700 112px 'Playfair Display', serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("CLAUDE MONET", w / 2, h / 2 + 6);
+  });
+  const plaqueTex = canvasTex(1024, 360, (g, w, h) => {
+    g.fillStyle = "#F7F3EA"; g.fillRect(0, 0, w, h); g.strokeStyle = "#B08D57"; g.lineWidth = 14; g.strokeRect(7, 7, w - 14, h - 14);
+    g.fillStyle = "#1E1A12"; g.textAlign = "center"; g.textBaseline = "middle";
+    g.font = "700 104px 'Playfair Display', serif"; g.fillText("CLAUDE MONET", w / 2, 128);
+    g.font = "italic 400 64px 'Playfair Display', serif"; g.fillText("Water Lilies · oil on canvas", w / 2, 250);
+  });
+  const tagGeo = new THREE.PlaneGeometry(1.25, 0.366);
+  tagAI = new THREE.Mesh(tagGeo, new THREE.MeshBasicMaterial({ map: tagTex, transparent: true })); scene.add(tagAI);
+  tagAI2 = new THREE.Mesh(tagGeo, new THREE.MeshBasicMaterial({ map: tagTex, transparent: true })); scene.add(tagAI2);
+  tagMonet = new THREE.Mesh(tagGeo, new THREE.MeshBasicMaterial({ map: monetTex, transparent: true })); scene.add(tagMonet);
+  plaque = new THREE.Mesh(new THREE.PlaneGeometry(1.15, 0.405), new THREE.MeshStandardMaterial({ map: plaqueTex, roughness: 0.6 })); scene.add(plaque);
+
+  for (let i = 0; i < 3; i++) { const r = ring(0xff4d5e); G1.add(r); ringsA.push(r); }
+  for (let i = 0; i < 3; i++) { const r = ring(0xff4d5e); G1.add(r); ringsB.push(r); }
+  lens = new THREE.Group();
+  const lr = new THREE.Mesh(new THREE.TorusGeometry(0.34, 0.022, 14, 72), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0 }));
+  const lg = new THREE.Mesh(new THREE.CircleGeometry(0.33, 64), new THREE.MeshBasicMaterial({ color: 0xbfd4ff, transparent: true, opacity: 0 }));
+  lens.add(lr, lg); lens.userData = { lr, lg }; G1.add(lens);
+})();
+window.__hf = window.__hf || {};
+window.__hf.buildReady = window.__hf.buildReady || {};
+window.__hf.buildReady.gallery = ready;
+
+// camera keys: [t, pos, look]
+const CAM = [
+  [0.0, [0.0, 1.7, 21.0], [0, 1.6, 0]],
+  [1.0, [0.45, 1.68, 15.0], [-2.7, 1.8, 10.2]],
+  [2.1, [-0.45, 1.64, 9.8], [2.7, 1.8, 4.6]],
+  [T.s2, [0, 1.6, 6.0], [0, 1.6, 0]],
+  [T.s3 - 0.4, [0, 1.6, 5.2], [0, 1.6, 0]],
+  [T.s3 + 0.4, [0.18, 1.58, 4.1], [0.1, 1.6, 0]],
+  [T.s5 - 0.3, [-0.1, 1.58, 3.55], [0, 1.6, 0]],
+  [T.s6 - 0.2, [0, 1.6, 3.05], [0, 1.6, 0]],
+  [T.s6 + 0.7, [0, 1.38, 5.0], [0, 1.25, 0]],
+  [T.s8 - 0.3, [0, 1.42, 5.4], [0, 1.3, 0]],
+  [T.s8 + 0.9, [0.4, 1.9, 10.5], [0, 1.6, 0]],
+  [T.s9 + 0.2, [-0.4, 1.9, 9.6], [0, 1.6, 0]],
+  [T.s10 - 0.3, [-0.25, 1.68, 6.0], [0, 1.68, 0]],
+  [T.s11 - 0.1, [0.25, 1.68, 5.6], [0, 1.68, 0]],
+  [T.s11 + 0.6, [0.3, 1.6, 4.4], [0, 1.6, 0]],
+  [T.s12e, [-0.25, 1.6, 4.0], [0, 1.6, 0]],
+  [T.s13 + 0.4, [0, 1.6, 5.1], [0, 1.6, 0]],
+  [T.s14 - 0.2, [0, 1.6, 5.3], [0, 1.6, 0]],
+  [T.s14 + 1.3, [0.45, 1.8, 8.6], [-2.7, 1.8, 4.6]],
+  [T.s15 - 0.1, [-0.45, 1.85, 13.4], [2.7, 1.8, 10.2]],
+  [T.s15 + 1.4, [0, 2.0, 16.5], [0, 1.6, 0]],
+  [T.end, [0, 2.2, 20.5], [0, 1.65, 0]],
+];
+function camAt(t) {
+  let i = 0; while (i < CAM.length - 2 && t > CAM[i + 1][0]) i++;
+  const [ta, pa, la] = CAM[i], [tb, pb, lb] = CAM[i + 1];
+  const k = ease(prog(t, ta, tb - ta));
+  return [pa.map((v, j) => lerp(v, pb[j], k)), la.map((v, j) => lerp(v, lb[j], k))];
+}
+// painting UV -> local coords on the canvas plane
+const uv = (u, v) => [(u - 0.5) * PW, (0.5 - v) * PH];
+const RA = [[0.22, 0.35, 1.0], [0.70, 0.70, 0.9], [0.50, 0.55, 2.2]];   // colours / brush / composition
+const RB = [[0.30, 0.62, 0.8], [0.62, 0.30, 0.8], [0.80, 0.78, 0.8]];   // confirmation-bias "flaws"
+
+function renderAt(t) {
+  if (!G1) return;
+  const [p, l] = camAt(t);
+  camera.position.set(p[0], p[1], p[2]); camera.lookAt(l[0], l[1], l[2]);
+
+  // lighting: dim for the suspense, warm burst on the reveal
+  const dimK = ease(prog(t, T.s5, 2.2)) * (1 - ease(prog(t, T.s6 + 0.7, 0.4)));
+  const burst = Math.max(0, 1 - Math.abs(t - (T.notai + 0.15)) / 0.6);
+  spot.intensity = 2.4 * (1 - 0.6 * dimK) + 1.6 * burst;
+  amb.intensity = 0.35 * (1 - 0.55 * dimK);
+  
+
+  // ---- label-bias layout: two identical paintings stacked
+  const stackIn = ease(prog(t, T.s10 - 0.4, 0.9)), stackOut = ease(prog(t, T.s11 - 0.1, 0.8));
+  const st = stackIn * (1 - stackOut);
+  G1.position.set(0, lerp(1.6, 2.55, st), 0); G1.scale.setScalar(lerp(1, 0.82, st));
+  G2.visible = st > 0.001; G2.position.set(lerp(2.6, 0, st), 0.86, 0); G2.scale.setScalar(0.82);
+  // perception: the "AI" copy loses its light as the voice says "perception"
+  const perc = ease(prog(t, T.perception - 1.4, 1.0)) * (1 - stackOut);
+  G1.userData.dim.material.opacity = 0.6 * perc;
+
+  // ---- objective / origin turns
+  const turn = 0.34 * (ease(prog(t, T.obj, 0.7)) - 2 * ease(prog(t, T.origin, 0.8)) + ease(prog(t, T.s14 - 0.3, 0.7)));
+  G1.rotation.y = turn;
+
+  // ---- AI tag on G1: drops in on "AI-generated", falls on "not AI", back for label bias
+  const tagDrop = back1(prog(t, T.ai, 0.45));
+  const fall = prog(t, T.notai, 0.9);
+  let tx = 0.3, ty = 0.86 + (1 - tagDrop) * 1.6, tz = 0.22, rz = 0.1, op = tagDrop > 0 ? 1 : 0;
+  if (fall > 0) { const f = eo(fall); ty = lerp(0.86, 0.04, f * f); tx = lerp(0.3, 0.9, f); rz = lerp(0.1, -1.0, f); tz = lerp(0.22, 0.9, f); op = 1 - ease(prog(t, T.notai + 1.2, 0.6)); }
+  tagAI.scale.setScalar(0.72); tagAI.position.set(tx, ty, tz); tagAI.rotation.set(fall > 0 ? -1.2 * eo(fall) : 0, 0, rz); tagAI.material.opacity = op; tagAI.visible = op > 0.01 && t < T.s8;
+  // label-bias tags (follow the stacked paintings)
+  const tagIn = back1(prog(t, T.s10 + 0.2, 0.45)) * (1 - stackOut);
+  tagAI2.visible = tagMonet.visible = tagIn > 0.01;
+  tagAI2.position.set(G1.position.x - 0.55, G1.position.y - 0.6, 0.25); tagAI2.rotation.set(0, 0, 0.06); tagAI2.scale.setScalar(0.66 * tagIn);
+  tagMonet.position.set(G2.position.x - 0.55, G2.position.y - 0.6, 0.25); tagMonet.rotation.set(0, 0, 0.06); tagMonet.scale.setScalar(0.66 * tagIn);
+
+  // ---- museum plaque under the painting on "Monet"
+  const pq = eo(prog(t, T.monet - 0.1, 0.6)) * (1 - ease(prog(t, T.s10 - 0.6, 0.4)));
+  plaque.visible = pq > 0.01; plaque.position.set(0, lerp(0.05, 0.3, pq), 0.08); plaque.scale.setScalar(lerp(0.7, 1, pq));
+  plaque.material.opacity = pq; plaque.material.transparent = true;
+
+  // ---- critique rings (on the words), cleared on the reveal
+  const clear = ease(prog(t, T.notai - 0.1, 0.5));
+  [T.colours, T.brush, T.comp].forEach((ta, i) => {
+    const [u, v, s] = RA[i]; const [x, y] = uv(u, v); const r = ringsA[i];
+    const k = back1(prog(t, ta, 0.4));
+    r.position.set(x, y, 0.08); r.scale.setScalar(s * (k + clear * 0.6)); r.material.opacity = Math.min(1, k) * (1 - clear); r.visible = r.material.opacity > 0.01;
+  });
+
+  // ---- confirmation bias: a lens scans, only "flaws" light up
+  const lensOn = ease(prog(t, T.s12 - 0.2, 0.4)) * (1 - ease(prog(t, T.s12e - 0.1, 0.4)));
+  const path = [[0.12, 0.25], [0.30, 0.62], [0.62, 0.30], [0.80, 0.78], [0.9, 0.5]];
+  const lp = prog(t, T.s12, T.s12e - T.s12 - 0.2) * (path.length - 1);
+  const li = Math.min(path.length - 2, Math.floor(lp)), lf = ease(lp - li);
+  const [lu, lv] = [lerp(path[li][0], path[li + 1][0], lf), lerp(path[li][1], path[li + 1][1], lf)];
+  const [lx, ly] = uv(lu, lv); lens.position.set(lx, ly, 0.1);
+  lens.userData.lr.material.opacity = lensOn; lens.userData.lg.material.opacity = 0.18 * lensOn; lens.visible = lensOn > 0.01;
+  RB.forEach(([u, v, s], i) => {
+    const hit = T.s12 + (i + 1) * (T.s12e - T.s12 - 0.2) / (path.length - 1);
+    const k = back1(prog(t, hit - 0.15, 0.35)) * (1 - ease(prog(t, T.s13 - 0.2, 0.4)));
+    const [x, y] = uv(u, v); const r = ringsB[i];
+    r.position.set(x, y, 0.08); r.scale.setScalar(s * Math.max(0.001, k)); r.material.opacity = Math.min(1, k); r.visible = k > 0.01;
+  });
+
+  // gallery spots: each switches on when the camera first passes it, dims with the suspense, glows on the reveal
+  GALLERY.forEach(({ z, sp }) => {
+    const on = ease(prog(t, Math.max(0, (21.0 - (z + 4.5)) / 15.0 * 2.4), 0.35));
+    sp.intensity = 1.7 * on * (1 - 0.75 * dimK) + 0.8 * burst;
+  });
+  // dust
+  if (dust) {
+    const a = dust.geometry.attributes.position.array;
+    DUST.forEach(([x, y, z, ph, sp], i) => {
+      a[i * 3] = x + 0.12 * Math.sin(t * 0.21 + ph);
+      a[i * 3 + 1] = 0.4 + ((y - 0.4 + t * sp) % 4.2);
+      a[i * 3 + 2] = z + 0.1 * Math.cos(t * 0.17 + ph);
+    });
+    dust.geometry.attributes.position.needsUpdate = true;
+  }
+  renderer.render(scene, camera);
+}
+window.addEventListener("hf-seek", (e) => { const t = e.detail.time; if (G1) renderAt(t); else e.detail.waitUntil(ready.then(() => renderAt(t))); });
+ready.then(() => renderAt(0));
+
+/* ---------------- overlays (GSAP) ---------------- */
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+const cin = (sel, t, d = 0.55) => tl.fromTo(sel, { opacity: 0, y: 26, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: d, ease: "power3.out" }, t);
+const cout = (sel, t, d = 0.26) => tl.to(sel, { opacity: 0, y: -10, scale: 0.98, duration: d, ease: "power2.in" }, t);
+const fin = (sel, t) => tl.fromTo(sel, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, t);
+
+tl.fromTo("#o-hook-g", { scale: 1.05 }, { scale: 1, duration: 0.6, ease: "expo.out" }, 0);
+cout("#o-hook-g", 2.45);
+cin("#o-post-g", 3.2); tl.fromTo("#o-post-2", { opacity: 0.25 }, { opacity: 1, duration: 0.3 }, T.ai - 0.35); cout("#o-post-g", 7.4);
+cin("#o-flaws-g", 7.9); cout("#o-flaws-g", 14.35);
+cin("#o-b1-g", 10.55, 0.45); cin("#o-b2-g", 11.45, 0.45); cin("#o-b3-g", 13.05, 0.45);
+cout(["#o-b1-g", "#o-b2-g", "#o-b3-g"], 14.35);
+cin("#o-rev-g", 14.95); cout("#o-rev-g", 17.6);
+cin("#o-twist-g", 18.1); cin("#o-twist-2", T.s7, 0.5);
+cout(["#o-twist-g", "#o-twist-2"], 23.0);
+cin("#o-two-g", 23.35); cout("#o-two-g", 25.65);
+cin("#o-label-g", 26.05); fin("#o-label-s", T.s10 + 0.2); cout(["#o-label-g", "#o-label-s"], 32.9);
+cin("#o-conf-g", 33.35); fin("#o-conf-s", T.s12); cout(["#o-conf-g", "#o-conf-s"], 40.7);
+cin("#o-q-g", 41.1); tl.fromTo("#o-q-1", { opacity: 0.25 }, { opacity: 1, duration: 0.3 }, T.obj - 0.1);
+tl.fromTo("#o-q-2", { opacity: 0.25 }, { opacity: 1, duration: 0.3 }, T.origin - 0.1); cout("#o-q-g", 47.0);
+cin("#o-era-g", 47.5); cout("#o-era-g", 50.6);
+cin("#o-cta-logo", 51.05, 0.7); fin("#o-cta-1", 51.6);
+tl.fromTo("#o-cta-2", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, T.follow - 0.1);
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>

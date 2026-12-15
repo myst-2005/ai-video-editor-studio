@@ -1,0 +1,170 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "Run a timed quiz and see exactly where the class went wrong.",
+ "words": [
+  {
+   "text": "Run",
+   "start": 0.16,
+   "end": 0.32,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.32,
+   "end": 0.38,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "a",
+   "start": 0.38,
+   "end": 0.42,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.42,
+   "end": 0.5,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "timed",
+   "start": 0.5,
+   "end": 0.78,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.78,
+   "end": 0.86,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "quiz",
+   "start": 0.86,
+   "end": 1.18,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.18,
+   "end": 1.32,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "and",
+   "start": 1.32,
+   "end": 1.44,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.44,
+   "end": 1.5,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "see",
+   "start": 1.5,
+   "end": 1.64,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.64,
+   "end": 1.7,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "exactly",
+   "start": 1.72,
+   "end": 2.68,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.68,
+   "end": 2.9,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "where",
+   "start": 2.9,
+   "end": 3.02,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.02,
+   "end": 3.06,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "the",
+   "start": 3.06,
+   "end": 3.14,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.14,
+   "end": 3.18,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "class",
+   "start": 3.18,
+   "end": 3.46,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.46,
+   "end": 3.5,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "went",
+   "start": 3.52,
+   "end": 3.7,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.7,
+   "end": 3.74,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "wrong.",
+   "start": 3.74,
+   "end": 3.98,
+   "type": "word",
+   "logprob": 0.0
+  }
+ ],
+ "transcription_id": "EcfXIi6muAqqaglbk6Ru",
+ "audio_duration_secs": 4.0
+}

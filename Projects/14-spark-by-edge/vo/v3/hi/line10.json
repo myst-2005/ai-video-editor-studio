@@ -1,0 +1,156 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "Competitive live leaderboard के साथ हर class बनाइए मजेदार और interesting.",
+ "words": [
+  {
+   "text": "Competitive",
+   "start": 0.1,
+   "end": 0.64,
+   "type": "word",
+   "logprob": -0.0045998236164450645
+  },
+  {
+   "text": " ",
+   "start": 0.64,
+   "end": 0.72,
+   "type": "spacing",
+   "logprob": -0.018356677144765854
+  },
+  {
+   "text": "live",
+   "start": 0.72,
+   "end": 0.92,
+   "type": "word",
+   "logprob": -0.018356677144765854
+  },
+  {
+   "text": " ",
+   "start": 0.92,
+   "end": 0.98,
+   "type": "spacing",
+   "logprob": -0.16285066306591034
+  },
+  {
+   "text": "leaderboard",
+   "start": 0.98,
+   "end": 1.44,
+   "type": "word",
+   "logprob": -0.16285066306591034
+  },
+  {
+   "text": " ",
+   "start": 1.44,
+   "end": 1.48,
+   "type": "spacing",
+   "logprob": -8.34430247778073e-05
+  },
+  {
+   "text": "के",
+   "start": 1.48,
+   "end": 1.6,
+   "type": "word",
+   "logprob": -8.34430247778073e-05
+  },
+  {
+   "text": " ",
+   "start": 1.6,
+   "end": 1.62,
+   "type": "spacing",
+   "logprob": -3.4927710657939315e-05
+  },
+  {
+   "text": "साथ",
+   "start": 1.64,
+   "end": 1.94,
+   "type": "word",
+   "logprob": -3.4927710657939315e-05
+  },
+  {
+   "text": " ",
+   "start": 1.94,
+   "end": 2.02,
+   "type": "spacing",
+   "logprob": -0.0029068617150187492
+  },
+  {
+   "text": "हर",
+   "start": 2.02,
+   "end": 2.16,
+   "type": "word",
+   "logprob": -0.0029068617150187492
+  },
+  {
+   "text": " ",
+   "start": 2.16,
+   "end": 2.24,
+   "type": "spacing",
+   "logprob": -0.003818840254098177
+  },
+  {
+   "text": "class",
+   "start": 2.24,
+   "end": 2.48,
+   "type": "word",
+   "logprob": -0.003818840254098177
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.52,
+   "type": "spacing",
+   "logprob": -0.0019024383509531617
+  },
+  {
+   "text": "बनाइए",
+   "start": 2.52,
+   "end": 2.9,
+   "type": "word",
+   "logprob": -0.0015970597742125392
+  },
+  {
+   "text": " ",
+   "start": 2.9,
+   "end": 2.96,
+   "type": "spacing",
+   "logprob": -0.30242252349853516
+  },
+  {
+   "text": "मजेदार",
+   "start": 2.96,
+   "end": 3.48,
+   "type": "word",
+   "logprob": -0.30242252349853516
+  },
+  {
+   "text": " ",
+   "start": 3.48,
+   "end": 3.54,
+   "type": "spacing",
+   "logprob": -6.305972783593461e-05
+  },
+  {
+   "text": "और",
+   "start": 3.54,
+   "end": 3.64,
+   "type": "word",
+   "logprob": -6.305972783593461e-05
+  },
+  {
+   "text": " ",
+   "start": 3.64,
+   "end": 3.68,
+   "type": "spacing",
+   "logprob": -0.00214406312443316
+  },
+  {
+   "text": "interesting.",
+   "start": 3.68,
+   "end": 3.98,
+   "type": "word",
+   "logprob": -0.0019980084228639803
+  }
+ ],
+ "transcription_id": "D2GfJmDEAsxhOsM7Mg5X",
+ "audio_duration_secs": 4.0
+}

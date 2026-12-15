@@ -1,0 +1,229 @@
+{
+"clip": "IMG_0896",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 17.78,
+"text": "So guys, this is like literally from finance sector to health sector, disaster sector, workforce sector, analytics, diabetes, they can include AI in everything.",
+"avg_logprob": -0.49,
+"no_speech_prob": 0.01,
+"words": [
+{
+"text": "So",
+"start": 0.0,
+"end": 0.0,
+"p": 0.35
+},
+{
+"text": "guys,",
+"start": 0.0,
+"end": 0.14,
+"p": 0.64
+},
+{
+"text": "this",
+"start": 0.32,
+"end": 0.76,
+"p": 0.33
+},
+{
+"text": "is",
+"start": 0.76,
+"end": 1.08,
+"p": 0.88
+},
+{
+"text": "like",
+"start": 1.08,
+"end": 1.32,
+"p": 0.17
+},
+{
+"text": "literally",
+"start": 1.32,
+"end": 2.6,
+"p": 0.32
+},
+{
+"text": "from",
+"start": 2.6,
+"end": 3.66,
+"p": 0.44
+},
+{
+"text": "finance",
+"start": 3.66,
+"end": 4.06,
+"p": 0.3
+},
+{
+"text": "sector",
+"start": 4.06,
+"end": 4.48,
+"p": 0.77
+},
+{
+"text": "to",
+"start": 4.48,
+"end": 4.72,
+"p": 0.68
+},
+{
+"text": "health",
+"start": 4.72,
+"end": 5.02,
+"p": 0.83
+},
+{
+"text": "sector,",
+"start": 5.02,
+"end": 5.56,
+"p": 0.88
+},
+{
+"text": "disaster",
+"start": 6.0,
+"end": 7.3,
+"p": 0.83
+},
+{
+"text": "sector,",
+"start": 7.3,
+"end": 8.04,
+"p": 0.93
+},
+{
+"text": "workforce",
+"start": 8.7,
+"end": 10.0,
+"p": 0.85
+},
+{
+"text": "sector,",
+"start": 10.0,
+"end": 10.8,
+"p": 0.89
+},
+{
+"text": "analytics,",
+"start": 11.38,
+"end": 12.02,
+"p": 0.57
+},
+{
+"text": "diabetes,",
+"start": 12.62,
+"end": 14.24,
+"p": 0.7
+},
+{
+"text": "they",
+"start": 14.88,
+"end": 15.66,
+"p": 0.24
+},
+{
+"text": "can",
+"start": 15.66,
+"end": 16.76,
+"p": 0.51
+},
+{
+"text": "include",
+"start": 16.76,
+"end": 16.76,
+"p": 0.41
+},
+{
+"text": "AI",
+"start": 16.76,
+"end": 16.98,
+"p": 0.55
+},
+{
+"text": "in",
+"start": 16.98,
+"end": 17.14,
+"p": 0.54
+},
+{
+"text": "everything.",
+"start": 17.14,
+"end": 17.78,
+"p": 0.64
+}
+]
+},
+{
+"start": 17.96,
+"end": 22.71,
+"text": "Which is one of the really good thing about Dubai.",
+"avg_logprob": -0.49,
+"no_speech_prob": 0.01,
+"words": [
+{
+"text": "Which",
+"start": 17.96,
+"end": 18.42,
+"p": 0.67
+},
+{
+"text": "is",
+"start": 18.42,
+"end": 18.56,
+"p": 1.0
+},
+{
+"text": "one",
+"start": 18.56,
+"end": 18.74,
+"p": 0.81
+},
+{
+"text": "of",
+"start": 18.74,
+"end": 18.96,
+"p": 0.99
+},
+{
+"text": "the",
+"start": 18.96,
+"end": 19.08,
+"p": 0.96
+},
+{
+"text": "really",
+"start": 19.08,
+"end": 20.3,
+"p": 0.95
+},
+{
+"text": "good",
+"start": 21.55,
+"end": 21.91,
+"p": 0.99
+},
+{
+"text": "thing",
+"start": 21.91,
+"end": 22.13,
+"p": 0.56
+},
+{
+"text": "about",
+"start": 22.13,
+"end": 22.31,
+"p": 0.93
+},
+{
+"text": "Dubai.",
+"start": 22.31,
+"end": 22.71,
+"p": 0.96
+}
+]
+}
+]
+}

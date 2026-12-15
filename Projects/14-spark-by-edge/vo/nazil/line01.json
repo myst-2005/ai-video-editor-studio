@@ -1,0 +1,114 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "online class നടുവിൽ അനിത ടീച്ചർ ചോദിക്കുന്നു എല്ലാവർക്കും മനസ്സിലായോ.",
+ "words": [
+  {
+   "text": "online",
+   "start": 0.14,
+   "end": 0.5,
+   "type": "word",
+   "logprob": -0.6434515714645386
+  },
+  {
+   "text": " ",
+   "start": 0.5,
+   "end": 0.56,
+   "type": "spacing",
+   "logprob": -0.0576118640601635
+  },
+  {
+   "text": "class",
+   "start": 0.56,
+   "end": 0.78,
+   "type": "word",
+   "logprob": -0.0576118640601635
+  },
+  {
+   "text": " ",
+   "start": 0.78,
+   "end": 0.82,
+   "type": "spacing",
+   "logprob": -0.7758281826972961
+  },
+  {
+   "text": "നടുവിൽ",
+   "start": 1.02,
+   "end": 1.32,
+   "type": "word",
+   "logprob": -0.23394180120279393
+  },
+  {
+   "text": " ",
+   "start": 1.32,
+   "end": 1.66,
+   "type": "spacing",
+   "logprob": -0.16140100359916687
+  },
+  {
+   "text": "അനിത",
+   "start": 1.66,
+   "end": 1.9,
+   "type": "word",
+   "logprob": -0.08272542455233634
+  },
+  {
+   "text": " ",
+   "start": 1.9,
+   "end": 2.06,
+   "type": "spacing",
+   "logprob": -0.6523244976997375
+  },
+  {
+   "text": "ടീച്ചർ",
+   "start": 2.08,
+   "end": 2.34,
+   "type": "word",
+   "logprob": -0.21792571019614115
+  },
+  {
+   "text": " ",
+   "start": 2.34,
+   "end": 2.42,
+   "type": "spacing",
+   "logprob": -0.00064876489341259
+  },
+  {
+   "text": "ചോദിക്കുന്നു",
+   "start": 2.42,
+   "end": 2.88,
+   "type": "word",
+   "logprob": -0.00046618245081238757
+  },
+  {
+   "text": " ",
+   "start": 2.88,
+   "end": 3.7,
+   "type": "spacing",
+   "logprob": -0.26866981387138367
+  },
+  {
+   "text": "എല്ലാവർക്കും",
+   "start": 3.7,
+   "end": 4.2,
+   "type": "word",
+   "logprob": -0.1348632210380553
+  },
+  {
+   "text": " ",
+   "start": 4.2,
+   "end": 4.24,
+   "type": "spacing",
+   "logprob": -0.005271582398563623
+  },
+  {
+   "text": "മനസ്സിലായോ.",
+   "start": 4.24,
+   "end": 4.76,
+   "type": "word",
+   "logprob": -0.04029883880337531
+  }
+ ],
+ "transcription_id": "KUb8WqKMs5slGZEA8FBr",
+ "audio_duration_secs": 4.8
+}

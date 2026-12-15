@@ -1,0 +1,142 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "competetive ആയ ഒരു live leaderboard class ഇനി രസകരവും interesting ഉം.",
+ "words": [
+  {
+   "text": "competetive",
+   "start": 0.1,
+   "end": 0.8,
+   "type": "word",
+   "logprob": -0.7025438786738298
+  },
+  {
+   "text": " ",
+   "start": 0.8,
+   "end": 0.88,
+   "type": "spacing",
+   "logprob": -0.03405211493372917
+  },
+  {
+   "text": "ആയ",
+   "start": 0.9,
+   "end": 1.12,
+   "type": "word",
+   "logprob": -0.03405211493372917
+  },
+  {
+   "text": " ",
+   "start": 1.12,
+   "end": 1.24,
+   "type": "spacing",
+   "logprob": -0.0019624039996415377
+  },
+  {
+   "text": "ഒരു",
+   "start": 1.26,
+   "end": 1.42,
+   "type": "word",
+   "logprob": -0.0019624039996415377
+  },
+  {
+   "text": " ",
+   "start": 1.42,
+   "end": 1.5,
+   "type": "spacing",
+   "logprob": -0.023575235158205032
+  },
+  {
+   "text": "live",
+   "start": 1.5,
+   "end": 1.82,
+   "type": "word",
+   "logprob": -0.023575235158205032
+  },
+  {
+   "text": " ",
+   "start": 1.82,
+   "end": 1.88,
+   "type": "spacing",
+   "logprob": -0.58846515417099
+  },
+  {
+   "text": "leaderboard",
+   "start": 1.88,
+   "end": 2.44,
+   "type": "word",
+   "logprob": -0.58846515417099
+  },
+  {
+   "text": " ",
+   "start": 2.44,
+   "end": 3.08,
+   "type": "spacing",
+   "logprob": -0.9668787717819214
+  },
+  {
+   "text": "class",
+   "start": 3.08,
+   "end": 3.48,
+   "type": "word",
+   "logprob": -0.9668787717819214
+  },
+  {
+   "text": " ",
+   "start": 3.48,
+   "end": 3.54,
+   "type": "spacing",
+   "logprob": -0.04997209087014198
+  },
+  {
+   "text": "ഇനി",
+   "start": 3.56,
+   "end": 3.82,
+   "type": "word",
+   "logprob": -0.04997209087014198
+  },
+  {
+   "text": " ",
+   "start": 3.82,
+   "end": 3.98,
+   "type": "spacing",
+   "logprob": -0.002334252465516329
+  },
+  {
+   "text": "രസകരവും",
+   "start": 3.98,
+   "end": 4.56,
+   "type": "word",
+   "logprob": -0.002606570329849741
+  },
+  {
+   "text": " ",
+   "start": 4.56,
+   "end": 4.76,
+   "type": "spacing",
+   "logprob": -0.005397627595812082
+  },
+  {
+   "text": "interesting",
+   "start": 4.76,
+   "end": 5.36,
+   "type": "word",
+   "logprob": -0.005397627595812082
+  },
+  {
+   "text": " ",
+   "start": 5.36,
+   "end": 5.38,
+   "type": "spacing",
+   "logprob": -0.45532649755477905
+  },
+  {
+   "text": "ഉം.",
+   "start": 5.38,
+   "end": 5.42,
+   "type": "word",
+   "logprob": -0.37707069954679656
+  }
+ ],
+ "transcription_id": "jB5M6wKPTiM60YKNIuZx",
+ "audio_duration_secs": 5.44
+}

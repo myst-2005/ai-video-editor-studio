@@ -1,0 +1,100 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ഫോണിലോ ലാപ്ടോപ്പിലോ സ്റ്റുഡൻസ് ജോയിൻ ചെയ്യും. അക്കൗണ്ട് വേണ്ട.",
+ "words": [
+  {
+   "text": "ഫോണിലോ",
+   "start": 0.12,
+   "end": 0.7,
+   "type": "word",
+   "logprob": -0.25
+  },
+  {
+   "text": " ",
+   "start": 0.7,
+   "end": 0.8,
+   "type": "spacing",
+   "logprob": -0.08
+  },
+  {
+   "text": "ലാപ്ടോപ്പിലോ",
+   "start": 0.8,
+   "end": 1.5,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 1.5,
+   "end": 1.6,
+   "type": "spacing",
+   "logprob": -0.25
+  },
+  {
+   "text": "സ്റ്റുഡൻസ്",
+   "start": 1.6,
+   "end": 2.04,
+   "type": "word",
+   "logprob": -0.42
+  },
+  {
+   "text": " ",
+   "start": 2.04,
+   "end": 2.12,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "ജോയിൻ",
+   "start": 2.14,
+   "end": 2.38,
+   "type": "word",
+   "logprob": -0.02
+  },
+  {
+   "text": " ",
+   "start": 2.38,
+   "end": 2.44,
+   "type": "spacing",
+   "logprob": -0.09
+  },
+  {
+   "text": "ചെയ്യും.",
+   "start": 2.44,
+   "end": 2.64,
+   "type": "word",
+   "logprob": -0.1
+  },
+  {
+   "text": " ",
+   "start": 2.64,
+   "end": 3.16,
+   "type": "spacing",
+   "logprob": -0.03
+  },
+  {
+   "text": "അക്കൗണ്ട്",
+   "start": 3.16,
+   "end": 3.56,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 3.56,
+   "end": 3.6,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "വേണ്ട.",
+   "start": 3.6,
+   "end": 3.88,
+   "type": "word",
+   "logprob": -0.01
+  }
+ ],
+ "transcription_id": "x1qYQUHnNZuJrwHeV2h2",
+ "audio_duration_secs": 4.32
+}

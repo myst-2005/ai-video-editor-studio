@@ -1,0 +1,72 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ക്ലാസിനിടയിൽ എല്ലാവർക്കും മനസ്സിലായോ എന്ന് ചോദിച്ചാൽ.",
+ "words": [
+  {
+   "text": "ക്ലാസിനിടയിൽ",
+   "start": 0.12,
+   "end": 0.88,
+   "type": "word",
+   "logprob": -0.10677574860164896
+  },
+  {
+   "text": " ",
+   "start": 0.88,
+   "end": 1.34,
+   "type": "spacing",
+   "logprob": -0.035563211888074875
+  },
+  {
+   "text": "എല്ലാവർക്കും",
+   "start": 1.34,
+   "end": 1.86,
+   "type": "word",
+   "logprob": -0.017976392484949127
+  },
+  {
+   "text": " ",
+   "start": 1.86,
+   "end": 1.9,
+   "type": "spacing",
+   "logprob": -0.006063281558454037
+  },
+  {
+   "text": "മനസ്സിലായോ",
+   "start": 1.9,
+   "end": 2.54,
+   "type": "word",
+   "logprob": -0.0060469542455393824
+  },
+  {
+   "text": " ",
+   "start": 2.54,
+   "end": 2.84,
+   "type": "spacing",
+   "logprob": -0.04189872369170189
+  },
+  {
+   "text": "എന്ന്",
+   "start": 2.84,
+   "end": 3.02,
+   "type": "word",
+   "logprob": -0.04189872369170189
+  },
+  {
+   "text": " ",
+   "start": 3.02,
+   "end": 3.1,
+   "type": "spacing",
+   "logprob": -0.0010056205792352557
+  },
+  {
+   "text": "ചോദിച്ചാൽ.",
+   "start": 3.1,
+   "end": 3.62,
+   "type": "word",
+   "logprob": -0.043789992724487095
+  }
+ ],
+ "transcription_id": "tm4PrwcjnJzVVrWNEr85",
+ "audio_duration_secs": 3.68
+}

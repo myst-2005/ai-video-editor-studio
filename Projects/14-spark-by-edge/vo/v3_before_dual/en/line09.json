@@ -1,0 +1,156 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "Even the quiet ones answer, and you see who needs help.",
+ "words": [
+  {
+   "text": "Even",
+   "start": 0.12,
+   "end": 0.34,
+   "type": "word",
+   "logprob": -0.0001652104256208986
+  },
+  {
+   "text": " ",
+   "start": 0.34,
+   "end": 0.38,
+   "type": "spacing",
+   "logprob": -7.152555099310121e-07
+  },
+  {
+   "text": "the",
+   "start": 0.38,
+   "end": 0.48,
+   "type": "word",
+   "logprob": -7.152555099310121e-07
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.54,
+   "type": "spacing",
+   "logprob": -1.7523612768854946e-05
+  },
+  {
+   "text": "quiet",
+   "start": 0.54,
+   "end": 0.9,
+   "type": "word",
+   "logprob": -1.7523612768854946e-05
+  },
+  {
+   "text": " ",
+   "start": 0.9,
+   "end": 0.98,
+   "type": "spacing",
+   "logprob": -3.0040289857424796e-05
+  },
+  {
+   "text": "ones",
+   "start": 1.0,
+   "end": 1.3,
+   "type": "word",
+   "logprob": -3.0040289857424796e-05
+  },
+  {
+   "text": " ",
+   "start": 1.3,
+   "end": 1.38,
+   "type": "spacing",
+   "logprob": -5.3165931603871286e-05
+  },
+  {
+   "text": "answer,",
+   "start": 1.4,
+   "end": 1.74,
+   "type": "word",
+   "logprob": -0.007251913380709344
+  },
+  {
+   "text": " ",
+   "start": 1.74,
+   "end": 1.76,
+   "type": "spacing",
+   "logprob": -2.264974000354414e-06
+  },
+  {
+   "text": "and",
+   "start": 2.72,
+   "end": 2.82,
+   "type": "word",
+   "logprob": -2.264974000354414e-06
+  },
+  {
+   "text": " ",
+   "start": 2.82,
+   "end": 2.86,
+   "type": "spacing",
+   "logprob": -1.1920922133867862e-06
+  },
+  {
+   "text": "you",
+   "start": 2.86,
+   "end": 2.94,
+   "type": "word",
+   "logprob": -1.1920922133867862e-06
+  },
+  {
+   "text": " ",
+   "start": 2.94,
+   "end": 3.0,
+   "type": "spacing",
+   "logprob": -5.960462772236497e-07
+  },
+  {
+   "text": "see",
+   "start": 3.0,
+   "end": 3.12,
+   "type": "word",
+   "logprob": -5.960462772236497e-07
+  },
+  {
+   "text": " ",
+   "start": 3.12,
+   "end": 3.16,
+   "type": "spacing",
+   "logprob": -5.125986263010418e-06
+  },
+  {
+   "text": "who",
+   "start": 3.16,
+   "end": 3.24,
+   "type": "word",
+   "logprob": -5.125986263010418e-06
+  },
+  {
+   "text": " ",
+   "start": 3.24,
+   "end": 3.28,
+   "type": "spacing",
+   "logprob": -1.2874520507466514e-05
+  },
+  {
+   "text": "needs",
+   "start": 3.28,
+   "end": 3.48,
+   "type": "word",
+   "logprob": -1.2874520507466514e-05
+  },
+  {
+   "text": " ",
+   "start": 3.48,
+   "end": 3.52,
+   "type": "spacing",
+   "logprob": -1.2040065485052764e-05
+  },
+  {
+   "text": "help.",
+   "start": 3.52,
+   "end": 3.8,
+   "type": "word",
+   "logprob": -3.4998179762624206e-05
+  }
+ ],
+ "transcription_id": "dGy8DNHKLQideFiFrpnr",
+ "audio_duration_secs": 3.84
+}

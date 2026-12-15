@@ -1,0 +1,174 @@
+{
+ "name": "AntiMid_Product_Video_16x9",
+ "format": "16:9",
+ "brand": {
+  "name": "Anti Mid",
+  "mark": "assets/logo_mark.png"
+ },
+ "theme": {
+  "accent": "#7B4DFF",
+  "dark": "#0C0B12",
+  "light": "#F4F2FA",
+  "ink": "#0C0B12",
+  "paper": "#ECEAF4",
+  "font": "Inter Tight"
+ },
+ "music": {
+  "synth": true,
+  "bpm": 112
+ },
+ "vo": {
+  "post": 0.2,
+  "hold": 1.6
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "vo": "8 AM. Your wardrobe is full.",
+   "say": "Eight A M. Your wardrobe is full.",
+   "text": "8 AM.|Your wardrobe is *full.*"
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "mode": "type",
+   "vo": "And you still have nothing to wear.",
+   "text": "And you still have|[nothing to wear.]"
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "vo": "So you end up looking mid.",
+   "text": "So you end up looking _mid._"
+  },
+  {
+   "type": "hero",
+   "vo": "Meet"
+  },
+  {
+   "type": "logo",
+   "vo": "Anti Mid. Your AI personal stylist.",
+   "tagline": "Your AI|personal stylist.",
+   "dur": 2.6
+  },
+  {
+   "type": "phone",
+   "bg": "accent",
+   "src": "assets/screens/scan.png",
+   "cam": "rise",
+   "status": "dark",
+   "vo": "Snap your wardrobe once.",
+   "text": "Snap your|wardrobe once.",
+   "side": "left",
+   "dur": 2.4
+  },
+  {
+   "type": "phone",
+   "bg": "light",
+   "src": "assets/screens/profile.png",
+   "cam": "hero",
+   "flip": true,
+   "status": "dark",
+   "vo": "Add your skin tone and style.",
+   "text": "Add your [skin tone]|and style.",
+   "side": "right",
+   "dur": 2.4,
+   "say": "Add your skin tone, and your style."
+  },
+  {
+   "type": "phone",
+   "bg": "dark",
+   "src": "assets/screens/today.png",
+   "cam": "hero",
+   "status": "dark",
+   "vo": "Every morning, you get a complete look.",
+   "text": "Every morning,|a [complete look.]",
+   "side": "left",
+   "dur": 2.6
+  },
+  {
+   "type": "phone",
+   "bg": "accent",
+   "src": "assets/screens/today.png",
+   "cam": "closeup",
+   "to": [
+    0.03,
+    0.31,
+    0.94,
+    0.55
+   ],
+   "fill": 0.8,
+   "status": "dark",
+   "vo": "Outfit, shoes, skincare, even fragrance.",
+   "dur": 2.6
+  },
+  {
+   "type": "phone",
+   "bg": "light",
+   "src": "assets/screens/plan.png",
+   "cam": "hero",
+   "flip": true,
+   "status": "dark",
+   "vo": "Planned around your calendar.",
+   "text": "Planned around|your [calendar.]",
+   "side": "right",
+   "dur": 2.4
+  },
+  {
+   "type": "phone",
+   "bg": "dark",
+   "src": "assets/screens/shop.png",
+   "cam": "rise",
+   "status": "dark",
+   "vo": "Missing a piece? Buy it in one tap.",
+   "text": "Missing a piece?|[Buy it] in one tap.",
+   "side": "left",
+   "dur": 2.6
+  },
+  {
+   "type": "cards",
+   "bg": "dark",
+   "vo": "From Myntra, Amazon and Flipkart.",
+   "say": "From Myntra, Amazon, and Flipkart.",
+   "text": "Shop the gap from",
+   "layout": "row",
+   "dur": 2.6,
+   "items": [
+    {
+     "src": "assets/stores/card_myntra.png",
+     "at": 0.3
+    },
+    {
+     "src": "assets/stores/card_amazon.png",
+     "at": 0.85
+    },
+    {
+     "src": "assets/stores/card_flipkart.png",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "type": "phone",
+   "bg": "accent",
+   "src": "assets/screens/tryon.png",
+   "cam": "hero",
+   "flip": true,
+   "status": "dark",
+   "vo": "And next, virtual try-on.",
+   "text": "Next:|virtual try-on.",
+   "side": "right",
+   "dur": 2.4
+  },
+  {
+   "type": "text",
+   "bg": "light",
+   "vo": "Anti Mid. Never look mid again.",
+   "text": "@brand",
+   "size": 150,
+   "weight": 700,
+   "sub": "Never look mid again."
+  }
+ ]
+}

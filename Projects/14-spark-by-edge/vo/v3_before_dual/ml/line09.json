@@ -1,0 +1,100 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "മിണ്ടാത്തവരും answer ചെയ്യും. ആർക്കാണ് help വേണ്ടതെന്നും അറിയാം.",
+ "words": [
+  {
+   "text": "മിണ്ടാത്തവരും",
+   "start": 0.1,
+   "end": 0.86,
+   "type": "word",
+   "logprob": -0.004442117969469668
+  },
+  {
+   "text": " ",
+   "start": 0.86,
+   "end": 0.92,
+   "type": "spacing",
+   "logprob": -0.014806029386818409
+  },
+  {
+   "text": "answer",
+   "start": 0.92,
+   "end": 1.24,
+   "type": "word",
+   "logprob": -0.014806029386818409
+  },
+  {
+   "text": " ",
+   "start": 1.24,
+   "end": 1.32,
+   "type": "spacing",
+   "logprob": -0.006578692700713873
+  },
+  {
+   "text": "ചെയ്യും.",
+   "start": 1.32,
+   "end": 1.5,
+   "type": "word",
+   "logprob": -0.03256969891663175
+  },
+  {
+   "text": " ",
+   "start": 1.5,
+   "end": 2.26,
+   "type": "spacing",
+   "logprob": -0.0012947280192747712
+  },
+  {
+   "text": "ആർക്കാണ്",
+   "start": 2.26,
+   "end": 2.76,
+   "type": "word",
+   "logprob": -0.01669910344935488
+  },
+  {
+   "text": " ",
+   "start": 2.76,
+   "end": 2.84,
+   "type": "spacing",
+   "logprob": -0.014934401959180832
+  },
+  {
+   "text": "help",
+   "start": 2.84,
+   "end": 3.14,
+   "type": "word",
+   "logprob": -0.014934401959180832
+  },
+  {
+   "text": " ",
+   "start": 3.14,
+   "end": 3.24,
+   "type": "spacing",
+   "logprob": -0.0013766345800831914
+  },
+  {
+   "text": "വേണ്ടതെന്നും",
+   "start": 3.24,
+   "end": 3.86,
+   "type": "word",
+   "logprob": -0.02719837354379706
+  },
+  {
+   "text": " ",
+   "start": 3.86,
+   "end": 3.92,
+   "type": "spacing",
+   "logprob": -0.00031704644788987935
+  },
+  {
+   "text": "അറിയാം.",
+   "start": 3.92,
+   "end": 4.22,
+   "type": "word",
+   "logprob": -0.0006434560221220766
+  }
+ ],
+ "transcription_id": "ZkSgtLaoQMUAozEkjfgT",
+ "audio_duration_secs": 4.72
+}

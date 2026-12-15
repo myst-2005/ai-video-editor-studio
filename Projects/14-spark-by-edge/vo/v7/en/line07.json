@@ -1,0 +1,226 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "No time to prepare? AI drafts a quiz from your notes. You check it and host.",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.28,
+   "end": 0.4,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.4,
+   "end": 0.5,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "time",
+   "start": 0.5,
+   "end": 0.66,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.66,
+   "end": 0.7,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "to",
+   "start": 0.7,
+   "end": 0.78,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.78,
+   "end": 0.82,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "prepare?",
+   "start": 0.82,
+   "end": 1.26,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.26,
+   "end": 2.12,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "AI",
+   "start": 2.12,
+   "end": 2.44,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.44,
+   "end": 2.48,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "drafts",
+   "start": 2.48,
+   "end": 2.78,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.78,
+   "end": 2.8,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "a",
+   "start": 2.8,
+   "end": 2.86,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.86,
+   "end": 2.9,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "quiz",
+   "start": 2.9,
+   "end": 3.12,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.12,
+   "end": 3.16,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "from",
+   "start": 3.16,
+   "end": 3.3,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.3,
+   "end": 3.34,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "your",
+   "start": 3.34,
+   "end": 3.48,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.48,
+   "end": 3.54,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "notes.",
+   "start": 3.54,
+   "end": 3.9,
+   "type": "word",
+   "logprob": -0.02
+  },
+  {
+   "text": " ",
+   "start": 3.9,
+   "end": 4.38,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "You",
+   "start": 4.38,
+   "end": 4.48,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 4.48,
+   "end": 4.52,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "check",
+   "start": 4.52,
+   "end": 4.72,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 4.72,
+   "end": 4.76,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "it",
+   "start": 4.76,
+   "end": 4.92,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 4.92,
+   "end": 5.3,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "and",
+   "start": 5.3,
+   "end": 5.42,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 5.42,
+   "end": 5.5,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "host.",
+   "start": 5.5,
+   "end": 5.92,
+   "type": "word",
+   "logprob": 0.0
+  }
+ ],
+ "transcription_id": "gSq9H8aws2tnsvIwI8bO",
+ "audio_duration_secs": 6.0
+}

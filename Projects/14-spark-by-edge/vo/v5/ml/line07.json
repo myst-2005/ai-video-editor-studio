@@ -1,0 +1,58 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ഇതിനാണ് Spark by Edge.",
+ "words": [
+  {
+   "text": "ഇതിനാണ്",
+   "start": 0.14,
+   "end": 0.66,
+   "type": "word",
+   "logprob": -0.12499511508005005
+  },
+  {
+   "text": " ",
+   "start": 0.66,
+   "end": 0.9,
+   "type": "spacing",
+   "logprob": -0.13186310231685638
+  },
+  {
+   "text": "Spark",
+   "start": 0.9,
+   "end": 1.4,
+   "type": "word",
+   "logprob": -0.13186310231685638
+  },
+  {
+   "text": " ",
+   "start": 1.4,
+   "end": 1.5,
+   "type": "spacing",
+   "logprob": -0.027443524450063705
+  },
+  {
+   "text": "by",
+   "start": 1.5,
+   "end": 1.7,
+   "type": "word",
+   "logprob": -0.027443524450063705
+  },
+  {
+   "text": " ",
+   "start": 1.7,
+   "end": 1.88,
+   "type": "spacing",
+   "logprob": -0.06825166940689087
+  },
+  {
+   "text": "Edge.",
+   "start": 1.88,
+   "end": 2.2,
+   "type": "word",
+   "logprob": -0.05787743106484413
+  }
+ ],
+ "transcription_id": "pGCkstFaz2g9cNWMQGGv",
+ "audio_duration_secs": 2.24
+}

@@ -1,0 +1,452 @@
+{
+  "id": "01-nvidia-ai-money",
+  "title": "One person's personal life vs the world stock market",
+  "language": "ml",
+  "scenes": [
+    {
+      "label": "Hook",
+      "look": "pop",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "1 PERSON",
+          "PERSONAL LIFE",
+          "WORLD *MARKET*?"
+        ]
+      },
+      "lines": [
+        {
+          "text": "ഒരു വ്യക്തിയുടെ *personal life* കാരണം",
+          "tag": "[mysterious]"
+        },
+        {
+          "text": "ലോകത്തിലെ *stock market* വരെ ബാധിക്കപ്പെടാൻ സാധ്യതയുണ്ടെന്ന് പറഞ്ഞാൽ"
+        },
+        {
+          "text": "നിങ്ങൾ വിശ്വസിക്കുമോ?",
+          "tag": "[curious]"
+        }
+      ]
+    },
+    {
+      "label": "Let's see",
+      "look": "bold",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "LET'S",
+          "*SEE*"
+        ]
+      },
+      "lines": [
+        {
+          "text": "നമുക്ക് ഒരു കാര്യം നോക്കാം.",
+          "tag": "[confidently]"
+        }
+      ]
+    },
+    {
+      "label": "Nvidia",
+      "look": "paper",
+      "visual": {
+        "type": "doodle",
+        "kind": "chip-ai",
+        "labels": {
+          "chip": "Nvidia chip",
+          "tools": "ChatGPT & co."
+        }
+      },
+      "lines": [
+        {
+          "text": "നിങ്ങൾക്ക് *Nvidia*-യെ അറിയാമല്ലോ?",
+          "tag": "[friendly]"
+        },
+        {
+          "text": "ChatGPT പോലുള്ള *AI tools* പ്രവർത്തിക്കാൻ ആവശ്യമായ"
+        },
+        {
+          "text": "powerful *chips* ഉണ്ടാക്കുന്ന company ആണ് Nvidia."
+        }
+      ]
+    },
+    {
+      "label": "The CEO",
+      "look": "brand",
+      "visual": {
+        "type": "stamp",
+        "text": "CEO resigned",
+        "tone": "danger",
+        "icon": "UserX",
+        "sub": "12 Nov 2026"
+      },
+      "lines": [
+        {
+          "text": "അതിന്റെ CEO ആയിരുന്നു *Jensen Huang*."
+        },
+        {
+          "text": "Personal life-നെ ചുറ്റിപ്പറ്റിയുള്ള വിവാദങ്ങൾക്ക് പിന്നാലെ, ഈ മാസം അദ്ദേഹം *resign* ചെയ്തു.",
+          "tag": "[serious]"
+        }
+      ]
+    },
+    {
+      "label": "Market",
+      "look": "terminal",
+      "visual": {
+        "type": "ticker",
+        "symbol": "NVDA",
+        "change": -4,
+        "headline": "Nvidia CEO Jensen Huang resigns",
+        "trend": "down"
+      },
+      "lines": [
+        {
+          "text": "അന്ന് Nvidia-യുടെ share വില *4%*-ൽ അധികം ഇടിഞ്ഞു.",
+          "say": "അന്ന് Nvidia-യുടെ share വില നാല് ശതമാനത്തിൽ അധികം ഇടിഞ്ഞു.",
+          "tag": "[dramatic]"
+        }
+      ]
+    },
+    {
+      "label": "Everyone uses it",
+      "look": "brand",
+      "visual": {
+        "type": "icons",
+        "title": "Inside: Nvidia chips",
+        "items": [
+          {
+            "icon": "Cloud",
+            "label": "Cloud"
+          },
+          {
+            "icon": "Search",
+            "label": "Search"
+          },
+          {
+            "icon": "ShoppingCart",
+            "label": "Shopping"
+          },
+          {
+            "icon": "Users",
+            "label": "Social media"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "ഇന്ന് ലോകത്തിലെ വലിയ *tech companies* എല്ലാം"
+        },
+        {
+          "text": "Nvidia-യുടെ chips ഉപയോഗിക്കുന്നുണ്ട്."
+        }
+      ]
+    },
+    {
+      "label": "But",
+      "look": "pop",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "BUT..."
+        ]
+      },
+      "lines": [
+        {
+          "text": "പക്ഷേ ഇവിടെ ഒരു *interesting* കാര്യമുണ്ട്.",
+          "tag": "[intrigued]"
+        }
+      ]
+    },
+    {
+      "label": "Connections",
+      "look": "terminal",
+      "visual": {
+        "type": "network",
+        "center": "AI $$$",
+        "nodes": [
+          "NVIDIA",
+          "AI LABS",
+          "CLOUD",
+          "BANKS",
+          "DATA CENTRES",
+          "INVESTORS"
+        ]
+      },
+      "lines": [
+        {
+          "text": "AI companies തമ്മിൽ വലിയ *financial connections* ഉണ്ട്."
+        }
+      ]
+    },
+    {
+      "label": "Simple example",
+      "look": "paper",
+      "visual": {
+        "type": "doodle",
+        "kind": "money-loop",
+        "labels": {
+          "me": "ഞാൻ",
+          "you": "നിങ്ങൾ",
+          "money": "₹ ₹ ₹",
+          "shop": "BUSINESS",
+          "buy": "products ഞാൻ തന്നെ വിൽക്കുന്നു"
+        }
+      },
+      "lines": [
+        {
+          "text": "ഒരു simple example പറയാം.",
+          "tag": "[playful]"
+        },
+        {
+          "text": "ഞാൻ നിങ്ങൾക്ക് പണം തരുന്നു."
+        },
+        {
+          "text": "നിങ്ങൾ ആ പണം കൊണ്ട് ഒരു *business* തുടങ്ങുന്നു."
+        },
+        {
+          "text": "എന്നിട്ട് business-ന് വേണ്ട products എന്നിൽ നിന്ന് തന്നെ വാങ്ങുന്നു."
+        },
+        {
+          "text": "അപ്പോൾ രണ്ടുപേരുടെയും business വളരുന്നതായി *തോന്നും*.",
+          "tag": "[sarcastic]"
+        }
+      ]
+    },
+    {
+      "label": "AI industry",
+      "look": "bold",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "AI INDUSTRY",
+          "*SAME* GAME"
+        ]
+      },
+      "lines": [
+        {
+          "text": "AI industry-യിലും ഇത്തരത്തിലുള്ള *investments* നടക്കുന്നുണ്ട്."
+        }
+      ]
+    },
+    {
+      "label": "Real example",
+      "look": "terminal",
+      "visual": {
+        "type": "flow",
+        "a": {
+          "label": "NVIDIA",
+          "icon": "Cpu"
+        },
+        "b": {
+          "label": "OPENAI",
+          "icon": "Bot"
+        },
+        "top": "UP TO $100B INVESTMENT",
+        "bottom": "MONEY USED ON NVIDIA SYSTEMS"
+      },
+      "lines": [
+        {
+          "text": "ഉദാഹരണത്തിന്, Nvidia *2025*-ൽ OpenAI-യിൽ",
+          "say": "ഉദാഹരണത്തിന്, Nvidia ടു തൗസൻഡ് ട്വന്റി ഫൈവിൽ OpenAI-യിൽ"
+        },
+        {
+          "text": "*$100 billion* വരെ invest ചെയ്യാനുള്ള പദ്ധതി പ്രഖ്യാപിച്ചിരുന്നു.",
+          "say": "നൂറ് ബില്യൺ ഡോളർ വരെ invest ചെയ്യാനുള്ള പദ്ധതി പ്രഖ്യാപിച്ചിരുന്നു.",
+          "tag": "[impressed]"
+        }
+      ]
+    },
+    {
+      "label": "What if",
+      "look": "pop",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "WHAT IF",
+          "ONE *FALLS*?"
+        ]
+      },
+      "lines": [
+        {
+          "text": "ഇനി ഈ companies-ൽ ഒന്നിന് വലിയൊരു പ്രശ്നം വന്നാൽ എന്താകും?",
+          "tag": "[serious]"
+        }
+      ]
+    },
+    {
+      "label": "Panic",
+      "look": "terminal",
+      "visual": {
+        "type": "ticker",
+        "symbol": "AI STOCKS",
+        "change": -8,
+        "tag": "WHAT IF",
+        "headline": "Example scenario, not real data",
+        "trend": "crash"
+      },
+      "lines": [
+        {
+          "text": "*Investors* പേടിക്കും.",
+          "tag": "[worried]"
+        },
+        {
+          "text": "*Stock prices* താഴാം."
+        }
+      ]
+    },
+    {
+      "label": "Domino effect",
+      "look": "brand",
+      "visual": {
+        "type": "domino",
+        "labels": [
+          "NVIDIA",
+          "AI LABS",
+          "TECH",
+          "US MARKET",
+          "WORLD"
+        ]
+      },
+      "lines": [
+        {
+          "text": "മറ്റ് companies-നെയും അത് ബാധിക്കാം."
+        },
+        {
+          "text": "അങ്ങനെ ഒരു *domino effect* ഉണ്ടാകാൻ സാധ്യതയുണ്ട്.",
+          "tag": "[dramatic]"
+        }
+      ]
+    },
+    {
+      "label": "So what?",
+      "look": "paper",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "AMERICA?",
+          "SO *WHAT*?"
+        ]
+      },
+      "lines": [
+        {
+          "text": "ഇനി നിങ്ങൾ ചിന്തിക്കും, ഇതൊക്കെ *America*-യിൽ നടക്കുന്നതല്ലേ?",
+          "tag": "[casually]"
+        },
+        {
+          "text": "നമുക്ക് എന്താണ് കാര്യം?"
+        }
+      ]
+    },
+    {
+      "label": "It matters",
+      "look": "pop",
+      "visual": {
+        "type": "stamp",
+        "text": "കാര്യമുണ്ട്!",
+        "tone": "danger",
+        "icon": "TriangleAlert"
+      },
+      "lines": [
+        {
+          "text": "കാര്യമുണ്ട്!",
+          "tag": "[emphatic]"
+        }
+      ]
+    },
+    {
+      "label": "Connected",
+      "look": "bold",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "EVERYTHING IS",
+          "*CONNECTED*"
+        ]
+      },
+      "lines": [
+        {
+          "text": "ഇന്ന് ലോകത്തിലെ *economies* എല്ലാം പരസ്പരം connected ആണ്."
+        }
+      ]
+    },
+    {
+      "label": "Ripple",
+      "look": "terminal",
+      "visual": {
+        "type": "globe",
+        "from": "USA",
+        "to": "INDIA",
+        "caption": "US crisis → global shock"
+      },
+      "lines": [
+        {
+          "text": "America-യിൽ വലിയൊരു *financial problem* ഉണ്ടായാൽ"
+        },
+        {
+          "text": "അതിന്റെ *impact* ഇന്ത്യയിലും ഉണ്ടാകാം."
+        }
+      ]
+    },
+    {
+      "label": "The lesson",
+      "look": "bold",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "AI IS NOT JUST",
+          "*TECHNOLOGY*"
+        ]
+      },
+      "lines": [
+        {
+          "text": "അപ്പോൾ നമ്മൾ മനസ്സിലാക്കേണ്ടത് ഇതാണ്:",
+          "tag": "[thoughtful]"
+        },
+        {
+          "text": "AI എന്നത് വെറും *technology* അല്ല."
+        }
+      ]
+    },
+    {
+      "label": "Below the surface",
+      "look": "paper",
+      "visual": {
+        "type": "doodle",
+        "kind": "learn",
+        "labels": {
+          "tip": "TECHNOLOGY",
+          "mid": "BUSINESS",
+          "deep": "FINANCE"
+        }
+      },
+      "lines": [
+        {
+          "text": "അതിന്റെ പിന്നിൽ വലിയൊരു *business*-ും"
+        },
+        {
+          "text": "*financial system*-ഉം ഉണ്ട്."
+        },
+        {
+          "text": "AI-യെക്കുറിച്ച് പഠിക്കുമ്പോൾ technology മാത്രം നോക്കിയാൽ പോരാ."
+        }
+      ]
+    },
+    {
+      "label": "Learn both",
+      "look": "pop",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "LEARN THE",
+          "*BUSINESS* TOO"
+        ]
+      },
+      "lines": [
+        {
+          "text": "അതിന്റെ പിന്നിലുള്ള *business* കൂടി മനസ്സിലാക്കണം.",
+          "tag": "[confidently]"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+"clip": "IMG_0939",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.8,
+"end": 3.32,
+"text": "Guitex is in the car, Expo City is behind me.",
+"avg_logprob": -0.93,
+"no_speech_prob": 0.09,
+"words": [
+{
+"text": "Guitex",
+"start": 0.8,
+"end": 1.24,
+"p": 0.64
+},
+{
+"text": "is",
+"start": 1.24,
+"end": 1.32,
+"p": 0.71
+},
+{
+"text": "in",
+"start": 1.32,
+"end": 1.44,
+"p": 0.17
+},
+{
+"text": "the",
+"start": 1.44,
+"end": 1.44,
+"p": 0.75
+},
+{
+"text": "car,",
+"start": 1.44,
+"end": 1.44,
+"p": 0.39
+},
+{
+"text": "Expo",
+"start": 1.44,
+"end": 2.88,
+"p": 0.66
+},
+{
+"text": "City",
+"start": 2.88,
+"end": 3.14,
+"p": 0.38
+},
+{
+"text": "is",
+"start": 3.14,
+"end": 3.32,
+"p": 0.9
+},
+{
+"text": "behind",
+"start": 3.32,
+"end": 3.32,
+"p": 0.48
+},
+{
+"text": "me.",
+"start": 3.32,
+"end": 3.32,
+"p": 0.84
+}
+]
+}
+]
+}

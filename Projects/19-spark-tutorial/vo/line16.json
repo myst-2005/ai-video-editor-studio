@@ -1,0 +1,127 @@
+{
+ "text": "Copy the CSV it gives you, paste it into Spark, and review it. Always check the answers against your PDF.",
+ "voice": "en-IN-PrabhatNeural",
+ "dur": 9.36,
+ "words": [
+  {
+   "text": "Copy",
+   "start": 0.098,
+   "end": 0.423
+  },
+  {
+   "text": "the",
+   "start": 0.423,
+   "end": 0.555
+  },
+  {
+   "text": "C",
+   "start": 0.555,
+   "end": 0.843
+  },
+  {
+   "text": "S",
+   "start": 0.915,
+   "end": 1.132
+  },
+  {
+   "text": "V",
+   "start": 1.132,
+   "end": 1.336
+  },
+  {
+   "text": "it",
+   "start": 1.336,
+   "end": 1.48
+  },
+  {
+   "text": "gives",
+   "start": 1.492,
+   "end": 1.793
+  },
+  {
+   "text": "you",
+   "start": 1.793,
+   "end": 2.045
+  },
+  {
+   "text": "paste",
+   "start": 2.334,
+   "end": 2.634
+  },
+  {
+   "text": "it",
+   "start": 2.658,
+   "end": 2.802
+  },
+  {
+   "text": "into",
+   "start": 2.874,
+   "end": 3.139
+  },
+  {
+   "text": "Spark",
+   "start": 3.139,
+   "end": 3.62
+  },
+  {
+   "text": "and",
+   "start": 3.788,
+   "end": 3.992
+  },
+  {
+   "text": "review",
+   "start": 3.992,
+   "end": 4.317
+  },
+  {
+   "text": "it",
+   "start": 4.329,
+   "end": 4.545
+  },
+  {
+   "text": "Always",
+   "start": 5.409,
+   "end": 5.865
+  },
+  {
+   "text": "check",
+   "start": 5.913,
+   "end": 6.214
+  },
+  {
+   "text": "the",
+   "start": 6.214,
+   "end": 6.394
+  },
+  {
+   "text": "answers",
+   "start": 6.394,
+   "end": 6.959
+  },
+  {
+   "text": "against",
+   "start": 7.031,
+   "end": 7.44
+  },
+  {
+   "text": "your",
+   "start": 7.476,
+   "end": 7.764
+  },
+  {
+   "text": "P",
+   "start": 7.764,
+   "end": 7.993
+  },
+  {
+   "text": "D",
+   "start": 8.005,
+   "end": 8.197
+  },
+  {
+   "text": "F",
+   "start": 8.197,
+   "end": 8.51
+  }
+ ]
+}

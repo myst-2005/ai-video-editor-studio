@@ -1,0 +1,86 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "കഴ്സിന്റെ നടുവിൽ എല്ലാവർക്കും മനസ്സിലായോ എന്ന് ചോദിച്ചാൽ.",
+ "words": [
+  {
+   "text": "കഴ്സിന്റെ",
+   "start": 0.1,
+   "end": 0.58,
+   "type": "word",
+   "logprob": -0.3276007440355089
+  },
+  {
+   "text": " ",
+   "start": 0.58,
+   "end": 0.62,
+   "type": "spacing",
+   "logprob": -0.0017225203337147832
+  },
+  {
+   "text": "നടുവിൽ",
+   "start": 0.64,
+   "end": 1.04,
+   "type": "word",
+   "logprob": -0.0015115711139515042
+  },
+  {
+   "text": " ",
+   "start": 1.04,
+   "end": 1.42,
+   "type": "spacing",
+   "logprob": -0.07451507449150085
+  },
+  {
+   "text": "എല്ലാവർക്കും",
+   "start": 1.42,
+   "end": 2.0,
+   "type": "word",
+   "logprob": -0.0375887419989643
+  },
+  {
+   "text": " ",
+   "start": 2.0,
+   "end": 2.06,
+   "type": "spacing",
+   "logprob": -0.0042710755951702595
+  },
+  {
+   "text": "മനസ്സിലായോ",
+   "start": 2.06,
+   "end": 2.74,
+   "type": "word",
+   "logprob": -0.004077776795020327
+  },
+  {
+   "text": " ",
+   "start": 2.74,
+   "end": 3.0,
+   "type": "spacing",
+   "logprob": -0.016293928027153015
+  },
+  {
+   "text": "എന്ന്",
+   "start": 3.0,
+   "end": 3.18,
+   "type": "word",
+   "logprob": -0.016293928027153015
+  },
+  {
+   "text": " ",
+   "start": 3.18,
+   "end": 3.26,
+   "type": "spacing",
+   "logprob": -0.00047839165199548006
+  },
+  {
+   "text": "ചോദിച്ചാൽ.",
+   "start": 3.26,
+   "end": 3.88,
+   "type": "word",
+   "logprob": -0.02391152692725882
+  }
+ ],
+ "transcription_id": "3yNjZXdfIZUz7bMpMBKU",
+ "audio_duration_secs": 3.92
+}

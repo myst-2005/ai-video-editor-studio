@@ -1,0 +1,73 @@
+{
+"clip": "IMG_0927",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 2.0,
+"end": 2.98,
+"text": "Vlog in Malayalam and English�",
+"avg_logprob": -0.87,
+"no_speech_prob": 0.0,
+"words": [
+{
+"text": "Vlog",
+"start": 2.0,
+"end": 2.22,
+"p": 0.0
+},
+{
+"text": "in",
+"start": 2.22,
+"end": 2.32,
+"p": 0.01
+},
+{
+"text": "Malayalam",
+"start": 2.32,
+"end": 2.64,
+"p": 0.52
+},
+{
+"text": "and",
+"start": 2.64,
+"end": 2.64,
+"p": 0.01
+},
+{
+"text": "English�",
+"start": 2.64,
+"end": 2.98,
+"p": 0.22
+}
+]
+},
+{
+"start": 2.98,
+"end": 3.1,
+"text": "Subtitled by rekhs",
+"avg_logprob": -0.84,
+"no_speech_prob": 0.9,
+"words": [
+{
+"text": "Subtitled",
+"start": 2.98,
+"end": 3.1,
+"p": 0.38
+},
+{
+"text": "by",
+"start": 3.1,
+"end": 3.1,
+"p": 0.98
+},
+{
+"text": "rekhs",
+"start": 3.1,
+"end": 3.1,
+"p": 0.78
+}
+]
+}
+]
+}

@@ -1,0 +1,47 @@
+{
+ "text": "Show the leaderboard to keep the energy up.",
+ "voice": "en-IN-PrabhatNeural",
+ "dur": 3.552,
+ "words": [
+  {
+   "text": "Show",
+   "start": 0.098,
+   "end": 0.314
+  },
+  {
+   "text": "the",
+   "start": 0.35,
+   "end": 0.471
+  },
+  {
+   "text": "leaderboard",
+   "start": 0.471,
+   "end": 1.144
+  },
+  {
+   "text": "to",
+   "start": 1.216,
+   "end": 1.336
+  },
+  {
+   "text": "keep",
+   "start": 1.336,
+   "end": 1.685
+  },
+  {
+   "text": "the",
+   "start": 1.697,
+   "end": 1.877
+  },
+  {
+   "text": "energy",
+   "start": 1.937,
+   "end": 2.406
+  },
+  {
+   "text": "up",
+   "start": 2.406,
+   "end": 2.694
+  }
+ ]
+}

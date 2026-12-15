@@ -1,0 +1,56 @@
+<template>
+  <style>
+    @font-face { font-family: "InterV"; src: url("assets/fonts/Inter.ttf") format("truetype"); font-weight: 100 900; }
+    @font-face { font-family: "AnekMal"; src: url("assets/fonts/AnekMalayalam.ttf") format("truetype"); font-weight: 100 800; }
+
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "InterV", sans-serif; color: #1D1D1F;
+             -webkit-font-smoothing: antialiased; }
+    #root .abs { position: absolute; }
+    #root .h { position: absolute; left: 120px; width: 840px; text-align: center; font-weight: 650;
+               letter-spacing: -0.035em; line-height: 1.04; font-size: 112px; }
+    #root .sub { position: absolute; left: 120px; width: 840px; text-align: center; font-weight: 450;
+                 font-size: 40px; letter-spacing: -0.01em; color: #6E6E73; }
+    #root .w { display: inline-block; }
+
+    #root .cap { position: absolute; left: 130px; bottom: 705px; width: 820px; text-align: center; font-family: "AnekMal", sans-serif;
+                 font-size: 40px; font-weight: 500; line-height: 1.35; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div class="cap" id="cap1" style="color:#6E6E73">നിങ്ങളുടെ online ക്ലാസിൽ, students ശരിക്കും കേൾക്കുന്നുണ്ടോ?</div>
+    <div class="cap" id="cap2" style="color:#6E6E73">Camera off. Mic off. മുപ്പത്തിരണ്ട് കറുത്ത boxes.</div>
+    <div class="cap" id="cap3" style="color:#6E6E73">നിങ്ങൾ ഒരു ചോദ്യം ചോദിക്കും — ആരും ഒന്നും പറയില്ല.</div>
+    <div class="cap" id="cap4" style="color:#6E6E73">അവർ ക്ലാസിൽ ഉണ്ടോ, അതോ phone-ൽ ആണോ? — നിങ്ങൾക്ക് അറിയില്ല.</div>
+    <div class="cap" id="cap5" style="color:#8E8E93">അതിനാണ് edge-ൽ ഞങ്ങൾ introduce ചെയ്യുന്നത് — Spark. Student Participation and Real-time Knowledge.</div>
+    <div class="cap" id="cap6" style="color:#6E6E73">ക്ലാസിന്റെ നടുവിൽ ഒരു quick quiz. PIN share ചെയ്യൂ.</div>
+    <div class="cap" id="cap7" style="color:#6E6E73">ഓരോ student-ഉം ഫോണിൽ answer ചെയ്യും. Account ഒന്നും വേണ്ട.</div>
+    <div class="cap" id="cap8" style="color:#6E6E73">മുപ്പത്തിരണ്ടിൽ മുപ്പത്തിരണ്ടു പേരും — അപ്പോൾ തന്നെ കാണാം.</div>
+    <div class="cap" id="cap9" style="color:#6E6E73">പതിനൊന്ന് പേർക്ക് ഒരേ തെറ്റ്? ഇപ്പോൾ തന്നെ തിരുത്താം.</div>
+    <div class="cap" id="cap10" style="color:#6E6E73">Spark by edge. Silent ക്ലാസ്, ഇനി live ക്ലാസ്.</div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cap1", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 0.37);
+    tl.to("#cap1", { opacity: 0, duration: 0.18, ease: "power1.in" }, 4.3);
+    tl.fromTo("#cap2", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 4.85);
+    tl.to("#cap2", { opacity: 0, duration: 0.18, ease: "power1.in" }, 9.8);
+    tl.fromTo("#cap3", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 10.25);
+    tl.to("#cap3", { opacity: 0, duration: 0.18, ease: "power1.in" }, 13.7);
+    tl.fromTo("#cap4", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 15.0);
+    tl.to("#cap4", { opacity: 0, duration: 0.18, ease: "power1.in" }, 19.25);
+    tl.fromTo("#cap5", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 20.5);
+    tl.to("#cap5", { opacity: 0, duration: 0.18, ease: "power1.in" }, 28.19);
+    tl.fromTo("#cap6", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 28.99);
+    tl.to("#cap6", { opacity: 0, duration: 0.18, ease: "power1.in" }, 32.92);
+    tl.fromTo("#cap7", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 33.57);
+    tl.to("#cap7", { opacity: 0, duration: 0.18, ease: "power1.in" }, 37.42);
+    tl.fromTo("#cap8", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 38.02);
+    tl.to("#cap8", { opacity: 0, duration: 0.18, ease: "power1.in" }, 42.43);
+    tl.fromTo("#cap9", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 43.28);
+    tl.to("#cap9", { opacity: 0, duration: 0.18, ease: "power1.in" }, 46.97);
+    tl.fromTo("#cap10", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 48.02);
+    tl.to("#cap10", { opacity: 0, duration: 0.18, ease: "power1.in" }, 52.43);
+
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

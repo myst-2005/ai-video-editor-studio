@@ -1,0 +1,142 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "പിന്നെ ചേരുന്ന careers, courses, higher studies, ഒരു clear career pathway.",
+ "words": [
+  {
+   "text": "പിന്നെ",
+   "start": 0.14,
+   "end": 0.56,
+   "type": "word",
+   "logprob": -0.011364648661886653
+  },
+  {
+   "text": " ",
+   "start": 0.56,
+   "end": 1.04,
+   "type": "spacing",
+   "logprob": -0.028853917494416237
+  },
+  {
+   "text": "ചേരുന്ന",
+   "start": 1.08,
+   "end": 1.56,
+   "type": "word",
+   "logprob": -0.009101597958111338
+  },
+  {
+   "text": " ",
+   "start": 1.56,
+   "end": 1.66,
+   "type": "spacing",
+   "logprob": -0.18467043340206146
+  },
+  {
+   "text": "careers,",
+   "start": 1.66,
+   "end": 2.18,
+   "type": "word",
+   "logprob": -0.16345071361865848
+  },
+  {
+   "text": " ",
+   "start": 2.18,
+   "end": 2.2,
+   "type": "spacing",
+   "logprob": -0.005608181469142437
+  },
+  {
+   "text": "courses,",
+   "start": 2.58,
+   "end": 3.12,
+   "type": "word",
+   "logprob": -0.005022515033488162
+  },
+  {
+   "text": " ",
+   "start": 3.12,
+   "end": 3.42,
+   "type": "spacing",
+   "logprob": -0.01592230796813965
+  },
+  {
+   "text": "higher",
+   "start": 3.42,
+   "end": 3.66,
+   "type": "word",
+   "logprob": -0.01592230796813965
+  },
+  {
+   "text": " ",
+   "start": 3.66,
+   "end": 3.74,
+   "type": "spacing",
+   "logprob": -0.0004999579978175461
+  },
+  {
+   "text": "studies,",
+   "start": 3.74,
+   "end": 4.14,
+   "type": "word",
+   "logprob": -0.0876951092723175
+  },
+  {
+   "text": " ",
+   "start": 4.14,
+   "end": 4.68,
+   "type": "spacing",
+   "logprob": -0.001529715140350163
+  },
+  {
+   "text": "ഒരു",
+   "start": 4.7,
+   "end": 4.9,
+   "type": "word",
+   "logprob": -0.001529715140350163
+  },
+  {
+   "text": " ",
+   "start": 4.9,
+   "end": 4.96,
+   "type": "spacing",
+   "logprob": -0.03693750500679016
+  },
+  {
+   "text": "clear",
+   "start": 4.96,
+   "end": 5.22,
+   "type": "word",
+   "logprob": -0.03693750500679016
+  },
+  {
+   "text": " ",
+   "start": 5.22,
+   "end": 5.32,
+   "type": "spacing",
+   "logprob": -0.006607944145798683
+  },
+  {
+   "text": "career",
+   "start": 5.32,
+   "end": 5.6,
+   "type": "word",
+   "logprob": -0.006607944145798683
+  },
+  {
+   "text": " ",
+   "start": 5.6,
+   "end": 5.68,
+   "type": "spacing",
+   "logprob": -0.017790038138628006
+  },
+  {
+   "text": "pathway.",
+   "start": 5.68,
+   "end": 6.04,
+   "type": "word",
+   "logprob": -0.016089424898382276
+  }
+ ],
+ "transcription_id": "YhV8pql6di7zm8cTD3mZ",
+ "audio_duration_secs": 6.08
+}

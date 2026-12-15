@@ -1,0 +1,111 @@
+{
+ "name": "spark-ad-mlv2",
+ "format": "9:16",
+ "style": "app-ad",
+ "look": "clean",
+ "brand": {
+  "name": "S.P.A.R.K."
+ },
+ "theme": {
+  "accent": "#A1E6CD",
+  "dark": "#102426",
+  "light": "#EBF0EC",
+  "ink": "#102426",
+  "paper": "#EBF0EC",
+  "font": "Instrument Serif",
+  "track": "-0.01em",
+  "weight": 400,
+  "pillRadius": "0.3em"
+ },
+ "music": false,
+ "mix": {
+  "sfx": 0.6
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "One quick|*live quiz.*",
+   "weight": 400,
+   "dur": 1.0
+  },
+  {
+   "type": "phone",
+   "bg": "accent",
+   "src": "assets/app.mp4",
+   "in": 0.2,
+   "speed": 1.286,
+   "cam": "rise",
+   "dur": 2.1,
+   "status": "dark"
+  },
+  {
+   "type": "phone",
+   "bg": "dark",
+   "src": "assets/app.mp4",
+   "in": 3.2,
+   "speed": 1.9,
+   "cam": "hero",
+   "dur": 1.856,
+   "flip": true,
+   "status": "dark"
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "No account|*needed.*",
+   "weight": 400,
+   "dur": 1.0
+  },
+  {
+   "type": "phone",
+   "bg": "light",
+   "src": "assets/app.mp4",
+   "in": 8.25,
+   "speed": 0.838,
+   "cam": "hero",
+   "dur": 3.282,
+   "status": "dark"
+  },
+  {
+   "type": "text",
+   "bg": "accent",
+   "text": "32 OF 32.",
+   "weight": 400,
+   "dur": 1.0,
+   "size": 170,
+   "color": "#102426"
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "11 got it|*wrong?*",
+   "weight": 400,
+   "dur": 1.0
+  },
+  {
+   "type": "phone",
+   "bg": "dark",
+   "src": "assets/app.mp4",
+   "in": 11.25,
+   "speed": 1.06,
+   "cam": "flyover",
+   "dur": 2.877,
+   "status": "dark"
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "Explain it|*right now.*",
+   "weight": 400,
+   "dur": 1.1
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "Every student.|*A way to answer.*",
+   "weight": 400,
+   "dur": 1.7
+  }
+ ]
+}

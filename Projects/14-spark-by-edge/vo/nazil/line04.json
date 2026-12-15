@@ -1,0 +1,72 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "അറിയാതെ teacher അടുത്ത topic പോകുന്നു.",
+ "words": [
+  {
+   "text": "അറിയാതെ",
+   "start": 0.14,
+   "end": 0.56,
+   "type": "word",
+   "logprob": -0.003916226818026709
+  },
+  {
+   "text": " ",
+   "start": 0.56,
+   "end": 0.7,
+   "type": "spacing",
+   "logprob": -0.5540632009506226
+  },
+  {
+   "text": "teacher",
+   "start": 0.72,
+   "end": 0.98,
+   "type": "word",
+   "logprob": -0.5540632009506226
+  },
+  {
+   "text": " ",
+   "start": 0.98,
+   "end": 1.02,
+   "type": "spacing",
+   "logprob": -0.0014635338447988033
+  },
+  {
+   "text": "അടുത്ത",
+   "start": 1.04,
+   "end": 1.32,
+   "type": "word",
+   "logprob": -0.0014635338447988033
+  },
+  {
+   "text": " ",
+   "start": 1.32,
+   "end": 1.38,
+   "type": "spacing",
+   "logprob": -0.03832333907485008
+  },
+  {
+   "text": "topic",
+   "start": 1.38,
+   "end": 1.68,
+   "type": "word",
+   "logprob": -0.03832333907485008
+  },
+  {
+   "text": " ",
+   "start": 1.68,
+   "end": 1.74,
+   "type": "spacing",
+   "logprob": -0.6561091542243958
+  },
+  {
+   "text": "പോകുന്നു.",
+   "start": 1.74,
+   "end": 2.36,
+   "type": "word",
+   "logprob": -0.22173306935777268
+  }
+ ],
+ "transcription_id": "JJ4HSWEVivqmHIG7oQvR",
+ "audio_duration_secs": 2.4
+}

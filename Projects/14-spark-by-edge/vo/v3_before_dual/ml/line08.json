@@ -1,0 +1,86 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ഒരു reply പോലും ഇല്ലാത്തിടത്തുനിന്ന് മുപ്പത്തിരണ്ടിൽ മുപ്പത്തിരണ്ട്.",
+ "words": [
+  {
+   "text": "ഒരു",
+   "start": 0.12,
+   "end": 0.32,
+   "type": "word",
+   "logprob": -0.029289765283465385
+  },
+  {
+   "text": " ",
+   "start": 0.32,
+   "end": 0.4,
+   "type": "spacing",
+   "logprob": -0.0093483105301857
+  },
+  {
+   "text": "reply",
+   "start": 0.4,
+   "end": 0.76,
+   "type": "word",
+   "logprob": -0.0093483105301857
+  },
+  {
+   "text": " ",
+   "start": 0.76,
+   "end": 0.82,
+   "type": "spacing",
+   "logprob": -0.09236747771501541
+  },
+  {
+   "text": "പോലും",
+   "start": 0.84,
+   "end": 1.1,
+   "type": "word",
+   "logprob": -0.09236747771501541
+  },
+  {
+   "text": " ",
+   "start": 1.1,
+   "end": 1.12,
+   "type": "spacing",
+   "logprob": -0.004874607548117638
+  },
+  {
+   "text": "ഇല്ലാത്തിടത്തുനിന്ന്",
+   "start": 1.14,
+   "end": 2.14,
+   "type": "word",
+   "logprob": -0.23230901102069765
+  },
+  {
+   "text": " ",
+   "start": 2.14,
+   "end": 2.82,
+   "type": "spacing",
+   "logprob": -0.07436391711235046
+  },
+  {
+   "text": "മുപ്പത്തിരണ്ടിൽ",
+   "start": 2.82,
+   "end": 3.6,
+   "type": "word",
+   "logprob": -0.0422384661816371
+  },
+  {
+   "text": " ",
+   "start": 3.6,
+   "end": 3.72,
+   "type": "spacing",
+   "logprob": -0.002737942850217223
+  },
+  {
+   "text": "മുപ്പത്തിരണ്ട്.",
+   "start": 3.72,
+   "end": 4.38,
+   "type": "word",
+   "logprob": -0.01108181945552739
+  }
+ ],
+ "transcription_id": "XKtsPWCIqieSP45pLT1c",
+ "audio_duration_secs": 4.4
+}

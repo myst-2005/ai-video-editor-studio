@@ -1,0 +1,128 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "Every student joins from their phone. No account needed.",
+ "words": [
+  {
+   "text": "Every",
+   "start": 0.18,
+   "end": 0.46,
+   "type": "word",
+   "logprob": -8.165503095369786e-05
+  },
+  {
+   "text": " ",
+   "start": 0.46,
+   "end": 0.56,
+   "type": "spacing",
+   "logprob": -2.407998726994265e-05
+  },
+  {
+   "text": "student",
+   "start": 0.56,
+   "end": 0.86,
+   "type": "word",
+   "logprob": -2.407998726994265e-05
+  },
+  {
+   "text": " ",
+   "start": 0.86,
+   "end": 0.98,
+   "type": "spacing",
+   "logprob": -2.539125671319198e-05
+  },
+  {
+   "text": "joins",
+   "start": 0.98,
+   "end": 1.28,
+   "type": "word",
+   "logprob": -2.539125671319198e-05
+  },
+  {
+   "text": " ",
+   "start": 1.28,
+   "end": 1.34,
+   "type": "spacing",
+   "logprob": -2.145764938177308e-06
+  },
+  {
+   "text": "from",
+   "start": 1.34,
+   "end": 1.46,
+   "type": "word",
+   "logprob": -2.145764938177308e-06
+  },
+  {
+   "text": " ",
+   "start": 1.46,
+   "end": 1.5,
+   "type": "spacing",
+   "logprob": -5.8412379075889476e-06
+  },
+  {
+   "text": "their",
+   "start": 1.5,
+   "end": 1.62,
+   "type": "word",
+   "logprob": -5.8412379075889476e-06
+  },
+  {
+   "text": " ",
+   "start": 1.62,
+   "end": 1.66,
+   "type": "spacing",
+   "logprob": -8.106198947643861e-06
+  },
+  {
+   "text": "phone.",
+   "start": 1.66,
+   "end": 2.02,
+   "type": "word",
+   "logprob": -0.0026851684203090067
+  },
+  {
+   "text": " ",
+   "start": 2.02,
+   "end": 2.02,
+   "type": "spacing",
+   "logprob": -1.537788011773955e-05
+  },
+  {
+   "text": "No",
+   "start": 2.68,
+   "end": 2.8,
+   "type": "word",
+   "logprob": -1.537788011773955e-05
+  },
+  {
+   "text": " ",
+   "start": 2.8,
+   "end": 2.84,
+   "type": "spacing",
+   "logprob": -2.3483953555114567e-05
+  },
+  {
+   "text": "account",
+   "start": 2.84,
+   "end": 3.18,
+   "type": "word",
+   "logprob": -2.3483953555114567e-05
+  },
+  {
+   "text": " ",
+   "start": 3.18,
+   "end": 3.24,
+   "type": "spacing",
+   "logprob": -1.1205610462639015e-05
+  },
+  {
+   "text": "needed.",
+   "start": 3.24,
+   "end": 3.58,
+   "type": "word",
+   "logprob": -4.343920928866802e-05
+  }
+ ],
+ "transcription_id": "yKQIvOV12a0J6baep8ti",
+ "audio_duration_secs": 3.92
+}

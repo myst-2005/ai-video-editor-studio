@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Anti Mid UI/UX board</title>
+<script src="kit.js"></script>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:2560px;height:1480px;overflow:hidden;background:#0C0B12;font-family:"Inter Tight";color:#F4F2FA;-webkit-font-smoothing:antialiased}
+  .glow{position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 50%,rgba(123,77,255,.18),transparent 70%)}
+  .flow{position:absolute;left:110px;right:110px;top:300px;display:flex;justify-content:space-between}
+  .step{width:330px}
+  .ph{border-radius:44px;padding:8px;background:linear-gradient(145deg,#4A4558,#1C1A24 40%,#3A3646);box-shadow:0 40px 80px rgba(0,0,0,.55)}
+  .ph img{display:block;width:100%;border-radius:37px}
+  .num{display:inline-flex;width:40px;height:40px;border-radius:20px;background:#7B4DFF;align-items:center;justify-content:center;font-weight:800;font-size:19px}
+  .cap{margin-top:26px}
+  .cap h3{font-size:26px;font-weight:700;letter-spacing:-.03em;margin-top:12px}
+  .cap p{font-size:18px;line-height:1.4;color:#9C97B0;margin-top:6px}
+  .arrow{position:absolute;top:600px;font-size:40px;color:#D7FF3E}
+  .sys{position:absolute;left:110px;right:110px;bottom:70px;height:150px;display:flex;gap:60px;align-items:center;border-top:1px solid rgba(255,255,255,.1);padding-top:40px}
+  .sw{width:74px;height:74px;border-radius:20px}
+  .lbl{font-size:15px;color:#9C97B0;margin-top:8px;font-weight:600}
+</style></head><body>
+<div class="glow"></div>
+<div style="position:absolute;left:110px;top:80px;display:flex;align-items:flex-end;justify-content:space-between;right:110px">
+  <div><div id="brand" style="display:flex;align-items:center;gap:18px"></div>
+  <div style="font-size:54px;font-weight:800;letter-spacing:-.045em;margin-top:22px">From wardrobe to <span style="font-family:'Instrument Serif';font-style:italic;font-weight:400;color:#A58BFF;font-size:62px">not mid</span>, in six steps.</div></div>
+  <div style="text-align:right;color:#9C97B0;font-size:20px;line-height:1.5">UI/UX flow · iOS / Android<br>Innovate MYST International Pvt. Ltd.</div>
+</div>
+<div class="flow" id="flow"></div>
+<div class="sys" id="sys"></div>
+<script>
+  document.getElementById("brand").innerHTML = mark(64) + wordmark(44);
+  const steps = [
+    ["scan","Snap your wardrobe","Photograph clothes once. AI tags type, colour, season and occasion."],
+    ["profile","Tell us about you","Skin tone, undertone, body shape and style vibe tune every pick."],
+    ["today","Today's complete look","Outfit, shoes, skincare and fragrance for your weather and day."],
+    ["plan","Planned from your calendar","Each event of the week gets a look that fits the occasion."],
+    ["shop","Shop the gap","Missing piece? Matching products from Myntra, Amazon, Flipkart."],
+    ["tryon","Virtual try-on","Roadmap: see marketplace products on you before you buy."],
+  ];
+  document.getElementById("flow").innerHTML = steps.map(([s,h,p],i)=>`<div class="step"><div class="ph"><img src="../assets/screens/${s}.png"></div><div class="cap"><span class="num">${i+1}</span><h3>${h}</h3><p>${p}</p></div></div>`).join("");
+  const sw = [["#7B4DFF","Violet · action"],["#D7FF3E","Lime · not mid"],["#0C0B12","Ink · background"],["#17151F","Surface"],["#F4F2FA","Text"],["#A58BFF","Violet light"]];
+  document.getElementById("sys").innerHTML =
+    `<div style="font-size:22px;font-weight:700;width:170px">Design<br>system</div>` +
+    sw.map(([c,l])=>`<div><div class="sw" style="background:${c};border:1px solid rgba(255,255,255,.12)"></div><div class="lbl">${l}<br><span style="font-weight:500;opacity:.8">${c}</span></div></div>`).join("") +
+    `<div style="margin-left:40px"><div style="font-size:58px;font-weight:800;letter-spacing:-.05em">Aa</div><div class="lbl">Inter Tight · UI</div></div>
+     <div><div style="font-family:'Instrument Serif';font-style:italic;font-size:62px;line-height:1">Aa</div><div class="lbl">Instrument Serif · accent</div></div>
+     <div style="display:flex;gap:14px;margin-left:30px">${["shirt","kurta","sneakers","perfume"].map((k,i)=>`<div style="width:86px;height:86px;border-radius:20px;background:#221F2D;display:flex;align-items:center;justify-content:center">${garment(k,["#E8D9BE","#C9A227","#F4F2FA","#E7A94B"][i],66)}</div>`).join("")}</div>`;
+</script>
+</body></html>

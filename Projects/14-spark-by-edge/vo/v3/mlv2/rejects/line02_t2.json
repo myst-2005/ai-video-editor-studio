@@ -1,0 +1,100 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "class നും നടുവിൽ എല്ലാവർക്കും മനസ്സിലായോ എന്ന് ചോദിച്ചാൽ.",
+ "words": [
+  {
+   "text": "class",
+   "start": 0.06,
+   "end": 0.42,
+   "type": "word",
+   "logprob": -0.7264958620071411
+  },
+  {
+   "text": " ",
+   "start": 0.42,
+   "end": 0.44,
+   "type": "spacing",
+   "logprob": -0.7011789679527283
+  },
+  {
+   "text": "നും",
+   "start": 0.46,
+   "end": 0.6,
+   "type": "word",
+   "logprob": -0.8671590288480123
+  },
+  {
+   "text": " ",
+   "start": 0.6,
+   "end": 0.66,
+   "type": "spacing",
+   "logprob": -0.0531112439930439
+  },
+  {
+   "text": "നടുവിൽ",
+   "start": 0.66,
+   "end": 1.0,
+   "type": "word",
+   "logprob": -0.011551540626290565
+  },
+  {
+   "text": " ",
+   "start": 1.0,
+   "end": 1.66,
+   "type": "spacing",
+   "logprob": -0.004769852384924889
+  },
+  {
+   "text": "എല്ലാവർക്കും",
+   "start": 1.66,
+   "end": 2.3,
+   "type": "word",
+   "logprob": -0.002810268798687806
+  },
+  {
+   "text": " ",
+   "start": 2.3,
+   "end": 2.36,
+   "type": "spacing",
+   "logprob": -0.0033241037745028734
+  },
+  {
+   "text": "മനസ്സിലായോ",
+   "start": 2.36,
+   "end": 3.02,
+   "type": "word",
+   "logprob": -0.003962000925093889
+  },
+  {
+   "text": " ",
+   "start": 3.02,
+   "end": 3.2,
+   "type": "spacing",
+   "logprob": -0.030837316066026688
+  },
+  {
+   "text": "എന്ന്",
+   "start": 3.2,
+   "end": 3.38,
+   "type": "word",
+   "logprob": -0.030837316066026688
+  },
+  {
+   "text": " ",
+   "start": 3.38,
+   "end": 3.46,
+   "type": "spacing",
+   "logprob": -0.0006529344827868044
+  },
+  {
+   "text": "ചോദിച്ചാൽ.",
+   "start": 3.46,
+   "end": 4.04,
+   "type": "word",
+   "logprob": -0.027850636263610794
+  }
+ ],
+ "transcription_id": "48vuA7UAr24Ja8TGU9k2",
+ "audio_duration_secs": 4.08
+}

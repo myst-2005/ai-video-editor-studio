@@ -1,0 +1,142 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "32 में से 32 और आपको तुरंत दिख जाता है।",
+ "words": [
+  {
+   "text": "32",
+   "start": 0.1,
+   "end": 0.52,
+   "type": "word",
+   "logprob": -3.033815528397099e-05
+  },
+  {
+   "text": " ",
+   "start": 0.52,
+   "end": 0.56,
+   "type": "spacing",
+   "logprob": -0.0003409996279515326
+  },
+  {
+   "text": "में",
+   "start": 0.56,
+   "end": 0.66,
+   "type": "word",
+   "logprob": -0.0003409996279515326
+  },
+  {
+   "text": " ",
+   "start": 0.66,
+   "end": 0.72,
+   "type": "spacing",
+   "logprob": -1.4543427823809907e-05
+  },
+  {
+   "text": "से",
+   "start": 0.72,
+   "end": 0.84,
+   "type": "word",
+   "logprob": -1.4543427823809907e-05
+  },
+  {
+   "text": " ",
+   "start": 0.84,
+   "end": 0.9,
+   "type": "spacing",
+   "logprob": -8.344646857949556e-07
+  },
+  {
+   "text": "32",
+   "start": 0.9,
+   "end": 1.5,
+   "type": "word",
+   "logprob": -3.755085458578833e-06
+  },
+  {
+   "text": " ",
+   "start": 1.5,
+   "end": 2.08,
+   "type": "spacing",
+   "logprob": -0.035800520330667496
+  },
+  {
+   "text": "और",
+   "start": 2.08,
+   "end": 2.18,
+   "type": "word",
+   "logprob": -0.035800520330667496
+  },
+  {
+   "text": " ",
+   "start": 2.18,
+   "end": 2.22,
+   "type": "spacing",
+   "logprob": -5.745722592109814e-05
+  },
+  {
+   "text": "आपको",
+   "start": 2.22,
+   "end": 2.48,
+   "type": "word",
+   "logprob": -5.745722592109814e-05
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.6,
+   "type": "spacing",
+   "logprob": -0.00010322991875000298
+  },
+  {
+   "text": "तुरंत",
+   "start": 2.6,
+   "end": 2.84,
+   "type": "word",
+   "logprob": -0.00010322991875000298
+  },
+  {
+   "text": " ",
+   "start": 2.84,
+   "end": 2.88,
+   "type": "spacing",
+   "logprob": -0.0004913791781291366
+  },
+  {
+   "text": "दिख",
+   "start": 2.88,
+   "end": 3.02,
+   "type": "word",
+   "logprob": -0.0004913791781291366
+  },
+  {
+   "text": " ",
+   "start": 3.02,
+   "end": 3.06,
+   "type": "spacing",
+   "logprob": -7.60526381782256e-05
+  },
+  {
+   "text": "जाता",
+   "start": 3.06,
+   "end": 3.3,
+   "type": "word",
+   "logprob": -7.60526381782256e-05
+  },
+  {
+   "text": " ",
+   "start": 3.3,
+   "end": 3.36,
+   "type": "spacing",
+   "logprob": -0.0006750926841050386
+  },
+  {
+   "text": "है।",
+   "start": 3.36,
+   "end": 3.42,
+   "type": "word",
+   "logprob": -0.0007607750206564864
+  }
+ ],
+ "transcription_id": "6IV3WIm1l7tbspGFWbks",
+ "audio_duration_secs": 3.44
+}

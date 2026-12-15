@@ -1,0 +1,47 @@
+<template>
+  <style>@font-face{font-family:'Inter';src:url(assets/fonts/inter-latin-500-normal.woff2) format('woff2');font-weight:500;}@font-face{font-family:'Inter';src:url(assets/fonts/inter-latin-700-normal.woff2) format('woff2');font-weight:700;}@font-face{font-family:'Inter';src:url(assets/fonts/inter-latin-800-normal.woff2) format('woff2');font-weight:800;}
+#g09{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#1A191A}
+.card{position:absolute;top:290px;background:#fff;border:3px solid #2C6CC5;border-radius:24px;
+ box-shadow:0 0 0 7px rgba(5,130,249,.16),0 26px 70px rgba(0,0,0,.38);padding:30px 38px 34px;opacity:0}
+.L{left:96px}.R{right:96px}
+.k{font-weight:700;font-size:28px;letter-spacing:.14em;color:#0582F9;text-transform:uppercase;margin-bottom:10px}
+.t{font-weight:800;font-size:58px;line-height:1.04;letter-spacing:-.01em}
+.s{font-weight:700;font-size:30px;color:#55555c}
+.chip{display:inline-block;font-weight:700;font-size:28px;padding:10px 20px;border-radius:999px;background:#EEF4FD;
+ color:#1A191A;margin:0 10px 12px 0;opacity:0}
+.blue{background:#0582F9!important;color:#fff!important}
+.stamp{position:absolute;font-weight:800;font-size:30px;letter-spacing:.06em;color:#fff;background:#E5484D;
+ padding:8px 18px;border-radius:12px;opacity:0}
+.ok{background:#1DB954}
+.row{display:flex;align-items:center;gap:18px;margin-top:16px;opacity:0}
+.bar{position:relative;height:18px;border-radius:9px;background:#E6EAF0;overflow:hidden}
+.fill{position:absolute;left:0;top:0;bottom:0;width:100%;background:#0582F9;border-radius:9px;transform-origin:0 50%}
+</style>
+  <div id="g09" data-composition-id="g09" data-width="1920" data-height="1080" data-layout-allow-overlap>
+
+<div class="card L c9" style="width:600px">
+ <div class="k">I think… <span style="color:#55555c">(my guess)</span></div>
+ <div class="t" style="font-size:56px">Vibe coded?</div>
+ <div style="background:#1A191A;border-radius:12px;padding:18px 22px;margin-top:14px"><div class="cl c0" style="font-family:Consolas,monospace;font-size:28px;color:#9CDCFE;opacity:0;white-space:pre">const app = ai.build(</div><div class="cl c1" style="font-family:Consolas,monospace;font-size:28px;color:#9CDCFE;opacity:0;white-space:pre">  'auction platform',</div><div class="cl c2" style="font-family:Consolas,monospace;font-size:28px;color:#9CDCFE;opacity:0;white-space:pre">  { ui: 'auto' }</div><div class="cl c3" style="font-family:Consolas,monospace;font-size:28px;color:#9CDCFE;opacity:0;white-space:pre">);  // ✓ shipped</div></div>
+</div>
+  </div>
+  <script>
+const tl = gsap.timeline({ paused: true });
+const R = (s) => "#g09 " + s;
+const cardIn = (s, t) => tl.fromTo(R(s), {opacity:0, y:34, scale:.94}, {opacity:1, y:0, scale:1, duration:.45, ease:"back.out(1.5)"}, t);
+const cardOut = (s, t) => tl.fromTo(R(s), {opacity:1}, {opacity:0, y:-14, duration:.32, ease:"power2.in", immediateRender:false}, t);
+const pop = (s, t, d=.34) => tl.fromTo(R(s), {opacity:0, scale:.55}, {opacity:1, scale:1, duration:d, ease:"back.out(2.2)"}, t);
+const slide = (s, t) => tl.fromTo(R(s), {opacity:0, x:-26}, {opacity:1, x:0, duration:.34, ease:"power3.out"}, t);
+const rise = (s, t) => tl.fromTo(R(s), {opacity:0, y:18}, {opacity:1, y:0, duration:.34, ease:"power3.out"}, t);
+const fill = (s, t, a, b, d) => tl.fromTo(R(s), {scaleX:a}, {scaleX:b, duration:d, ease:"power1.inOut"}, t);
+const hide = (s, t, d=.22) => tl.fromTo(R(s), {opacity:1}, {opacity:0, duration:d, ease:"power2.in", immediateRender:false}, t);
+cardIn('.c9', .05);
+slide('.c0', 0.50);
+slide('.c1', 1.05);
+slide('.c2', 1.60);
+slide('.c3', 2.15);
+cardOut('.c9', 3.60);
+
+    window.__timelines["g09"] = tl;
+  </script>
+</template>

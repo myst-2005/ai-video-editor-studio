@@ -1,0 +1,40 @@
+{"step":"library word cloud wording","data":"Create word cloud\nCollect short responses to one prompt."}
+{"step":"cloud editor","data":{"summary":"1 prompt · no timer","cards":1,"addVisible":true,"upVisible":true,"removeVisible":true,"focus":{"id":"quizTitle","tag":"INPUT"}}}
+{"step":"reopened reordered prompts","data":["Cloud prompt three","Cloud prompt one","Cloud prompt two"]}
+{"step":"reopened edited prompts","data":["Cloud prompt three","Cloud prompt one edited","Cloud prompt two"]}
+{"step":"cloud API and persistence","data":{"putStatus":200,"put":["Cloud prompt three","Cloud prompt two","Cloud prompt one"],"post":["Cloud prompt one","Cloud prompt two","Cloud prompt three"],"get":["Cloud prompt three","Cloud prompt two","Cloud prompt one"],"uiSavedFile":["Cloud prompt three","Cloud prompt one edited","Cloud prompt two"]}}
+{"step":"joins and invite","data":{"pin":"190693","host":"spark.myst.international","invite":"Join \"QA standalone\" on Spark: https://spark.myst.international/play?pin=190693\r\nOr go to https://spark.myst.international and enter PIN 190693","qrPayload":"https://spark.myst.international/play?pin=190693","joined":"2","mobile":{"viewport":320,"document":320},"mobileStyles":[["QA-B","rgb(32, 28, 49)","rgb(246, 237, 217)","14px"],["You're in, QA-B!","rgb(32, 28, 49)","rgba(0, 0, 0, 0)","22px"],["2 players in the room. You can go back to Meet. Sp","rgb(86, 80, 100)","rgba(0, 0, 0, 0)","16px"],["Send applause","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"],["Send fire reaction","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"],["Send laughter","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"],["Send surprise","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"],["Send mind-blown reaction","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"],["Send 100 reaction","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"]]}}
+{"step":"cloud ready","data":"3"}
+{"step":"whitespace response","data":{"feedback":"Enter a word or short phrase up to 40 characters.","hostCount":"0"}}
+{"step":"before teacher reveal","data":{"count":"2","wordOnSharedQuestion":false,"a":"Added to the word cloud.","b":"Added to the word cloud.","bFocus":{"id":"","tag":"BODY"}}}
+{"step":"teacher refresh in cloud question","data":{"count":"2","label":"Prompt 1 of 3"}}
+{"step":"student refresh after cloud answer","data":{"locked":"✓ Answer sent\nAdded to the word cloud.\n\nWaiting for the reveal.","pick":"Added to the word cloud."}}
+{"step":"cloud reveal","data":{"t":"Prompt 1 of 3 · 2/2 answered\nStart next prompt\nSpace\nCloud prompt three\n<b>QA literal</b> 1\nOrchid 1","b":"Class word cloud\n<b>QA literal</b> 1\nOrchid 1\n\nWait for your teacher to continue.","bMarkupCount":0,"bFocus":{"id":"studentCloudTitle","tag":"H1"},"role":null,"live":null,"accessibility":[{"role":"heading","name":"Class word cloud"},{"role":"StaticText","name":"Class word cloud"},{"role":"generic","name":"<b>QA literal</b>, 1 response"},{"role":"generic","name":"Orchid, 1 response"},{"role":"InlineTextBox","name":"Class word cloud"},{"role":"StaticText","name":"<b>QA literal</b> "},{"role":"StaticText","name":"Orchid "},{"role":"InlineTextBox","name":"Orchid "}],"mobile":{"viewport":320,"document":320}}}
+{"step":"standalone reveal 1","data":{"advance":"Start next prompt\nSpace"}}
+{"step":"standalone reveal 2","data":{"label":"Prompt 2 of 3 · 2/2 answered","prompt":"Cloud prompt one edited","teacher":"Birch 1\nCedar 1","desktop":"Birch 1\nCedar 1","mobile":"Birch 1\nCedar 1","advance":"Start next prompt\nSpace"}}
+{"step":"standalone reveal 3","data":{"label":"Prompt 3 of 3 · 2/2 answered","prompt":"Cloud prompt two","teacher":"Dahlia 1\nElm 1","desktop":"Dahlia 1\nElm 1","mobile":"Dahlia 1\nElm 1","advance":"Finish word cloud\nSpace"}}
+{"step":"cloud unranked final","data":{"student":"Word cloud complete\nReturn to Spark home","teacher":"Word cloud complete\n\n3 prompts completed\n\nBack to activities","focus":{"id":"studentCloudDoneTitle","tag":"H1"}}}
+{"step":"legacy mixed edit","data":{"mode":"cloud","modeVisible":true,"rounds":2}}
+{"step":"QR decoded join","data":{"qrJoin":"https://spark.myst.international/play?pin=845080","confirmation":"You're in, QA-B!"}}
+{"step":"legacy cloud isolation","data":{"i":1,"teacher":"alpha 2","student":"alpha 2","action":"Show leaderboard\nSpace"}}
+{"step":"legacy cloud isolation","data":{"i":2,"teacher":"Beta 1\nGamma 1","student":"Beta 1\nGamma 1","action":"Show leaderboard\nSpace"}}
+{"step":"legacy cloud isolation","data":{"i":3,"teacher":"Delta 1\nEpsilon 1","student":"Delta 1\nEpsilon 1","action":"Show leaderboard\nSpace"}}
+{"step":"legacy timed sample","data":{"type":"timed","count":5,"timer":"20","question":"What does 'AI' stand for?"}}
+{"step":"speed wrong retry","data":{"a":"Not quite. Pick another answer.","timer":false,"teacherTimer":false,"focus":{"id":"","tag":"BUTTON"}}}
+{"step":"speed competing answers","data":{"actionDispatchMs":34,"frames":[{"index":2,"choice":0,"at":1796680058735},{"index":1,"choice":0,"at":1796680058735}],"points":["+1000 points","+0 points"],"a":"First correct answer!","b":"Round closed","aRank":"Rank 1 of 2 · 1 of 1 correct so far","bRank":"Rank 2 of 2 · 0 of 1 correct so far"}}
+{"step":"speed leaderboard","data":"1\nQA-A\n1000\n2\nQA-B\n0"}
+{"step":"timed ready","data":"3"}
+{"step":"late join during timed question","data":{"timer":"10","mobile":{"viewport":320,"document":320},"styles":[["QA-B","rgb(32, 28, 49)","rgb(246, 237, 217)","14px"],["Question 1 of 2","rgb(251, 248, 237)","rgb(42, 51, 82)","14px"],["10\ns","rgb(251, 248, 237)","rgb(42, 51, 82)","14px"],["QA Timed 1?","rgb(251, 248, 237)","rgba(0, 0, 0, 0)","22px"],["Choose an answer to submit it.","rgb(204, 212, 239)","rgba(0, 0, 0, 0)","14px"],["A\nCorrect","rgb(32, 28, 49)","rgb(134, 171, 255)","19px"],["B\nIncorrect","rgb(32, 28, 49)","rgb(103, 220, 170)","19px"]],"outline":{"active":"Submit answer B: Incorrect","outlineColor":"rgb(255, 214, 77)","outlineWidth":"3px","adjacent":"rgb(22, 26, 48)","focusVisible":true}}}
+{"step":"student reconnect unanswered","data":{"q":"QA Timed 1?","t":"10"}}
+{"step":"timed response confirmed","data":"✓ Answer sent\nA\nCorrect\n\nWaiting for the reveal."}
+{"step":"timed expiry with scores","data":{"a":"✓\nCorrect!\n+982 points\n\nYou picked\nA\nCorrect\n\nYour score\n982\nRank 1 of 2 · 1 of 1 correct so far","b":"×\nNot quite\n+0 points\n\nYou picked\nB\nIncorrect\n\nCorrect answer: Correct.\n\nYour score\n0\nRank 2 of 2 · 0 of 1 correct so far","host":"Question 1 of 2 · 2/2 answered"}}
+{"step":"timed leaderboard","data":"1\nQA-A\n982\n2\nQA-B\n0"}
+{"step":"teacher refresh timed","data":{"q":"QA Timed 2?","time":"10"}}
+{"step":"pause","data":{"before":"10","after":"10","label":"Resume timer"}}
+{"step":"extended while paused","data":"25"}
+{"step":"teacher refresh reveal","data":"Question 2 of 2 · 0/2 answered"}
+{"step":"student reload after final","data":{"screen":["space","sJoin"],"focus":{"id":"name","tag":"INPUT"}}}
+{"step":"reaction","data":{"student":"👏 Applause sent!","teacher":"Clap"}}
+{"step":"remove dialog","data":{"focus":{"id":"confirmKeep","tag":"BUTTON"},"title":"Remove player?"}}
+{"step":"teacher removed student","data":{"message":"The teacher removed you from this game.","count":"1"}}
+{"step":"keyboard editor focus after marking","data":{"focus":{"id":"","tag":"BUTTON"},"mobile":{"viewport":320,"document":320},"correct":"true"}}

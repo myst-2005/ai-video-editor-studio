@@ -1,0 +1,142 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "Spark by Edge. ഇനി എല്ലാ student answer ചെയ്യാൻ ഒരു വഴി.",
+ "words": [
+  {
+   "text": "Spark",
+   "start": 0.06,
+   "end": 0.58,
+   "type": "word",
+   "logprob": -0.21817009150981903
+  },
+  {
+   "text": " ",
+   "start": 0.58,
+   "end": 0.8,
+   "type": "spacing",
+   "logprob": -0.009726394899189472
+  },
+  {
+   "text": "by",
+   "start": 0.8,
+   "end": 0.96,
+   "type": "word",
+   "logprob": -0.009726394899189472
+  },
+  {
+   "text": " ",
+   "start": 0.96,
+   "end": 1.02,
+   "type": "spacing",
+   "logprob": -0.17123620212078094
+  },
+  {
+   "text": "Edge.",
+   "start": 1.02,
+   "end": 1.34,
+   "type": "word",
+   "logprob": -0.18777118921279906
+  },
+  {
+   "text": " ",
+   "start": 1.34,
+   "end": 2.04,
+   "type": "spacing",
+   "logprob": -0.002045445377007127
+  },
+  {
+   "text": "ഇനി",
+   "start": 2.06,
+   "end": 2.22,
+   "type": "word",
+   "logprob": -0.002045445377007127
+  },
+  {
+   "text": " ",
+   "start": 2.22,
+   "end": 2.26,
+   "type": "spacing",
+   "logprob": -0.00110041128937155
+  },
+  {
+   "text": "എല്ലാ",
+   "start": 2.3,
+   "end": 2.64,
+   "type": "word",
+   "logprob": -0.00110041128937155
+  },
+  {
+   "text": " ",
+   "start": 2.64,
+   "end": 2.76,
+   "type": "spacing",
+   "logprob": -0.3764384388923645
+  },
+  {
+   "text": "student",
+   "start": 2.76,
+   "end": 3.14,
+   "type": "word",
+   "logprob": -0.3764384388923645
+  },
+  {
+   "text": " ",
+   "start": 3.14,
+   "end": 3.38,
+   "type": "spacing",
+   "logprob": -0.7754148840904236
+  },
+  {
+   "text": "answer",
+   "start": 3.38,
+   "end": 3.72,
+   "type": "word",
+   "logprob": -0.7754148840904236
+  },
+  {
+   "text": " ",
+   "start": 3.72,
+   "end": 3.78,
+   "type": "spacing",
+   "logprob": -0.013352966867387295
+  },
+  {
+   "text": "ചെയ്യാൻ",
+   "start": 3.8,
+   "end": 4.12,
+   "type": "word",
+   "logprob": -0.012042156886309385
+  },
+  {
+   "text": " ",
+   "start": 4.12,
+   "end": 4.38,
+   "type": "spacing",
+   "logprob": -0.0004306104383431375
+  },
+  {
+   "text": "ഒരു",
+   "start": 4.4,
+   "end": 4.54,
+   "type": "word",
+   "logprob": -0.0004306104383431375
+  },
+  {
+   "text": " ",
+   "start": 4.54,
+   "end": 4.6,
+   "type": "spacing",
+   "logprob": -0.031215913593769073
+  },
+  {
+   "text": "വഴി.",
+   "start": 4.6,
+   "end": 4.84,
+   "type": "word",
+   "logprob": -0.02371799643151462
+  }
+ ],
+ "transcription_id": "RBqQKVQm4KgM1nLZsRnq",
+ "audio_duration_secs": 4.88
+}

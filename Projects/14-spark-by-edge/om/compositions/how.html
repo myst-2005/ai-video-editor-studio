@@ -1,0 +1,127 @@
+<template>
+  <style>
+    @font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+    @font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; }
+    @font-face { font-family: "Source Sans 3"; src: url("fonts/SourceSans3-Variable.ttf") format("truetype"); font-weight: 200 900; font-style: normal; }
+
+    #root {
+      --bg: #171D1E; --deep: #102426; --card: #1E2729; --card2: #233033; --line: #34413F;
+      --text: #EBF0EC; --muted: #A9BDB7; --mint: #A1E6CD; --ink: #102426;
+      --peach: #F0B58D; --bar: #79B98A; --track: #2F3B3C; --live: #FF8A7A;
+      position: absolute; inset: 0; overflow: hidden;
+      font-family: "Source Sans 3", sans-serif; color: var(--text);
+    }
+    #root .serif { font-family: "Instrument Serif", serif; font-weight: 400; letter-spacing: -0.01em; }
+    #root .abs { position: absolute; }
+
+    .lock { left: 90px; top: 228px; display: flex; align-items: baseline; gap: 14px; }
+    .lock-w { font-size: 50px; }
+    .lock-by { font-size: 28px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; }
+    .lock-by b { color: var(--text); text-transform: none; letter-spacing: 0; font-size: 28px; }
+    .h { left: 90px; top: 300px; width: 900px; font-size: 64px; line-height: 1.04; opacity: 0; }
+    .w-screen { left: 90px; top: 462px; width: 900px; height: 340px; border-radius: 22px; background: var(--card);
+                border: 2px solid var(--line); padding: 34px 44px; opacity: 0; }
+    .w-lbl { font-size: 28px; color: var(--muted); display: flex; align-items: center; }
+    .w-live { width: 12px; height: 12px; border-radius: 50%; background: var(--mint); margin-right: 12px; }
+    .w-join { margin-top: 20px; font-size: 30px; font-weight: 700; color: var(--mint); letter-spacing: 0.04em; text-transform: uppercase; }
+    .w-pin { margin-top: 6px; font-size: 150px; font-weight: 700; letter-spacing: 0.06em; line-height: 1; white-space: nowrap; }
+    .w-d { display: inline-block; opacity: 0; }
+    .w-d:nth-child(3) { margin-right: 40px; }
+    .w-share { position: absolute; right: 30px; top: 28px; padding: 8px 18px; border-radius: 8px; background: var(--deep);
+               border: 2px solid var(--mint); color: var(--mint); font-size: 28px; font-weight: 700; opacity: 0; }
+    .w-phone { top: 850px; width: 270px; height: 400px; border-radius: 36px; background: #0E1617; border: 3px solid #3E4B4C;
+               padding: 44px 18px 18px; opacity: 0; overflow: hidden; }
+    .w-notch { position: absolute; left: 95px; top: 12px; width: 80px; height: 14px; border-radius: 8px; background: #2A3536; }
+    .w-qn { font-size: 22px; color: var(--muted); }
+    .w-qt { margin: 6px 0 14px; font-size: 32px; line-height: 1.05; }
+    .w-btn { position: relative; height: 58px; margin-bottom: 10px; border-radius: 10px; border: 2px solid var(--line); background: var(--card2);
+             display: flex; align-items: center; gap: 12px; padding: 0 14px; font-size: 28px; font-weight: 600; }
+    .w-btn b { width: 36px; height: 36px; border-radius: 8px; background: var(--deep); color: var(--mint); font-size: 22px;
+               display: flex; align-items: center; justify-content: center; }
+    .w-tapc { position: absolute; width: 70px; height: 70px; border-radius: 50%; background: rgba(161,230,205,0.45); opacity: 0; }
+    .w-sent { position: absolute; left: 18px; right: 18px; bottom: 18px; text-align: center; padding: 10px 0; border-radius: 10px;
+              background: var(--mint); color: var(--ink); font-size: 26px; font-weight: 700; opacity: 0; }
+    .w-fly { left: 520px; top: 690px; width: 22px; height: 22px; border-radius: 50%; background: var(--mint);
+             box-shadow: 0 0 24px 6px rgba(161,230,205,0.6); opacity: 0; }
+    .w-tag { left: 50%; top: 796px; padding: 14px 32px; border-radius: 999px; background: var(--mint); color: var(--ink);
+             font-size: 40px; font-weight: 800; white-space: nowrap; opacity: 0; box-shadow: 0 10px 40px rgba(0,0,0,0.45); }
+  </style>
+  <div id="root" data-composition-id="how" data-width="1080" data-height="1920">
+    <!-- ===== SCENE 3 · HOW: PIN → phones → answers, no account ===== -->
+    <div class="h abs serif" id="w-h1">Class-inte naduvil, oru quick live quiz.</div>
+    <div class="h abs serif" id="w-h2">PIN share cheythaal mathi.</div>
+    <div class="h abs serif" id="w-h3">Students phone-il answer cheyyum.</div>
+
+    <!-- teacher's screen -->
+    <div class="w-screen abs" id="w-screen">
+      <div class="w-lbl"><span class="w-live"></span>Live quiz · Class 8 Science</div>
+      <div class="w-join">Join with PIN</div>
+      <div class="w-pin" id="w-pin"><span class="w-d">4</span><span class="w-d">8</span><span class="w-d">2</span><span class="w-d">9</span><span class="w-d">1</span><span class="w-d">3</span></div>
+      <div class="w-share" id="w-share">Shared in class chat ✓</div>
+    </div>
+
+    <div class="w-fly abs" id="w-fly0"></div>
+    <div class="w-fly abs" id="w-fly1"></div>
+    <div class="w-fly abs" id="w-fly2"></div>
+    <div class="w-phone abs" data-layout-ignore id="w-ph0" style="left:90px">
+      <div class="w-notch"></div>
+      <div class="w-qn">Question 1 of 5</div>
+      <div class="w-qt serif">Which part of a plant absorbs light?</div>
+      <div class="w-btn" id="w-b0A"><b>A</b>Leaf</div><div class="w-btn" id="w-b0B"><b>B</b>Root</div><div class="w-btn" id="w-b0C"><b>C</b>Stem</div>
+      <div class="w-tapc" id="w-tap0" style="left:100px;top:153px"></div>
+      <div class="w-sent" id="w-sent0">Answer sent ✓</div>
+    </div>
+    <div class="w-phone abs" data-layout-ignore id="w-ph1" style="left:405px">
+      <div class="w-notch"></div>
+      <div class="w-qn">Question 1 of 5</div>
+      <div class="w-qt serif">Which part of a plant absorbs light?</div>
+      <div class="w-btn" id="w-b1A"><b>A</b>Leaf</div><div class="w-btn" id="w-b1B"><b>B</b>Root</div><div class="w-btn" id="w-b1C"><b>C</b>Stem</div>
+      <div class="w-tapc" id="w-tap1" style="left:100px;top:221px"></div>
+      <div class="w-sent" id="w-sent1">Answer sent ✓</div>
+    </div>
+    <div class="w-phone abs" data-layout-ignore id="w-ph2" style="left:720px">
+      <div class="w-notch"></div>
+      <div class="w-qn">Question 1 of 5</div>
+      <div class="w-qt serif">Which part of a plant absorbs light?</div>
+      <div class="w-btn" id="w-b2A"><b>A</b>Leaf</div><div class="w-btn" id="w-b2B"><b>B</b>Root</div><div class="w-btn" id="w-b2C"><b>C</b>Stem</div>
+      <div class="w-tapc" id="w-tap2" style="left:100px;top:153px"></div>
+      <div class="w-sent" id="w-sent2">Answer sent ✓</div>
+    </div>
+    <div class="w-tag abs" id="w-tag">No account needed</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#w-h1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.141);
+    tl.fromTo("#w-screen", { opacity: 0, y: 50, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "power3.out" }, 0.311);
+    // PIN digits flip in as "PIN" is spoken (abs 23.18)
+    tl.to("#w-h1", { opacity: 0, y: -16, duration: 0.3 }, 2.768);
+    tl.fromTo("#w-h2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 3.013);
+    tl.fromTo(".w-d", { opacity: 0, y: 40, rotationX: -80 }, { opacity: 1, y: 0, rotationX: 0, duration: 0.35, stagger: 0.07, ease: "back.out(1.8)" }, 3.045);
+    tl.fromTo("#w-share", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 3.745);
+    // screen lifts, phones rise, PIN travels to phones (abs 24.7)
+    tl.to("#w-h2", { opacity: 0, y: -16, duration: 0.3 }, 4.837);
+    tl.fromTo("#w-h3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 5.064);
+    tl.to("#w-screen", { scale: 0.86, y: -30, transformOrigin: "50% 0%", duration: 0.6, ease: "power2.inOut" }, 4.913);
+    tl.fromTo(".w-phone", { opacity: 0, y: 260 }, { opacity: 1, y: 0, duration: 0.6, stagger: 0.09, ease: "power3.out" }, 5.064);
+    tl.fromTo("#w-fly0", { opacity: 0, x: 0, y: 0, scale: 0.6 }, { opacity: 1, x: -306, y: 300, scale: 1, duration: 0.55, ease: "power2.inOut" }, 4.989);
+    tl.to("#w-fly0", { opacity: 0, duration: 0.2 }, 5.627);
+    tl.fromTo("#w-fly1", { opacity: 0, x: 0, y: 0, scale: 0.6 }, { opacity: 1, x: 9, y: 300, scale: 1, duration: 0.55, ease: "power2.inOut" }, 5.11);
+    tl.to("#w-fly1", { opacity: 0, duration: 0.2 }, 5.707);
+    tl.fromTo("#w-fly2", { opacity: 0, x: 0, y: 0, scale: 0.6 }, { opacity: 1, x: 324, y: 300, scale: 1, duration: 0.55, ease: "power2.inOut" }, 5.202);
+    tl.to("#w-fly2", { opacity: 0, duration: 0.2 }, 5.787);
+    // taps on "answer" (abs 25.8)
+    tl.fromTo("#w-tap0", { opacity: 0.9, scale: 0.3 }, { opacity: 0, scale: 2.2, duration: 0.45, ease: "power2.out" }, 6.201);
+    tl.fromTo("#w-b0A", { backgroundColor: "#233033", borderColor: "#34413F", color: "#EBF0EC" }, { backgroundColor: "#A1E6CD", borderColor: "#A1E6CD", color: "#102426", duration: 0.15 }, 6.201);
+    tl.fromTo("#w-sent0", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 6.45);
+    tl.fromTo("#w-tap1", { opacity: 0.9, scale: 0.3 }, { opacity: 0, scale: 2.2, duration: 0.45, ease: "power2.out" }, 6.5);
+    tl.fromTo("#w-b1B", { backgroundColor: "#233033", borderColor: "#34413F", color: "#EBF0EC" }, { backgroundColor: "#A1E6CD", borderColor: "#A1E6CD", color: "#102426", duration: 0.15 }, 6.5);
+    tl.fromTo("#w-sent1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 6.859);
+    tl.fromTo("#w-tap2", { opacity: 0.9, scale: 0.3 }, { opacity: 0, scale: 2.2, duration: 0.45, ease: "power2.out" }, 7.003);
+    tl.fromTo("#w-b2A", { backgroundColor: "#233033", borderColor: "#34413F", color: "#EBF0EC" }, { backgroundColor: "#A1E6CD", borderColor: "#A1E6CD", color: "#102426", duration: 0.15 }, 7.003);
+    tl.fromTo("#w-sent2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 7.312);
+    // "account onnum venda" (abs 26.56)
+    tl.fromTo("#w-tag", { opacity: 0, xPercent: -50, scale: 0.6, y: 20 }, { opacity: 1, xPercent: -50, scale: 1, y: 0, duration: 0.4, ease: "back.out(2.4)" }, 7.146);
+    tl.to(["#w-h3", "#w-screen", ".w-phone", "#w-tag"], { opacity: 0, y: -30, duration: 0.35, stagger: 0.03, ease: "power2.in" }, 8.214);
+    window.__timelines["how"] = tl;
+  </script>
+</template>

@@ -1,0 +1,100 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "Camera off, mic off. 32 काले boxes.",
+ "words": [
+  {
+   "text": "Camera",
+   "start": 0.06,
+   "end": 0.4,
+   "type": "word",
+   "logprob": -0.0011712603736668825
+  },
+  {
+   "text": " ",
+   "start": 0.4,
+   "end": 0.52,
+   "type": "spacing",
+   "logprob": -0.0006481691962108016
+  },
+  {
+   "text": "off,",
+   "start": 0.52,
+   "end": 0.86,
+   "type": "word",
+   "logprob": -0.007932033651741222
+  },
+  {
+   "text": " ",
+   "start": 0.86,
+   "end": 1.54,
+   "type": "spacing",
+   "logprob": -0.03665817901492119
+  },
+  {
+   "text": "mic",
+   "start": 1.54,
+   "end": 1.8,
+   "type": "word",
+   "logprob": -0.03665817901492119
+  },
+  {
+   "text": " ",
+   "start": 1.8,
+   "end": 1.86,
+   "type": "spacing",
+   "logprob": -0.0002554328821133822
+  },
+  {
+   "text": "off.",
+   "start": 1.86,
+   "end": 2.2,
+   "type": "word",
+   "logprob": -0.0021640478880726732
+  },
+  {
+   "text": " ",
+   "start": 2.2,
+   "end": 2.2,
+   "type": "spacing",
+   "logprob": -0.0003010773507412523
+  },
+  {
+   "text": "32",
+   "start": 3.54,
+   "end": 4.059,
+   "type": "word",
+   "logprob": -1.0549959597483394e-05
+  },
+  {
+   "text": " ",
+   "start": 4.059,
+   "end": 4.12,
+   "type": "spacing",
+   "logprob": -0.008319247514009476
+  },
+  {
+   "text": "काले",
+   "start": 4.14,
+   "end": 4.42,
+   "type": "word",
+   "logprob": -0.008319247514009476
+  },
+  {
+   "text": " ",
+   "start": 4.42,
+   "end": 4.46,
+   "type": "spacing",
+   "logprob": -0.000514017534442246
+  },
+  {
+   "text": "boxes.",
+   "start": 4.46,
+   "end": 4.98,
+   "type": "word",
+   "logprob": -0.0004517709239735268
+  }
+ ],
+ "transcription_id": "kgbt7z6nhDdYReMdC3Lm",
+ "audio_duration_secs": 5.04
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sample-ai-basics",
+  "title": "AI Basics — Warm-up",
+  "updatedAt": 0,
+  "questions": [
+    { "text": "What does 'AI' stand for?", "options": ["Automated Internet", "Artificial Intelligence", "Advanced Input", "Applied Information"], "correct": 1, "time": 20, "explanation": "AI means Artificial Intelligence — software that can learn patterns and make decisions." },
+    { "text": "Which of these is a large language model (LLM) based assistant?", "options": ["Excel", "Photoshop", "Claude", "Windows"], "correct": 2, "time": 20, "explanation": "Claude is an AI assistant built on a large language model." },
+    { "text": "What do we call the text you type to instruct an AI model?", "options": ["A prompt", "A cookie", "A cache", "A plugin"], "correct": 0, "time": 20, "explanation": "The instruction you give an AI model is called a prompt." },
+    { "text": "An AI confidently giving a wrong fact is often called…", "options": ["Buffering", "Hallucination", "Encryption", "Compiling"], "correct": 1, "time": 20, "explanation": "A 'hallucination' is when a model produces believable but false information — always verify important facts." },
+    { "text": "Which is the best habit when using AI for an assignment?", "options": ["Copy the answer as-is", "Never use AI at all", "Use it to learn, then check and write in your own words", "Share your password with it"], "correct": 2, "time": 30, "explanation": "Use AI as a learning partner: check its output and make the work your own." }
+  ]
+}

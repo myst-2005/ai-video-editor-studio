@@ -1,0 +1,72 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "അറിയാതെ ടീച്ചർ അടുത്ത ടോപ്പിക്കിലേക്ക് പോകുന്നു.",
+ "words": [
+  {
+   "text": "അറിയാതെ",
+   "start": 0.12,
+   "end": 0.62,
+   "type": "word",
+   "logprob": -0.0022400342110943583
+  },
+  {
+   "text": " ",
+   "start": 0.62,
+   "end": 0.88,
+   "type": "spacing",
+   "logprob": -0.8685190081596375
+  },
+  {
+   "text": "ടീച്ചർ",
+   "start": 0.9,
+   "end": 1.24,
+   "type": "word",
+   "logprob": -0.2913872763359298
+  },
+  {
+   "text": " ",
+   "start": 1.24,
+   "end": 1.28,
+   "type": "spacing",
+   "logprob": -0.000739539333153516
+  },
+  {
+   "text": "അടുത്ത",
+   "start": 1.28,
+   "end": 1.56,
+   "type": "word",
+   "logprob": -0.000739539333153516
+  },
+  {
+   "text": " ",
+   "start": 1.56,
+   "end": 1.64,
+   "type": "spacing",
+   "logprob": -0.5607510209083557
+  },
+  {
+   "text": "ടോപ്പിക്കിലേക്ക്",
+   "start": 1.64,
+   "end": 2.3,
+   "type": "word",
+   "logprob": -0.053591826144838706
+  },
+  {
+   "text": " ",
+   "start": 2.3,
+   "end": 2.36,
+   "type": "spacing",
+   "logprob": -0.0009788251481950283
+  },
+  {
+   "text": "പോകുന്നു.",
+   "start": 2.36,
+   "end": 2.7,
+   "type": "word",
+   "logprob": -0.005140028412117519
+  }
+ ],
+ "transcription_id": "XMDO6o2iZS8g1vUxryRG",
+ "audio_duration_secs": 2.72
+}

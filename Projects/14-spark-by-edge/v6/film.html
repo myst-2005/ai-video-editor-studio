@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Spark 15s</title><style>
+@font-face{font-family:IS;src:url(fonts/InstrumentSerif-Regular.ttf)}
+@font-face{font-family:IS;font-style:italic;src:url(fonts/InstrumentSerif-Italic.ttf)}
+@font-face{font-family:SS;font-weight:200 900;src:url(fonts/SourceSans3.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#102426;--mint:#A5EFD0;--peach:#F5AE8E;--paper:#F1F7F3}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#070D0E;font-family:SS;color:var(--paper)}
+#stage,.layer{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+.persp{perspective:1600px;perspective-origin:540px 960px}
+.w{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d}
+.e{position:absolute;left:0;top:0;white-space:nowrap}
+.serif{font-family:IS;font-weight:400;letter-spacing:-.025em;line-height:.95}
+i{font-style:italic}
+#night{background:radial-gradient(900px 1100px at 50% 50%,#14292C 0%,#0B1517 55%,#060B0C 100%)}
+#green{background:radial-gradient(1000px 900px at 50% 46%,#47A08F 0%,#2A6F68 34%,#17403F 66%,#0E2224 100%)}
+.mintbg{background:radial-gradient(1100px 1200px at 50% 42%,#C6F9E4 0%,#A5EFD0 48%,#79D6B6 100%)}
+.call{width:300px;height:188px;border-radius:20px;background:linear-gradient(150deg,#243A3D,#142326);border:1.5px solid #35504F}
+.call .av{position:absolute;left:112px;top:44px;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:34px;color:#102426}
+.call .nm{position:absolute;left:18px;bottom:13px;font-size:22px;font-weight:500;color:#C4D4CF}
+.mic{position:absolute;right:13px;bottom:12px;width:34px;height:34px;border-radius:50%;background:#E5484D;display:grid;place-items:center}
+.mic svg{width:20px;height:20px}
+.chat{padding:18px 28px;border-radius:30px 30px 30px 8px;background:#E6F3ED;color:#102426;font-size:34px;font-weight:600}
+.chat.d{background:#213639;color:#D2E2DC;border-radius:30px 30px 8px 30px}
+.stray{font-family:IS;font-size:300px;color:#5E8580;font-style:italic;letter-spacing:-.03em}
+#plate{width:860px;height:1040px;border-radius:52px;background:linear-gradient(165deg,#1A3335,#0F1F21 100%);border:2px solid #5C8A83}
+#cc{width:860px;height:1040px}
+#cc>*{position:absolute}
+.opt{left:54px;width:752px;height:124px;border-radius:28px;background:#22393B;border:2px solid #36524F;display:flex;align-items:center;gap:30px;padding:0 38px;font-size:46px;font-weight:600;overflow:hidden}
+.opt b{font-weight:700;color:var(--mint)}
+.fill{position:absolute;inset:-2px;background:var(--mint)}
+.opt span{position:relative}
+.face{position:absolute;left:-94px;top:-52px;width:188px;height:104px;border-radius:18px;backface-visibility:hidden}
+.ff{background:linear-gradient(150deg,#2A4245,#1B2E31);border:1.5px solid #42605E}
+.bf{background:var(--mint);color:var(--ink);transform:rotateX(180deg);overflow:hidden}
+.face .av{position:absolute;left:14px;top:14px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:22px;font-weight:700;color:#102426}
+.face .nm{position:absolute;left:16px;bottom:9px;font-size:21px;font-weight:600}
+.ff .nm{color:#AFC3BE}.ff .mic{right:12px;top:14px}
+.bf .ck{position:absolute;right:14px;top:12px;width:42px;height:42px}
+.bf .pe{position:absolute;inset:0;background:var(--peach)}
+.num{font-family:IS;font-size:104px;line-height:1}.lab{font-size:34px;font-weight:600;color:#C4D4CF}
+.comp{transform-origin:0 0;width:430px;height:250px;border-radius:30px;background:linear-gradient(165deg,#1B3234,#11211F);border:1.5px solid #3B5C5A}
+.comp>*{position:absolute}
+.cap{font-size:17px;letter-spacing:.09em;font-weight:700;color:#8FB0A7}
+.dot{width:27px;height:27px;border-radius:50%;background:var(--mint)}
+.chip{width:56px;height:56px;border-radius:18px;background:#fff;color:var(--ink);font-weight:800;font-size:32px;display:grid;place-items:center;box-shadow:0 10px 24px rgba(8,40,36,.35)}
+.mask{position:absolute;overflow:hidden;white-space:nowrap}
+.mask>div{display:inline-block}
+#page{background:#0D1D1F}
+.dg,.pd{font-family:IS;font-size:250px;line-height:250px;height:250px;width:140px;text-align:center}
+.dg{color:var(--ink)}.pd{color:var(--paper)}
+#caret,#halo{position:absolute;left:0;top:0;transform-origin:0 0}
+#halo{width:900px;height:900px;background:radial-gradient(closest-side,rgba(165,239,208,.42),rgba(165,239,208,.12) 45%,transparent)}
+</style></head><body><div id="stage">
+<div class="layer" id="night"></div><div class="layer" id="green"></div><div class="layer mintbg" id="mint2"></div>
+<div class="layer" id="behind"></div>
+<div class="layer persp"><div class="w" id="world"></div></div>
+<svg class="layer" id="svg" viewBox="0 0 1080 1920"><path id="flow" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>
+<div class="layer" id="over"></div>
+<div class="layer" id="m1"><div class="layer mintbg"></div><div class="layer persp"><div class="w" id="mw"></div></div><div class="layer" id="mt"></div></div>
+<div class="layer" id="end"></div>
+<div id="halo"></div><div id="caret"></div>
+</div><script src="film.js"></script></body></html>

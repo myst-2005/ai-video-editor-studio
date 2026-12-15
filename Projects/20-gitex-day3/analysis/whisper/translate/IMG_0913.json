@@ -1,0 +1,106 @@
+{
+"clip": "IMG_0913",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 3.98,
+"end": 8.2,
+"text": "If you don't have an icon to use AI, this is actually an AI generator.",
+"avg_logprob": -0.85,
+"no_speech_prob": 0.05,
+"words": [
+{
+"text": "If",
+"start": 3.98,
+"end": 4.54,
+"p": 0.39
+},
+{
+"text": "you",
+"start": 4.54,
+"end": 4.54,
+"p": 0.91
+},
+{
+"text": "don't",
+"start": 4.54,
+"end": 4.54,
+"p": 0.54
+},
+{
+"text": "have",
+"start": 4.54,
+"end": 4.54,
+"p": 0.87
+},
+{
+"text": "an",
+"start": 4.54,
+"end": 4.54,
+"p": 0.18
+},
+{
+"text": "icon",
+"start": 4.54,
+"end": 4.92,
+"p": 0.77
+},
+{
+"text": "to",
+"start": 4.98,
+"end": 7.02,
+"p": 0.2
+},
+{
+"text": "use",
+"start": 7.02,
+"end": 7.02,
+"p": 0.44
+},
+{
+"text": "AI,",
+"start": 7.02,
+"end": 7.02,
+"p": 0.4
+},
+{
+"text": "this",
+"start": 7.02,
+"end": 7.36,
+"p": 0.42
+},
+{
+"text": "is",
+"start": 7.36,
+"end": 7.46,
+"p": 0.63
+},
+{
+"text": "actually",
+"start": 7.46,
+"end": 7.76,
+"p": 0.44
+},
+{
+"text": "an",
+"start": 7.76,
+"end": 7.84,
+"p": 0.18
+},
+{
+"text": "AI",
+"start": 7.84,
+"end": 8.0,
+"p": 0.85
+},
+{
+"text": "generator.",
+"start": 8.0,
+"end": 8.2,
+"p": 0.87
+}
+]
+}
+]
+}

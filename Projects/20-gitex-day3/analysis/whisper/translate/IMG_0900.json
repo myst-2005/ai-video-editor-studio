@@ -1,0 +1,181 @@
+{
+"clip": "IMG_0900",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 9.99,
+"text": "This is a kind of hologram technology but not perfect or just because of the transparent screen, nothing more interesting.",
+"avg_logprob": -0.64,
+"no_speech_prob": 0.05,
+"words": [
+{
+"text": "This",
+"start": 0.0,
+"end": 0.0,
+"p": 0.18
+},
+{
+"text": "is",
+"start": 0.0,
+"end": 0.0,
+"p": 0.95
+},
+{
+"text": "a",
+"start": 0.0,
+"end": 0.08,
+"p": 0.72
+},
+{
+"text": "kind",
+"start": 0.08,
+"end": 0.22,
+"p": 0.57
+},
+{
+"text": "of",
+"start": 0.22,
+"end": 0.42,
+"p": 1.0
+},
+{
+"text": "hologram",
+"start": 0.42,
+"end": 0.98,
+"p": 0.97
+},
+{
+"text": "technology",
+"start": 0.98,
+"end": 1.24,
+"p": 0.91
+},
+{
+"text": "but",
+"start": 1.24,
+"end": 2.64,
+"p": 0.2
+},
+{
+"text": "not",
+"start": 2.64,
+"end": 3.68,
+"p": 0.84
+},
+{
+"text": "perfect",
+"start": 4.13,
+"end": 4.79,
+"p": 0.83
+},
+{
+"text": "or",
+"start": 4.79,
+"end": 5.07,
+"p": 0.05
+},
+{
+"text": "just",
+"start": 5.07,
+"end": 5.33,
+"p": 0.55
+},
+{
+"text": "because",
+"start": 5.33,
+"end": 5.65,
+"p": 0.19
+},
+{
+"text": "of",
+"start": 5.65,
+"end": 5.97,
+"p": 0.53
+},
+{
+"text": "the",
+"start": 5.97,
+"end": 6.03,
+"p": 0.75
+},
+{
+"text": "transparent",
+"start": 6.03,
+"end": 6.45,
+"p": 0.85
+},
+{
+"text": "screen,",
+"start": 6.45,
+"end": 6.95,
+"p": 0.96
+},
+{
+"text": "nothing",
+"start": 7.29,
+"end": 7.89,
+"p": 0.6
+},
+{
+"text": "more",
+"start": 7.89,
+"end": 9.51,
+"p": 0.59
+},
+{
+"text": "interesting.",
+"start": 9.51,
+"end": 9.99,
+"p": 0.99
+}
+]
+},
+{
+"start": 11.35,
+"end": 12.93,
+"text": "There is a camera over there.",
+"avg_logprob": -0.64,
+"no_speech_prob": 0.05,
+"words": [
+{
+"text": "There",
+"start": 11.35,
+"end": 11.99,
+"p": 0.57
+},
+{
+"text": "is",
+"start": 11.99,
+"end": 12.21,
+"p": 0.83
+},
+{
+"text": "a",
+"start": 12.21,
+"end": 12.27,
+"p": 0.96
+},
+{
+"text": "camera",
+"start": 12.27,
+"end": 12.67,
+"p": 0.95
+},
+{
+"text": "over",
+"start": 12.67,
+"end": 12.85,
+"p": 0.26
+},
+{
+"text": "there.",
+"start": 12.85,
+"end": 12.93,
+"p": 0.96
+}
+]
+}
+]
+}

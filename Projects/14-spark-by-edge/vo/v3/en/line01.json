@@ -1,0 +1,100 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "Teaching online? Are your students really listening?",
+ "words": [
+  {
+   "text": "Teaching",
+   "start": 0.16,
+   "end": 0.46,
+   "type": "word",
+   "logprob": -0.0007688426994718611
+  },
+  {
+   "text": " ",
+   "start": 0.46,
+   "end": 0.5,
+   "type": "spacing",
+   "logprob": -0.00042572495294734836
+  },
+  {
+   "text": "online?",
+   "start": 0.5,
+   "end": 1.04,
+   "type": "word",
+   "logprob": -0.0007066117499821953
+  },
+  {
+   "text": " ",
+   "start": 1.04,
+   "end": 1.5,
+   "type": "spacing",
+   "logprob": -0.00010144196130568162
+  },
+  {
+   "text": "Are",
+   "start": 1.5,
+   "end": 1.62,
+   "type": "word",
+   "logprob": -0.00010144196130568162
+  },
+  {
+   "text": " ",
+   "start": 1.62,
+   "end": 1.66,
+   "type": "spacing",
+   "logprob": -7.390948667307384e-06
+  },
+  {
+   "text": "your",
+   "start": 1.66,
+   "end": 1.78,
+   "type": "word",
+   "logprob": -7.390948667307384e-06
+  },
+  {
+   "text": " ",
+   "start": 1.78,
+   "end": 1.84,
+   "type": "spacing",
+   "logprob": -1.156323378381785e-05
+  },
+  {
+   "text": "students",
+   "start": 1.84,
+   "end": 2.22,
+   "type": "word",
+   "logprob": -1.156323378381785e-05
+  },
+  {
+   "text": " ",
+   "start": 2.22,
+   "end": 2.38,
+   "type": "spacing",
+   "logprob": -1.4066597032069694e-05
+  },
+  {
+   "text": "really",
+   "start": 2.38,
+   "end": 2.66,
+   "type": "word",
+   "logprob": -1.4066597032069694e-05
+  },
+  {
+   "text": " ",
+   "start": 2.66,
+   "end": 2.72,
+   "type": "spacing",
+   "logprob": -1.5258672647178173e-05
+  },
+  {
+   "text": "listening?",
+   "start": 2.72,
+   "end": 3.16,
+   "type": "word",
+   "logprob": -1.9836134742945433e-05
+  }
+ ],
+ "transcription_id": "jAkOGrtskgyRXHDIG1fR",
+ "audio_duration_secs": 3.2
+}

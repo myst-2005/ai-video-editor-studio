@@ -1,0 +1,34 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Anti Mid cover</title>
+<script src="kit.js"></script>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1920px;height:1080px;overflow:hidden;background:#0C0B12;font-family:"Inter Tight";color:#F4F2FA;-webkit-font-smoothing:antialiased}
+  .glow{position:absolute;inset:0;background:radial-gradient(50% 60% at 72% 55%,rgba(123,77,255,.42) 0%,rgba(123,77,255,0) 70%),radial-gradient(30% 35% at 8% 10%,rgba(215,255,62,.10) 0%,rgba(215,255,62,0) 70%)}
+  .grid{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.2px,transparent 1.2px);background-size:34px 34px;mask-image:linear-gradient(90deg,#000 0%,transparent 60%)}
+  .phone{position:absolute;border-radius:58px;padding:11px;background:linear-gradient(145deg,#4A4558,#1C1A24 40%,#3A3646);box-shadow:0 60px 120px rgba(0,0,0,.6),0 0 0 1.5px rgba(255,255,255,.08) inset}
+  .phone img{display:block;border-radius:47px;width:100%}
+  .phone:after{content:"";position:absolute;top:24px;left:50%;transform:translateX(-50%);width:31%;height:30px;background:#000;border-radius:16px}
+  .tag{position:absolute;display:flex;align-items:center;gap:10px;padding:14px 20px;border-radius:18px;background:rgba(23,21,31,.88);border:1px solid rgba(255,255,255,.1);font-weight:600;font-size:20px;backdrop-filter:blur(10px);box-shadow:0 20px 40px rgba(0,0,0,.4)}
+  .tag b{color:#D7FF3E}
+</style></head><body>
+<div class="glow"></div><div class="grid"></div>
+<div style="position:absolute;left:130px;top:190px;width:880px">
+  <div style="display:flex;align-items:center;gap:22px" id="brand"></div>
+  <div style="font-size:96px;font-weight:800;letter-spacing:-.055em;line-height:.98;margin-top:70px">Your AI stylist.<br><span style="font-family:'Instrument Serif';font-style:italic;font-weight:400;letter-spacing:-.01em;color:#A58BFF;font-size:96px">Never look mid again.</span></div>
+  <div style="font-size:30px;line-height:1.4;color:#B8B3CA;margin-top:40px;max-width:640px">A complete look every morning, built from the clothes you already own, your skin tone and your calendar.</div>
+  <div style="display:flex;gap:12px;margin-top:44px;flex-wrap:wrap">
+    ${0}
+  </div>
+</div>
+<div class="phone" style="left:1060px;top:190px;width:330px;transform:rotate(-8deg);opacity:.95"><img src="../assets/screens/closet.png"></div>
+<div class="phone" style="left:1520px;top:210px;width:330px;transform:rotate(8deg);opacity:.95"><img src="../assets/screens/shop.png"></div>
+<div class="phone" style="left:1250px;top:90px;width:400px;z-index:2"><img src="../assets/screens/today.png"></div>
+<div class="tag" style="left:1000px;top:770px;z-index:3">📅 <span>Planned for <b>Client pitch · 11:00</b></span></div>
+<div class="tag" style="left:1600px;top:330px;z-index:3">✦ <span><b>0% mid</b> today</span></div>
+<script>
+  document.getElementById("brand").innerHTML = mark(92) + wordmark(64);
+  const chips = ["Outfit","Shoes","Skincare","Fragrance","Shop the gap"];
+  document.querySelector("[style*='flex-wrap:wrap']").innerHTML = chips.map((c,i)=>`<span style="height:52px;padding:0 24px;border-radius:26px;display:inline-flex;align-items:center;font-size:21px;font-weight:600;${i===4?"background:#D7FF3E;color:#0C0B12":"background:#1C1A26;border:1px solid rgba(255,255,255,.1)"}">${c}</span>`).join("");
+</script>
+</body></html>

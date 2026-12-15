@@ -1,0 +1,49 @@
+<template>
+  <style>@font-face{font-family:'Nirmala UI';src:local('Nirmala UI'),local('NirmalaUI');}
+#g11{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#1A191A}
+.card{position:absolute;top:290px;background:#fff;border:3px solid #2C6CC5;border-radius:24px;
+ box-shadow:0 0 0 7px rgba(5,130,249,.16),0 26px 70px rgba(0,0,0,.38);padding:30px 38px 34px;opacity:0}
+.L{left:96px}.R{right:96px}
+.k{font-weight:700;font-size:28px;letter-spacing:.14em;color:#0582F9;text-transform:uppercase;margin-bottom:10px}
+.t{font-weight:900;font-size:58px;line-height:1.04;letter-spacing:-.01em}
+.s{font-weight:700;font-size:30px;color:#55555c}
+.chip{display:inline-block;font-weight:700;font-size:28px;padding:10px 20px;border-radius:999px;background:#EEF4FD;
+ color:#1A191A;margin:0 10px 12px 0;opacity:0}
+.blue{background:#0582F9!important;color:#fff!important}
+.stamp{position:absolute;font-weight:900;font-size:30px;letter-spacing:.06em;color:#fff;background:#E5484D;
+ padding:8px 18px;border-radius:12px;opacity:0}
+.ok{background:#1DB954}
+.row{display:flex;align-items:center;gap:18px;margin-top:16px;opacity:0}
+.bar{position:relative;height:18px;border-radius:9px;background:#E6EAF0;overflow:hidden}
+.fill{position:absolute;left:0;top:0;bottom:0;width:100%;background:#0582F9;border-radius:9px;transform-origin:0 50%}
+.ml{font-family:'Nirmala UI','Inter',sans-serif}
+</style>
+  <div id="g11" data-composition-id="g11" data-width="1920" data-height="1080" data-layout-allow-overlap>
+
+<div class="card L c11" style="width:560px">
+ <div class="k">To everyone still criticising</div>
+ <div class="t">AI creatives</div>
+ <div class="s s11" style="margin-top:16px;opacity:0">I have one thing to say:</div>
+ <div class="t lk" style="margin-top:8px;color:#0582F9;opacity:0">Look at this <span class="ar" style="display:inline-block">→</span></div>
+</div>
+  </div>
+  <script>
+const tl = gsap.timeline({ paused: true });
+const R = (s) => "#g11 " + s;
+const cardIn = (s, t) => tl.fromTo(R(s), {opacity:0, y:34, scale:.94}, {opacity:1, y:0, scale:1, duration:.45, ease:"back.out(1.5)"}, t);
+const cardOut = (s, t) => tl.fromTo(R(s), {opacity:1}, {opacity:0, y:-14, duration:.32, ease:"power2.in", immediateRender:false}, t);
+const pop = (s, t, d=.34) => tl.fromTo(R(s), {opacity:0, scale:.55}, {opacity:1, scale:1, duration:d, ease:"back.out(2.2)"}, t);
+const slide = (s, t) => tl.fromTo(R(s), {opacity:0, x:-26}, {opacity:1, x:0, duration:.34, ease:"power3.out"}, t);
+const rise = (s, t) => tl.fromTo(R(s), {opacity:0, y:18}, {opacity:1, y:0, duration:.34, ease:"power3.out"}, t);
+const fill = (s, t, a, b, d) => tl.fromTo(R(s), {scaleX:a}, {scaleX:b, duration:d, ease:"power1.inOut"}, t);
+const hide = (s, t, d=.22) => tl.fromTo(R(s), {opacity:1}, {opacity:0, duration:d, ease:"power2.in", immediateRender:false}, t);
+
+cardIn(".c11", 0.780);
+rise(".s11", 3.180);
+pop(".lk", 4.930);
+tl.fromTo(R(".ar"), {x:0}, {x:18, duration:.25, ease:"power2.inOut", yoyo:true, repeat:1}, 5.280);
+cardOut(".c11", 5.360);
+
+    window.__timelines["g11"] = tl;
+  </script>
+</template>

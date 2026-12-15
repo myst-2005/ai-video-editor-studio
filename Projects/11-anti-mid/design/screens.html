@@ -1,0 +1,242 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Anti Mid screens</title>
+<script src="kit.js"></script>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:390px;height:844px;overflow:hidden;background:#0C0B12}
+  body{font-family:"Inter Tight",system-ui,sans-serif;color:#F4F2FA;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+  .scr{position:relative;width:390px;height:844px;overflow:hidden;background:#0C0B12}
+  .status{height:50px;display:flex;align-items:center;justify-content:space-between;padding:6px 30px 0 34px;font-weight:600;font-size:16px}
+  .status i{display:inline-block;width:26px;height:12px;border:1.5px solid #F4F2FA;border-radius:4px;position:relative;opacity:.9}
+  .status i:after{content:"";position:absolute;inset:1.5px;right:5px;background:#F4F2FA;border-radius:1.5px}
+  .pad{padding:0 20px}
+  .muted{color:#9C97B0}
+  .h1{font-size:30px;font-weight:700;letter-spacing:-.04em;line-height:1.05}
+  .serif{font-family:"Instrument Serif";font-style:italic;font-weight:400;letter-spacing:0}
+  .chip{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 13px;border-radius:16px;background:#1C1A26;border:1px solid rgba(255,255,255,.08);font-size:13px;font-weight:500;white-space:nowrap}
+  .chip.on{background:#F4F2FA;color:#0C0B12;border-color:#F4F2FA}
+  .chip.v{background:rgba(123,77,255,.18);border-color:rgba(123,77,255,.5);color:#C9B8FF}
+  .card{background:#17151F;border:1px solid rgba(255,255,255,.07);border-radius:22px}
+  .btn{height:52px;border-radius:26px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;gap:8px}
+  .btn.p{background:#7B4DFF;color:#fff;box-shadow:0 10px 30px rgba(123,77,255,.45)}
+  .btn.s{background:#221F2D;color:#F4F2FA}
+  .btn.l{background:#D7FF3E;color:#0C0B12}
+  .tabs{position:absolute;left:0;right:0;bottom:0;height:84px;background:rgba(18,16,26,.94);border-top:1px solid rgba(255,255,255,.07);display:flex;justify-content:space-around;padding-top:10px}
+  .tab{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;font-weight:600;color:#6E6982;width:60px}
+  .tab.on{color:#F4F2FA}
+  .tab .ic{width:24px;height:24px;border-radius:8px;border:2px solid currentColor}
+  .tab.on .ic{background:#7B4DFF;border-color:#7B4DFF}
+  .home{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#F4F2FA;opacity:.9}
+  .tile{border-radius:18px;display:flex;align-items:center;justify-content:center;position:relative}
+  .score{display:inline-flex;align-items:center;gap:6px;background:#D7FF3E;color:#0C0B12;font-weight:800;font-size:13px;height:28px;padding:0 11px;border-radius:14px}
+  .row{display:flex;align-items:center}
+</style></head>
+<body><div id="app"></div>
+<script>
+const S = {};
+const LOGO = {Myntra:["myntra.svg",15],Amazon:["amazon.svg",13],Flipkart:["flipkart.svg",34]};
+const store = (n,h) => { const [f,lh]=LOGO[n]; const k=(h||1); return `<span style="display:inline-flex;align-items:center;height:${22*k}px;padding:0 ${8*k}px;border-radius:${7*k}px;background:#fff;overflow:hidden"><img src="../assets/stores/${f}" style="height:${lh*k}px;display:block;${n==='Flipkart'?'margin:0 -'+(4*k)+'px':''}"></span>`; };
+const status = (dark=true) => `<div class="status"><span>8:00</span><span class="row" style="gap:7px"><span style="font-size:12px">●●●●</span><i></i></span></div>`;
+const ICON = {
+  Today:`<circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>`,
+  Closet:`<path d="M12 7.5a2 2 0 1 1 2-2c0 1.2-2 1.6-2 3.2v.8L3 15.5c-.9.6-.5 2 .6 2h16.8c1.1 0 1.5-1.4.6-2L12 9.5"/>`,
+  Plan:`<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/>`,
+  Shop:`<path d="M5 8h14l-1 12.5H6Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>`,
+  Me:`<circle cx="12" cy="8" r="4"/><path d="M4 20.5c1-4 4.3-6 8-6s7 2 8 6"/>`};
+const tabs = (on) => `<div class="tabs">${["Today","Closet","Plan","Shop","Me"].map(t=>`<div class="tab ${t===on?"on":""}"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="${t===on?"#A58BFF":"currentColor"}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICON[t]}</svg>${t}</div>`).join("")}</div><div class="home"></div>`;
+const tile = (kind,col,bg,size=86,h=null) => `<div class="tile" style="background:${bg};height:${h||size+24}px">${garment(kind,col,size)}</div>`;
+
+// 1. Scan the wardrobe
+S.scan = () => `
+  ${status()}
+  <div class="pad row" style="justify-content:space-between;margin-top:6px">
+    <div style="font-size:15px;font-weight:600" class="muted">✕</div>
+    <div style="font-size:15px;font-weight:600">Scan wardrobe</div>
+    <div style="font-size:13px;font-weight:700;color:#D7FF3E">Done</div>
+  </div>
+  <div style="position:relative;margin:22px 20px 0;height:470px;border-radius:30px;overflow:hidden;background:radial-gradient(120% 80% at 50% 30%,#3A3448 0%,#1A1722 70%)">
+    <div style="position:absolute;left:0;right:0;bottom:0;height:110px;background:linear-gradient(#2B2635,#221E2B)"></div>
+    <div style="position:absolute;left:50%;top:30px;width:4px;height:40px;background:#8A8399;transform:translateX(-50%);border-radius:2px"></div>
+    <div style="position:absolute;left:50%;top:52px;transform:translateX(-50%)">${garment("shirt","#E8D9BE",300)}</div>
+    ${[[42,50,0],[308,50,90],[42,330,270],[308,330,180]].map(([x,y,r])=>`<div style="position:absolute;left:${x}px;top:${y}px;width:36px;height:36px;border-left:4px solid #D7FF3E;border-top:4px solid #D7FF3E;border-radius:10px 0 0 0;transform:rotate(${r}deg)"></div>`).join("")}
+    <div style="position:absolute;left:50px;right:50px;top:250px;height:3px;background:#D7FF3E;box-shadow:0 0 18px 4px rgba(215,255,62,.6);border-radius:2px"></div>
+    <div style="position:absolute;left:22px;bottom:22px;display:flex;flex-wrap:wrap;gap:8px;right:22px">
+      <span class="chip" style="background:#D7FF3E;color:#0C0B12;border:0;font-weight:700">✓ Linen shirt</span>
+      <span class="chip">Beige</span><span class="chip">Warm tones</span><span class="chip">Smart casual</span>
+    </div>
+  </div>
+  <div class="pad" style="margin-top:22px">
+    <div class="row" style="justify-content:space-between;font-size:14px"><span class="muted">Items added</span><b>42</b></div>
+    <div style="height:6px;border-radius:3px;background:#221F2D;margin-top:10px;overflow:hidden"><div style="width:62%;height:100%;background:linear-gradient(90deg,#7B4DFF,#D7FF3E)"></div></div>
+  </div>
+  <div class="row" style="justify-content:space-between;padding:0 44px;margin-top:30px">
+    <div class="tile" style="width:52px;height:52px;background:#E8D9BE;border-radius:14px">${garment("tee","#1E2A44",40)}</div>
+    <div style="width:80px;height:80px;border-radius:50%;border:4px solid #F4F2FA;display:flex;align-items:center;justify-content:center"><div style="width:62px;height:62px;border-radius:50%;background:#F4F2FA"></div></div>
+    <div style="width:52px;height:52px;border-radius:50%;background:#221F2D;display:flex;align-items:center;justify-content:center;font-size:22px">⚡</div>
+  </div>
+  <div class="home"></div>`;
+
+// 2. Closet grid
+S.closet = () => {
+  const items = [["shirt","#E8D9BE","#2A2520","Linen shirt"],["jeans","#3E5C8A","#1C2230","Straight jeans"],["tee","#111018","#26232E","Black tee"],
+    ["kurta","#C9A227","#2C2614","Mustard kurta"],["blazer","#2B3A55","#1B2130","Navy blazer"],["trousers","#B8A88A","#29261F","Chinos"],
+    ["sneakers","#F4F2FA","#22202A","White sneakers"],["loafers","#6B3E22","#2A1E17","Tan loafers"],["dress","#B23A48","#2D1A1E","Red dress"]];
+  return `${status()}
+  <div class="pad" style="margin-top:10px">
+    <div class="row" style="justify-content:space-between"><div class="h1">Your closet</div><div style="width:40px;height:40px;border-radius:20px;background:#7B4DFF;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:500">+</div></div>
+    <div class="muted" style="font-size:14px;margin-top:6px">128 items · 3 skincare · 2 fragrances</div>
+    <div style="display:flex;gap:8px;margin-top:16px;overflow:hidden"><span class="chip on">All</span><span class="chip">Tops</span><span class="chip">Bottoms</span><span class="chip">Shoes</span><span class="chip">Skincare</span></div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:18px 20px 0">
+    ${items.map(([k,c,bg,n])=>`<div><div class="tile" style="background:${bg};height:128px">${garment(k,c,92)}</div><div style="font-size:12px;font-weight:600;margin-top:7px">${n}</div><div class="muted" style="font-size:11px;margin-top:1px">Worn ${3+(n.length%9)}×</div></div>`).join("")}
+  </div>
+  ${tabs("Closet")}`;
+};
+
+// 3. Profile attributes
+S.profile = () => `${status()}
+  <div class="pad" style="margin-top:12px">
+    <div class="muted" style="font-size:13px;font-weight:600">STEP 2 OF 3</div>
+    <div class="h1" style="margin-top:8px">Let's get to<br>know <span class="serif" style="font-size:36px;color:#A58BFF">you.</span></div>
+    <div style="font-size:15px;font-weight:600;margin-top:28px">Skin tone</div>
+    <div class="row" style="gap:12px;margin-top:12px">
+      ${["#F3D7C3","#E6BC98","#C99569","#A8724A","#7D4E30","#4E2F1E"].map((c,i)=>`<div style="width:44px;height:44px;border-radius:22px;background:${c};${i===3?"box-shadow:0 0 0 3px #0C0B12,0 0 0 5.5px #D7FF3E":""}"></div>`).join("")}
+    </div>
+    <div style="font-size:15px;font-weight:600;margin-top:26px">Undertone</div>
+    <div class="row" style="margin-top:12px;background:#17151F;border-radius:16px;padding:4px">
+      ${["Cool","Neutral","Warm"].map(t=>`<div style="flex:1;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;${t==="Warm"?"background:#7B4DFF":"color:#9C97B0"}">${t}</div>`).join("")}
+    </div>
+    <div style="font-size:15px;font-weight:600;margin-top:26px">Body shape</div>
+    <div class="row" style="gap:10px;margin-top:12px">
+      ${["Rectangle","Triangle","Inverted △","Oval"].map((t,i)=>`<div style="flex:1;height:74px;border-radius:16px;background:${i===2?"rgba(123,77,255,.18)":"#17151F"};border:1.5px solid ${i===2?"#7B4DFF":"rgba(255,255,255,.07)"};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:11px;font-weight:600">
+        <svg width="26" height="30" viewBox="0 0 26 30">${[`<rect x="5" y="2" width="16" height="26" rx="3"`,`<path d="M9 2 L17 2 L23 28 L3 28Z"`,`<path d="M2 2 L24 2 L17 28 L9 28Z"`,`<ellipse cx="13" cy="15" rx="10" ry="13"`][i]} fill="none" stroke="${i===2?"#C9B8FF":"#9C97B0"}" stroke-width="2"/></svg>${t}</div>`).join("")}
+    </div>
+    <div style="font-size:15px;font-weight:600;margin-top:26px">Your vibe</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
+      <span class="chip v">✓ Smart casual</span><span class="chip v">✓ Minimal</span><span class="chip">Streetwear</span><span class="chip v">✓ Ethnic</span><span class="chip">Old money</span><span class="chip">Sporty</span>
+    </div>
+  </div>
+  <div class="pad" style="position:absolute;left:0;right:0;bottom:44px"><div class="btn p">Build my looks →</div></div>
+  <div class="home"></div>`;
+
+// 4. Today's look (hero screen)
+S.today = () => `${status()}
+  <div class="pad" style="margin-top:8px">
+    <div class="row" style="justify-content:space-between">
+      <div><div class="muted" style="font-size:14px;font-weight:500">Tue, 2 Dec</div><div style="font-size:24px;font-weight:700;letter-spacing:-.03em;margin-top:2px">Morning, Rahul</div></div>
+      <div style="width:42px;height:42px;border-radius:21px;background:linear-gradient(135deg,#A8724A,#7D4E30);border:2px solid #7B4DFF"></div>
+    </div>
+    <div class="row" style="gap:8px;margin-top:14px">
+      <span class="chip">☀ 29°C Kochi</span><span class="chip v">📅 Client pitch · 11:00</span>
+    </div>
+  </div>
+  <div style="margin:16px 20px 0;border-radius:28px;padding:18px;background:linear-gradient(160deg,#2A2240 0%,#17151F 70%);border:1px solid rgba(123,77,255,.35);position:relative">
+    <div class="row" style="justify-content:space-between">
+      <div style="font-size:13px;font-weight:700;color:#A58BFF;letter-spacing:.06em">TODAY'S LOOK</div>
+      <span class="score">✦ 0% mid</span>
+    </div>
+    <div style="font-size:26px;font-weight:700;letter-spacing:-.04em;margin-top:8px">Sharp, <span class="serif" style="font-size:30px;color:#D7FF3E">not stiff.</span></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px">
+      ${tile("shirt","#E8D9BE","#3A3448",96)}${tile("trousers","#2B3A55","#3A3448",96)}
+      ${tile("loafers","#6B3E22","#3A3448",88,96)}${tile("watch","#1E2A44","#3A3448",70,96)}
+    </div>
+  </div>
+  <div class="pad" style="margin-top:14px">
+    <div style="font-size:14px;font-weight:700">Finish the look</div>
+    <div class="row" style="gap:10px;margin-top:10px">
+      <div class="card row" style="flex:1;padding:10px;gap:10px"><div class="tile" style="width:46px;height:46px;background:#2A2733;border-radius:12px">${garment("sunscreen","#FFD36B",40)}</div><div><div style="font-size:13px;font-weight:700">SPF 50 gel</div><div class="muted" style="font-size:11px">Humid day · 1 min</div></div></div>
+      <div class="card row" style="flex:1;padding:10px;gap:10px"><div class="tile" style="width:46px;height:46px;background:#2A2733;border-radius:12px">${garment("perfume","#E7A94B",40)}</div><div><div style="font-size:13px;font-weight:700">Citrus woody</div><div class="muted" style="font-size:11px">2 sprays · fresh</div></div></div>
+    </div>
+    <div class="row" style="gap:10px;margin-top:14px"><div class="btn p" style="flex:1.4">Wear this</div><div class="btn s" style="flex:1">↻ Swap</div></div>
+  </div>
+  ${tabs("Today")}`;
+
+// 5. Plan (calendar)
+S.plan = () => {
+  const days = [["M",1],["T",2],["W",3],["T",4],["F",5],["S",6],["S",7]];
+  const ev = [
+    ["Tue","11:00","Client pitch","Smart casual",[["shirt","#E8D9BE"],["trousers","#2B3A55"],["loafers","#6B3E22"]]],
+    ["Wed","17:30","College fest","Ethnic, relaxed",[["kurta","#C9A227"],["jeans","#3E5C8A"],["sneakers","#F4F2FA"]]],
+    ["Fri","20:00","Dinner date","Dark & minimal",[["tee","#111018"],["blazer","#2B3A55"],["sneakers","#F4F2FA"]]],
+    ["Sun","10:00","Cousin's wedding","Festive",[["kurta","#7B4DFF"],["trousers","#F0E6D2"],["loafers","#6B3E22"]]],
+  ];
+  return `${status()}
+  <div class="pad" style="margin-top:10px">
+    <div class="h1">This week</div>
+    <div class="muted" style="font-size:14px;margin-top:6px">Looks planned from your calendar</div>
+    <div class="row" style="justify-content:space-between;margin-top:18px">
+      ${days.map(([d,n],i)=>`<div style="width:44px;height:66px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;${i===1?"background:#7B4DFF":"background:#17151F"}"><span style="font-size:11px;font-weight:600;${i===1?"":"color:#9C97B0"}">${d}</span><span style="font-size:17px;font-weight:700">${n}</span><span style="width:5px;height:5px;border-radius:3px;background:${[1,2,4,6].includes(i)?"#D7FF3E":"transparent"}"></span></div>`).join("")}
+    </div>
+  </div>
+  <div style="padding:16px 20px 0;display:flex;flex-direction:column;gap:10px">
+    ${ev.map(([d,t,e,v,its],i)=>`<div class="card" style="padding:12px 12px 12px 14px;display:flex;align-items:center;gap:12px;${i===0?"border-color:rgba(123,77,255,.5)":""}">
+      <div style="width:60px"><div style="font-size:12px;font-weight:700;color:${i===0?"#A58BFF":"#9C97B0"}">${d} ${t}</div><div style="font-size:15px;font-weight:700;margin-top:3px;line-height:1.15">${e}</div></div>
+      <div style="flex:1;display:flex;gap:6px;justify-content:flex-end">${its.map(([k,c])=>`<div class="tile" style="width:58px;height:62px;background:#221F2D;border-radius:14px">${garment(k,c,48)}</div>`).join("")}</div>
+    </div><div class="muted" style="font-size:11px;margin:-4px 0 0 14px">${v}</div>`).join("")}
+  </div>
+  ${tabs("Plan")}`;
+};
+
+// 6. Shop the gap
+S.shop = () => {
+  const p = [["Myntra","₹2,499","Leather court sneakers","4.4"],["Amazon","₹2,199","Classic white low-tops","4.3"],["Flipkart","₹1,899","Minimal white sneakers","4.2"]];
+  return `${status()}
+  <div class="pad" style="margin-top:10px">
+    <div class="muted" style="font-size:14px;font-weight:600">← Dinner date · Fri</div>
+    <div class="h1" style="margin-top:8px">Complete <span class="serif" style="font-size:36px;color:#A58BFF">the look</span></div>
+  </div>
+  <div class="row" style="gap:8px;padding:16px 20px 0">
+    <div class="tile" style="flex:1;background:#221F2D;height:80px">${garment("tee","#111018",62)}</div>
+    <div class="tile" style="flex:1;background:#221F2D;height:80px">${garment("blazer","#2B3A55",62)}</div>
+    <div class="tile" style="flex:1;background:#221F2D;height:80px">${garment("jeans","#3E5C8A",62)}</div>
+    <div class="tile" style="flex:1;height:80px;border:2px dashed #D7FF3E;background:rgba(215,255,62,.06);flex-direction:column;gap:2px"><span style="font-size:22px;color:#D7FF3E;font-weight:500">+</span><span style="font-size:10px;font-weight:700;color:#D7FF3E">MISSING</span></div>
+  </div>
+  <div class="pad" style="margin-top:16px">
+    <div class="card" style="padding:12px 14px;display:flex;gap:10px;align-items:center;background:rgba(215,255,62,.08);border-color:rgba(215,255,62,.3)">
+      <span style="font-size:18px">✦</span><div style="font-size:13px;line-height:1.35"><b>White sneakers</b> finish this look and match <b>6 more</b> outfits in your closet.</div>
+    </div>
+  </div>
+  <div style="padding:14px 20px 0;display:flex;flex-direction:column;gap:10px">
+    ${p.map(([s,pr,n,r],i)=>`<div class="card" style="padding:10px;display:flex;align-items:center;gap:12px">
+      <div class="tile" style="width:84px;height:76px;background:#2A2733;border-radius:14px">${garment("sneakers","#F4F2FA",72)}</div>
+      <div style="flex:1"><div>${store(s)}</div><div style="font-size:14px;font-weight:700;margin-top:2px">${n}</div><div class="row" style="gap:8px;margin-top:4px"><span style="font-size:15px;font-weight:800">${pr}</span><span class="muted" style="font-size:11px">★ ${r}</span></div></div>
+      <div style="height:38px;padding:0 16px;border-radius:19px;background:${i===0?"#D7FF3E":"#221F2D"};color:${i===0?"#0C0B12":"#F4F2FA"};display:flex;align-items:center;font-size:13px;font-weight:800">Buy</div>
+    </div>`).join("")}
+  </div>
+  ${tabs("Shop")}`;
+};
+
+// 7. Virtual try-on (roadmap)
+S.tryon = () => `${status()}
+  <div class="pad row" style="justify-content:space-between;margin-top:10px">
+    <div class="h1">Try it on</div><span class="chip" style="background:#D7FF3E;color:#0C0B12;border:0;font-weight:800;height:28px">COMING SOON</span>
+  </div>
+  <div style="position:relative;margin:18px 20px 0;height:520px;border-radius:30px;overflow:hidden;background:radial-gradient(90% 70% at 50% 35%,#3B2D63 0%,#17151F 75%)">
+    <svg viewBox="0 0 200 300" width="300" height="450" style="position:absolute;left:25px;top:40px">
+      <circle cx="100" cy="42" r="22" fill="#A8724A"/>
+      <rect x="92" y="60" width="16" height="12" fill="#A8724A"/>
+      <path d="M62 78 Q100 66 138 78 L150 168 L136 170 L130 112 L128 196 L72 196 L70 112 L64 170 L50 168Z" fill="#2B3A55"/>
+      <path d="M86 70 L100 120 L114 70 Q100 76 86 70Z" fill="#F4F2FA"/>
+      <path d="M80 72 L100 128 L90 112 L76 84Z M120 72 L100 128 L110 112 L124 84Z" fill="#212D44"/>
+      <path d="M74 196 L126 196 L122 290 L104 290 L100 214 L96 290 L78 290Z" fill="#22252E"/>
+      <path d="M72 290 L100 290 L100 298 L66 298Z M100 290 L128 290 L134 298 L100 298Z" fill="#F4F2FA"/>
+    </svg>
+    ${[[30,120],[300,90],[290,330],[40,360]].map(([x,y])=>`<div style="position:absolute;left:${x}px;top:${y}px;color:#D7FF3E;font-size:18px">✦</div>`).join("")}
+    <div style="position:absolute;left:16px;right:16px;bottom:16px;padding:12px;border-radius:20px;background:rgba(12,11,18,.8);backdrop-filter:blur(8px);display:flex;align-items:center;gap:12px">
+      <div class="tile" style="width:58px;height:58px;background:#2A2733;border-radius:14px">${garment("blazer","#2B3A55",50)}</div>
+      <div style="flex:1"><div class="row" style="gap:8px">${store("Myntra")}<span style="font-size:12px;font-weight:700">₹3,999</span></div><div style="font-size:14px;font-weight:700;margin-top:2px">Navy unstructured blazer</div></div>
+      <div style="font-size:13px;font-weight:800;color:#D7FF3E">Fits ✓</div>
+    </div>
+  </div>
+  <div class="pad" style="margin-top:18px"><div class="btn p">See it on you before you buy</div></div>
+  <div class="home"></div>`;
+
+// 8. Splash / app icon
+S.splash = () => `<div style="position:absolute;inset:0;background:radial-gradient(80% 50% at 50% 45%,#2E2058 0%,#0C0B12 70%)"></div>
+  <div style="position:absolute;left:0;right:0;top:300px;display:flex;flex-direction:column;align-items:center;gap:22px">
+    ${mark(110)}<div>${wordmark(46)}</div><div class="muted" style="font-size:16px">Never look mid again.</div>
+  </div><div class="home"></div>`;
+
+const name = (location.hash || "#today").slice(1);
+document.getElementById("app").innerHTML = `<div class="scr">${S[name]()}</div>`;
+</script></body></html>

@@ -1,0 +1,77 @@
+{
+ "text": "Then save the sheet as a UTF-8 CSV file.",
+ "voice": "en-IN-PrabhatNeural",
+ "dur": 4.8,
+ "words": [
+  {
+   "text": "Then",
+   "start": 0.098,
+   "end": 0.374
+  },
+  {
+   "text": "save",
+   "start": 0.374,
+   "end": 0.723
+  },
+  {
+   "text": "the",
+   "start": 0.723,
+   "end": 0.843
+  },
+  {
+   "text": "sheet",
+   "start": 0.843,
+   "end": 1.216
+  },
+  {
+   "text": "as",
+   "start": 1.288,
+   "end": 1.564
+  },
+  {
+   "text": "a",
+   "start": 1.637,
+   "end": 1.769
+  },
+  {
+   "text": "U",
+   "start": 1.781,
+   "end": 1.961
+  },
+  {
+   "text": "T",
+   "start": 1.997,
+   "end": 2.237
+  },
+  {
+   "text": "F",
+   "start": 2.249,
+   "end": 2.478
+  },
+  {
+   "text": "8",
+   "start": 2.538,
+   "end": 2.778
+  },
+  {
+   "text": "C",
+   "start": 2.79,
+   "end": 3.067
+  },
+  {
+   "text": "S",
+   "start": 3.139,
+   "end": 3.355
+  },
+  {
+   "text": "V",
+   "start": 3.367,
+   "end": 3.548
+  },
+  {
+   "text": "file",
+   "start": 3.56,
+   "end": 3.992
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+<template>
+  <style>
+    @font-face { font-family: "InterV"; src: url("assets/fonts/Inter.ttf") format("truetype"); font-weight: 100 900; }
+    @font-face { font-family: "AnekDev"; src: url("assets/fonts/AnekDevanagari.ttf") format("truetype"); font-weight: 100 800; }
+
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "InterV", sans-serif; color: #1D1D1F;
+             -webkit-font-smoothing: antialiased; }
+    #root .abs { position: absolute; }
+    #root .h { position: absolute; left: 120px; width: 840px; text-align: center; font-weight: 650;
+               letter-spacing: -0.035em; line-height: 1.04; font-size: 112px; }
+    #root .sub { position: absolute; left: 120px; width: 840px; text-align: center; font-weight: 450;
+                 font-size: 40px; letter-spacing: -0.01em; color: #6E6E73; }
+    #root .w { display: inline-block; }
+
+    #root #c-h { top: 300px; font-size: 116px; }
+    #root #c-h .m { color: #24936F; }
+    #root #c-word { top: 640px; font-size: 168px; letter-spacing: -0.05em; }
+    #root #c-by { top: 830px; font-size: 40px; }
+    #root #c-by b { color: #1D1D1F; font-weight: 600; }
+    #root .pill { position: absolute; top: 930px; height: 92px; border-radius: 46px; font-size: 34px; font-weight: 600;
+                  line-height: 92px; text-align: center; }
+    #root #c-host { left: 186px; width: 340px; background: #1D1D1F; color: #FFFFFF; }
+    #root #c-join { left: 554px; width: 340px; border: 2px solid #D2D2D7; line-height: 88px; }
+    #root #c-url { top: 1062px; font-size: 36px; }
+  </style>
+  <div id="root" data-composition-id="close" data-width="1080" data-height="1920">
+    <div class="h" id="c-h"><span class="w">Every</span> <span class="w">student.</span><br><span class="w m">Engaged.</span></div>
+    <div class="h" id="c-word">Spark</div>
+    <div class="sub" id="c-by">by <b>edge</b></div>
+    <div class="pill" id="c-host">Host a quiz</div>
+    <div class="pill" id="c-join">Join with a PIN</div>
+    <div class="sub" id="c-url">spark.myst.international</div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-h .w", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "power2.out", stagger: 0.14 }, 0.15);
+    tl.fromTo("#c-word", { opacity: 0, y: 0, filter: "blur(16px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.0, ease: "expo.out", scale: 1 }, 1.85);
+    tl.fromTo("#c-by", { opacity: 0, y: 0, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }, 2.2);
+    tl.fromTo("#c-host, #c-join", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.7, ease: "expo.out", stagger: 0.09 }, 2.45);
+    tl.fromTo("#c-url", { opacity: 0, y: 0, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }, 2.75);
+
+    window.__timelines["close"] = tl;
+  </script>
+</template>

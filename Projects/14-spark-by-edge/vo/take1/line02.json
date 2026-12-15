@@ -1,0 +1,114 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "രണ്ടുപേർ പറയും Yes Ma'am ബാക്കി മുപ്പത് പേരും Youth.",
+ "words": [
+  {
+   "text": "രണ്ടുപേർ",
+   "start": 0.08,
+   "end": 0.5,
+   "type": "word",
+   "logprob": -0.17377686663530767
+  },
+  {
+   "text": " ",
+   "start": 0.5,
+   "end": 0.52,
+   "type": "spacing",
+   "logprob": -0.0012456761905923486
+  },
+  {
+   "text": "പറയും",
+   "start": 0.54,
+   "end": 0.82,
+   "type": "word",
+   "logprob": -0.0006771292712073774
+  },
+  {
+   "text": " ",
+   "start": 0.82,
+   "end": 1.02,
+   "type": "spacing",
+   "logprob": -0.8001915216445923
+  },
+  {
+   "text": "Yes",
+   "start": 1.02,
+   "end": 1.18,
+   "type": "word",
+   "logprob": -0.8001915216445923
+  },
+  {
+   "text": " ",
+   "start": 1.18,
+   "end": 1.24,
+   "type": "spacing",
+   "logprob": -0.39748942852020264
+  },
+  {
+   "text": "Ma'am",
+   "start": 1.24,
+   "end": 1.44,
+   "type": "word",
+   "logprob": -0.15941823839675634
+  },
+  {
+   "text": " ",
+   "start": 1.44,
+   "end": 1.86,
+   "type": "spacing",
+   "logprob": -0.2670017182826996
+  },
+  {
+   "text": "ബാക്കി",
+   "start": 1.86,
+   "end": 2.12,
+   "type": "word",
+   "logprob": -0.09933012413481872
+  },
+  {
+   "text": " ",
+   "start": 2.12,
+   "end": 2.16,
+   "type": "spacing",
+   "logprob": -0.6951699256896973
+  },
+  {
+   "text": "മുപ്പത്",
+   "start": 2.16,
+   "end": 2.5,
+   "type": "word",
+   "logprob": -0.3523777055587353
+  },
+  {
+   "text": " ",
+   "start": 2.5,
+   "end": 2.52,
+   "type": "spacing",
+   "logprob": -0.02531728334724903
+  },
+  {
+   "text": "പേരും",
+   "start": 2.54,
+   "end": 2.78,
+   "type": "word",
+   "logprob": -0.012152955401688814
+  },
+  {
+   "text": " ",
+   "start": 2.78,
+   "end": 3.42,
+   "type": "spacing",
+   "logprob": -0.9833322763442993
+  },
+  {
+   "text": "Youth.",
+   "start": 3.42,
+   "end": 3.64,
+   "type": "word",
+   "logprob": -0.8532501409451166
+  }
+ ],
+ "transcription_id": "83dWKNfvFiVQHEPHztSE",
+ "audio_duration_secs": 3.68
+}

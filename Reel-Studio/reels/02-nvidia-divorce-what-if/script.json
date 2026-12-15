@@ -1,0 +1,147 @@
+{
+  "id": "02-nvidia-divorce-what-if",
+  "title": "Could a divorce shake the AI stock market? (hypothetical)",
+  "language": "ml",
+  "scenes": [
+    {
+      "label": "Hook",
+      "look": "pop",
+      "visual": {"type": "kinetic", "phrases": ["1 DIVORCE", "AI GIANT", "STOCK *CRASH*?"]},
+      "lines": [
+        {"text": "ഒരു *Divorce Settlement* കാരണം", "tag": "[mysterious]"},
+        {"text": "ലോകത്തിലെ ഏറ്റവും വലിയ AI company-കളിൽ ഒന്നിന്റെ *stock market* തകരാൻ സാധ്യതയുണ്ടെന്ന് പറഞ്ഞാൽ"},
+        {"text": "നിങ്ങൾ വിശ്വസിക്കുമോ?", "tag": "[curious]"}
+      ]
+    },
+    {
+      "label": "Not a movie",
+      "look": "bold",
+      "visual": {"type": "kinetic", "phrases": ["NOT A", "*MOVIE*"]},
+      "lines": [{"text": "ഇത് വെറുമൊരു സിനിമാക്കഥയല്ല.", "tag": "[serious]"}]
+    },
+    {
+      "label": "The connection",
+      "look": "terminal",
+      "visual": {"type": "network", "center": "NVIDIA", "nodes": ["AI LABS", "CLOUD", "INVESTORS", "BANKS", "DATA CENTRES", "MARKETS"]},
+      "lines": [
+        {"text": "ഇതിന് പിന്നിൽ ഒരു interesting *financial connection* ഉണ്ട്.", "tag": "[intrigued]"},
+        {"text": "നമുക്ക് നോക്കാം.", "tag": "[confidently]"}
+      ]
+    },
+    {
+      "label": "The shares",
+      "look": "brand",
+      "visual": {"type": "icons", "title": "Nvidia shares, held together", "items": [{"icon": "User", "label": "Jensen Huang"}, {"icon": "User", "label": "Lori Huang"}]},
+      "lines": [
+        {"text": "Nvidia-യുടെ മുൻ CEO *Jensen Huang*-നും"},
+        {"text": "ഭാര്യ Lori Huang-നും ചേർന്ന് വലിയൊരു *Nvidia shareholding* ഉണ്ട്."}
+      ]
+    },
+    {
+      "label": "Imagine",
+      "look": "paper",
+      "visual": {"type": "doodle", "kind": "split", "labels": {"stack": "SHARES", "left": "50%", "right": "50%", "note": "HYPOTHETICAL"}},
+      "lines": [
+        {"text": "ഇനി *imagine* ചെയ്യൂ, ഇവർ തമ്മിൽ ഒരു divorce ഉണ്ടാകുന്നു.", "tag": "[thoughtful]"},
+        {"text": "അതിന്റെ ഭാഗമായി *shares* divide ചെയ്യേണ്ടി വരുന്നു."}
+      ]
+    },
+    {
+      "label": "The question",
+      "look": "pop",
+      "visual": {"type": "kinetic", "phrases": ["WHAT IF", "THEY *SELL*?"]},
+      "lines": [
+        {"text": "ഇവിടെയാണ് ഒരു ചോദ്യം വരുന്നത്.", "tag": "[curious]"},
+        {"text": "ഇത്രയും വലിയ shares market-ൽ *വിറ്റഴിക്കപ്പെട്ടാൽ* എന്ത് സംഭവിക്കും?", "tag": "[dramatic]"}
+      ]
+    },
+    {
+      "label": "Hypothetical",
+      "look": "brand",
+      "visual": {"type": "stamp", "text": "Hypothetical", "tone": "brand", "icon": "Lightbulb", "sub": "No divorce has been filed"},
+      "lines": [
+        {"text": "ഇത് ഒരു *hypothetical* situation മാത്രമാണ്.", "tag": "[calm]"},
+        {"text": "പക്ഷേ മനസ്സിലാക്കേണ്ട കാര്യം ഇതാണ്."}
+      ]
+    },
+    {
+      "label": "The backbone",
+      "look": "paper",
+      "visual": {"type": "doodle", "kind": "chip-ai", "labels": {"chip": "Nvidia chip", "tools": "ChatGPT, Meta AI…"}},
+      "lines": [
+        {"text": "ഇന്ന് AI ലോകത്തിന്റെ *backbone* ആണ് Nvidia.", "tag": "[confidently]"},
+        {"text": "ChatGPT, Meta AI തുടങ്ങി പല *AI services*-നും"},
+        {"text": "Nvidia *chips* ആവശ്യമാണ്."}
+      ]
+    },
+    {
+      "label": "Money links",
+      "look": "bold",
+      "visual": {"type": "kinetic", "phrases": ["BIG MONEY", "*LINKS*"]},
+      "lines": [{"text": "അതേസമയം, Nvidia-യും മറ്റ് AI companies-ഉം തമ്മിൽ വലിയ *financial investments* ഉണ്ട്."}]
+    },
+    {
+      "label": "Example",
+      "look": "terminal",
+      "visual": {"type": "flow", "a": {"label": "NVIDIA", "icon": "Cpu"}, "b": {"label": "OPENAI", "icon": "Bot"}, "top": "UP TO $100B INVESTMENT", "bottom": "MONEY USED ON NVIDIA SYSTEMS"},
+      "lines": [
+        {"text": "ഉദാഹരണത്തിന്, *2025*-ൽ Nvidia, OpenAI-യിൽ", "say": "ഉദാഹരണത്തിന്, ടു തൗസൻഡ് ട്വന്റി ഫൈവിൽ Nvidia, OpenAI-യിൽ"},
+        {"text": "*$100 billion* വരെ invest ചെയ്യാനുള്ള പദ്ധതി പ്രഖ്യാപിച്ചിരുന്നു.", "say": "നൂറ് ബില്യൺ ഡോളർ വരെ invest ചെയ്യാനുള്ള പദ്ധതി പ്രഖ്യാപിച്ചിരുന്നു.", "tag": "[impressed]"}
+      ]
+    },
+    {
+      "label": "Ripple",
+      "look": "brand",
+      "visual": {"type": "domino", "labels": ["NVIDIA", "AI LABS", "CLOUD", "TECH", "MARKET"]},
+      "lines": [
+        {"text": "ഇനി ഈ *ecosystem*-ലെ ഒരു വലിയ company-ക്ക് എന്തെങ്കിലും സംഭവിച്ചാൽ,", "tag": "[serious]"},
+        {"text": "അതിന്റെ *impact* മറ്റുള്ളവരിലേക്കും പോകാം."}
+      ]
+    },
+    {
+      "label": "Panic",
+      "look": "terminal",
+      "visual": {"type": "ticker", "symbol": "AI STOCKS", "change": -8.0, "tag": "WHAT IF", "headline": "Example scenario, not real data", "trend": "crash"},
+      "lines": [
+        {"text": "*Investors* panic ആകാം.", "tag": "[worried]"},
+        {"text": "*Stock prices* താഴാം."}
+      ]
+    },
+    {
+      "label": "Worldwide",
+      "look": "terminal",
+      "visual": {"type": "globe", "from": "USA", "to": "INDIA", "caption": "US market → the world"},
+      "lines": [
+        {"text": "അതിന്റെ impact അമേരിക്കൻ *market*-നെ മാത്രമല്ല,", "tag": "[dramatic]"},
+        {"text": "ഇന്ത്യയുൾപ്പെടെയുള്ള മറ്റ് രാജ്യങ്ങളെയും ബാധിക്കാം."}
+      ]
+    },
+    {
+      "label": "Connected",
+      "look": "bold",
+      "visual": {"type": "kinetic", "phrases": ["EVERYTHING IS", "*CONNECTED*"]},
+      "lines": [{"text": "കാരണം ഇന്ന് എല്ലാ *economies*-ഉം പരസ്പരം connected ആണ്."}]
+    },
+    {
+      "label": "The lesson",
+      "look": "pop",
+      "visual": {"type": "kinetic", "phrases": ["SO, THE", "*LESSON*?"]},
+      "lines": [{"text": "അപ്പോൾ മനസ്സിലാക്കേണ്ട കാര്യം എന്താണ്?", "tag": "[thoughtful]"}]
+    },
+    {
+      "label": "Below the surface",
+      "look": "paper",
+      "visual": {"type": "doodle", "kind": "learn", "labels": {"tip": "TECHNOLOGY", "mid": "INVESTMENTS", "deep": "MARKETS"}},
+      "lines": [
+        {"text": "AI എന്നത് വെറും *technology* മാത്രമല്ല."},
+        {"text": "അതിന്റെ പിന്നിൽ വലിയൊരു *financial ecosystem* കൂടിയുണ്ട്."}
+      ]
+    },
+    {
+      "label": "Domino effect",
+      "look": "pop",
+      "visual": {"type": "kinetic", "phrases": ["SMALL EVENT", "*BIG* EFFECT"]},
+      "lines": [{"text": "Sometimes, ഒരു ചെറിയ സംഭവം പോലും വലിയൊരു *domino effect* ഉണ്ടാക്കാം.", "tag": "[dramatic]"}]
+    }
+  ]
+}

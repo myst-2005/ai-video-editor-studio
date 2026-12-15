@@ -1,0 +1,30 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ഒരു പിൻമതി.",
+ "words": [
+  {
+   "text": "ഒരു",
+   "start": 0.12,
+   "end": 0.26,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.26,
+   "end": 0.34,
+   "type": "spacing",
+   "logprob": -0.08
+  },
+  {
+   "text": "പിൻമതി.",
+   "start": 0.34,
+   "end": 0.82,
+   "type": "word",
+   "logprob": -0.35
+  }
+ ],
+ "transcription_id": "SZ4Sa3UsMx9cKaEdT7es",
+ "audio_duration_secs": 1.44
+}

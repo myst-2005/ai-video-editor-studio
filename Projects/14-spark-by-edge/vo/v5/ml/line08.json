@@ -1,0 +1,198 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ക്ലാസിനിടയിൽ ഒരു quick live quiz. പിൻ share ചെയ്യൂ, students ഫോണിൽ answer ചെയ്യും. Account വേണ്ട.",
+ "words": [
+  {
+   "text": "ക്ലാസിനിടയിൽ",
+   "start": 0.16,
+   "end": 0.9,
+   "type": "word",
+   "logprob": -0.07678314384732705
+  },
+  {
+   "text": " ",
+   "start": 0.9,
+   "end": 1.08,
+   "type": "spacing",
+   "logprob": -0.0002896366349887103
+  },
+  {
+   "text": "ഒരു",
+   "start": 1.1,
+   "end": 1.26,
+   "type": "word",
+   "logprob": -0.0002896366349887103
+  },
+  {
+   "text": " ",
+   "start": 1.26,
+   "end": 1.36,
+   "type": "spacing",
+   "logprob": -0.277577668428421
+  },
+  {
+   "text": "quick",
+   "start": 1.36,
+   "end": 1.58,
+   "type": "word",
+   "logprob": -0.277577668428421
+  },
+  {
+   "text": " ",
+   "start": 1.58,
+   "end": 1.68,
+   "type": "spacing",
+   "logprob": -0.03871700540184975
+  },
+  {
+   "text": "live",
+   "start": 1.68,
+   "end": 1.92,
+   "type": "word",
+   "logprob": -0.03871700540184975
+  },
+  {
+   "text": " ",
+   "start": 1.92,
+   "end": 2.0,
+   "type": "spacing",
+   "logprob": -0.02557981014251709
+  },
+  {
+   "text": "quiz.",
+   "start": 2.0,
+   "end": 2.32,
+   "type": "word",
+   "logprob": -0.10314300656318665
+  },
+  {
+   "text": " ",
+   "start": 2.32,
+   "end": 2.9,
+   "type": "spacing",
+   "logprob": -0.6567216515541077
+  },
+  {
+   "text": "പിൻ",
+   "start": 2.9,
+   "end": 3.12,
+   "type": "word",
+   "logprob": -0.4390113692885886
+  },
+  {
+   "text": " ",
+   "start": 3.12,
+   "end": 3.18,
+   "type": "spacing",
+   "logprob": -0.07273059338331223
+  },
+  {
+   "text": "share",
+   "start": 3.18,
+   "end": 3.46,
+   "type": "word",
+   "logprob": -0.07273059338331223
+  },
+  {
+   "text": " ",
+   "start": 3.46,
+   "end": 3.52,
+   "type": "spacing",
+   "logprob": -0.007146747317165136
+  },
+  {
+   "text": "ചെയ്യൂ,",
+   "start": 3.54,
+   "end": 3.82,
+   "type": "word",
+   "logprob": -0.0979566211546106
+  },
+  {
+   "text": " ",
+   "start": 3.82,
+   "end": 4.2,
+   "type": "spacing",
+   "logprob": -0.043870702385902405
+  },
+  {
+   "text": "students",
+   "start": 4.2,
+   "end": 4.64,
+   "type": "word",
+   "logprob": -0.043870702385902405
+  },
+  {
+   "text": " ",
+   "start": 4.64,
+   "end": 4.7,
+   "type": "spacing",
+   "logprob": -0.181630939245224
+  },
+  {
+   "text": "ഫോണിൽ",
+   "start": 4.72,
+   "end": 5.02,
+   "type": "word",
+   "logprob": -0.08136201405432075
+  },
+  {
+   "text": " ",
+   "start": 5.02,
+   "end": 5.08,
+   "type": "spacing",
+   "logprob": -0.019581930711865425
+  },
+  {
+   "text": "answer",
+   "start": 5.08,
+   "end": 5.42,
+   "type": "word",
+   "logprob": -0.019581930711865425
+  },
+  {
+   "text": " ",
+   "start": 5.42,
+   "end": 5.5,
+   "type": "spacing",
+   "logprob": -0.0014781750505790114
+  },
+  {
+   "text": "ചെയ്യും.",
+   "start": 5.52,
+   "end": 5.74,
+   "type": "word",
+   "logprob": -0.11369798936357256
+  },
+  {
+   "text": " ",
+   "start": 5.74,
+   "end": 6.12,
+   "type": "spacing",
+   "logprob": -0.1768161952495575
+  },
+  {
+   "text": "Account",
+   "start": 6.12,
+   "end": 6.52,
+   "type": "word",
+   "logprob": -0.1768161952495575
+  },
+  {
+   "text": " ",
+   "start": 6.52,
+   "end": 6.56,
+   "type": "spacing",
+   "logprob": -0.0033400245010852814
+  },
+  {
+   "text": "വേണ്ട.",
+   "start": 6.58,
+   "end": 6.86,
+   "type": "word",
+   "logprob": -0.0028643765011414266
+  }
+ ],
+ "transcription_id": "mltweIPquch6AY7q3RAY",
+ "audio_duration_secs": 7.68
+}

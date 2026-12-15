@@ -1,0 +1,75 @@
+{
+ "name": "crossroads-ad",
+ "format": "9:16",
+ "style": "app-ad",
+ "look": "clean",
+ "brand": {
+  "name": "CrossRoads"
+ },
+ "theme": {
+  "accent": "#8B6CFF",
+  "dark": "#0B0A24",
+  "light": "#ECE8FF",
+  "ink": "#0B0A24",
+  "paper": "#F2F0FF",
+  "font": "Instrument Serif",
+  "track": "-0.01em",
+  "weight": 400,
+  "pillRadius": "0.3em"
+ },
+ "music": false,
+ "mix": {
+  "sfx": 0.6
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "A few|*questions.*",
+   "weight": 400,
+   "dur": 0.9
+  },
+  {
+   "type": "phone",
+   "bg": "accent",
+   "src": "assets/app.mp4",
+   "in": 1.6,
+   "speed": 1.757,
+   "cam": "rise",
+   "dur": 3.7
+  },
+  {
+   "type": "phone",
+   "bg": "light",
+   "src": "assets/app.mp4",
+   "in": 8.1,
+   "speed": 0.86,
+   "cam": "hero",
+   "dur": 2.5,
+   "flip": true
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "Your own|*Holland code.*",
+   "weight": 400,
+   "dur": 1.5
+  },
+  {
+   "type": "phone",
+   "bg": "dark",
+   "src": "assets/app.mp4",
+   "in": 10.25,
+   "speed": 1.192,
+   "cam": "flyover",
+   "dur": 5.2
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "A clear|*career pathway.*",
+   "weight": 400,
+   "dur": 1.4
+  }
+ ]
+}

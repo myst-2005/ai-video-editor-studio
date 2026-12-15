@@ -1,0 +1,100 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "നിങ്ങൾ ഒരു ചോദ്യം ചോദിക്കും. ആരും ഒന്നും പറയില്ല.",
+ "words": [
+  {
+   "text": "നിങ്ങൾ",
+   "start": 0.1,
+   "end": 0.34,
+   "type": "word",
+   "logprob": -0.1459231305246552
+  },
+  {
+   "text": " ",
+   "start": 0.34,
+   "end": 0.4,
+   "type": "spacing",
+   "logprob": -0.0011189873330295086
+  },
+  {
+   "text": "ഒരു",
+   "start": 0.4,
+   "end": 0.54,
+   "type": "word",
+   "logprob": -0.0011189873330295086
+  },
+  {
+   "text": " ",
+   "start": 0.54,
+   "end": 0.58,
+   "type": "spacing",
+   "logprob": -0.0003327769518364221
+  },
+  {
+   "text": "ചോദ്യം",
+   "start": 0.58,
+   "end": 0.96,
+   "type": "word",
+   "logprob": -0.00029511509637814015
+  },
+  {
+   "text": " ",
+   "start": 0.96,
+   "end": 1.02,
+   "type": "spacing",
+   "logprob": -0.003780125407502055
+  },
+  {
+   "text": "ചോദിക്കും.",
+   "start": 1.02,
+   "end": 1.4,
+   "type": "word",
+   "logprob": -0.08044464638223872
+  },
+  {
+   "text": " ",
+   "start": 1.4,
+   "end": 2.02,
+   "type": "spacing",
+   "logprob": -0.00978483073413372
+  },
+  {
+   "text": "ആരും",
+   "start": 2.02,
+   "end": 2.36,
+   "type": "word",
+   "logprob": -0.025492439046502113
+  },
+  {
+   "text": " ",
+   "start": 2.36,
+   "end": 2.42,
+   "type": "spacing",
+   "logprob": -0.0010126468259841204
+  },
+  {
+   "text": "ഒന്നും",
+   "start": 2.44,
+   "end": 2.64,
+   "type": "word",
+   "logprob": -0.0010126468259841204
+  },
+  {
+   "text": " ",
+   "start": 2.64,
+   "end": 2.72,
+   "type": "spacing",
+   "logprob": -0.008876388892531395
+  },
+  {
+   "text": "പറയില്ല.",
+   "start": 2.72,
+   "end": 3.1,
+   "type": "word",
+   "logprob": -0.004936871511745267
+  }
+ ],
+ "transcription_id": "yHybZFaB4VOS1XVUdFyY",
+ "audio_duration_secs": 3.12
+}

@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "outputDir": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\v4\\en\\intro\\.hyperframes\\artifacts\\snapshots\\d6d93bec-bb4c-4e81-8a9d-d90d0aa744b2",
+  "frames": [
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\v4\\en\\intro\\.hyperframes\\artifacts\\snapshots\\d6d93bec-bb4c-4e81-8a9d-d90d0aa744b2\\frame-00-at-21s.png",
+      "time": 21
+    },
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\v4\\en\\intro\\.hyperframes\\artifacts\\snapshots\\d6d93bec-bb4c-4e81-8a9d-d90d0aa744b2\\frame-01-at-24.228s.png",
+      "time": 24.228
+    }
+  ],
+  "contactSheets": [
+    "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\v4\\en\\intro\\.hyperframes\\artifacts\\snapshots\\d6d93bec-bb4c-4e81-8a9d-d90d0aa744b2\\contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.61",
+    "latestVersion": "0.10.15",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-05T15:37:07.380Z",
+    "skillsOutdated": 4,
+    "skillsMissing": 2
+  }
+}

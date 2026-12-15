@@ -1,0 +1,19 @@
+◆  Capturing 3 frames at [15s, 16.4s, 17.8s] from rec
+[StaticGuard] Invalid HyperFrame contract: GSAP tween on "#lb3" uses motion that snaps to integer device pixels: top. Layout and text-reflow properties snap during browser layout; roundProps rounds the tween value. Slow motion or an ease-out tail then stutters under the seek-by-frame capture engine. Animate transforms (x/y/scale/opacity) instead.; GSAP tween on "__unresolved__" uses motion that snaps to integer device pixels: top. Layout and text-reflow properties snap during browser layout; roundProps rounds the tween value. Slow motion or an ease-out tail then stutters under the seek-by-frame capture engine. Animate transforms (x/y/scale/opacity) instead.
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Intel)" renderer="ANGLE (Intel, Intel(R) UHD Graphics (0x00009A68) Direct3D11 vs_5_0 ps_5_0, D3D11)")
+
+   Fonts: 2 loaded
+   Note: added an end-of-timeline frame at 18.25s. Short beats between your --at times may still be skipped — pass them explicitly.
+[hyperframes] snapshot: frame 1/4 at 15s
+[hyperframes] snapshot: frame 2/4 at 16.4s
+[hyperframes] snapshot: frame 3/4 at 17.8s
+[hyperframes] snapshot: frame 4/4 at 18.25s
+   Revision: none (inputs-changed)
+   State: D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\app\rec\.hyperframes\video-state.json
+
+◇  4 snapshots saved to D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\app\rec\.hyperframes\artifacts\snapshots\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d
+   D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\app\rec\.hyperframes\artifacts\snapshots\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d\frame-00-at-15s.png
+   D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\app\rec\.hyperframes\artifacts\snapshots\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d\frame-01-at-16.4s.png
+   D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\app\rec\.hyperframes\artifacts\snapshots\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d\frame-02-at-17.8s.png
+   D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\app\rec\.hyperframes\artifacts\snapshots\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d\frame-03-at-18.25s.png
+   D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\app\rec\.hyperframes\artifacts\snapshots\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d\contact-sheet.jpg (grid view for AI review)

@@ -1,0 +1,39 @@
+{
+ "note": "estimated from silencedetect pauses; STT text verified",
+ "segments": [
+  {
+   "words": [
+    {
+     "text": "AI",
+     "start_time": 0.04,
+     "end_time": 0.34
+    },
+    {
+     "text": "for",
+     "start_time": 0.36,
+     "end_time": 0.58
+    },
+    {
+     "text": "Architects.",
+     "start_time": 0.6,
+     "end_time": 1.67
+    },
+    {
+     "text": "ഇതൊന്ന്",
+     "start_time": 1.88,
+     "end_time": 2.36
+    },
+    {
+     "text": "കണ്ടു",
+     "start_time": 2.38,
+     "end_time": 2.66
+    },
+    {
+     "text": "നോക്ക്!",
+     "start_time": 2.68,
+     "end_time": 3.02
+    }
+   ]
+  }
+ ]
+}

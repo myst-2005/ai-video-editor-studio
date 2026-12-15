@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<title>My Businesses Have a Group Chat</title>
+<script src="assets/lib/gsap.min.js"></script>
+<script src="assets/lib/three.min.js"></script>
+<style>
+@font-face{font-family:"Manrope";font-weight:800;src:url("assets/fonts/Manrope-800.woff2") format("woff2");}
+@font-face{font-family:"Manrope";font-weight:500;src:url("assets/fonts/Manrope-500.woff2") format("woff2");}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;src:url("assets/fonts/InstrumentSerif-400-italic.woff2") format("woff2");}
+:root{--navy:#0b1a4f;--neon:#5BE36B;--mgreen:#07160C;--white:#ffffff;--rest:#FF8A3D;--estate:#2EC4B6;--cloth:#FF5C8A;--logi:#FFC93C;--red:#d0182a;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050814}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Manrope",Inter,sans-serif;color:#fff}
+.clip{position:absolute;inset:0}
+.layer{position:absolute;inset:0}
+/* ---------- studio ---------- */
+#studio{z-index:1}
+#st-cam{position:absolute;inset:0;transform-origin:600px 700px}
+.st-bg{position:absolute;inset:0;background:
+  radial-gradient(ellipse 70% 42% at 56% 34%, #2a59d6 0%, #163a9e 32%, #0c2266 62%, #071440 100%);}
+.st-floor{position:absolute;left:0;right:0;top:1380px;bottom:0;background:linear-gradient(180deg, rgba(8,20,70,0) 0%, #0d2266 35%, #0a1a52 100%);}
+.st-floorglow{position:absolute;left:140px;width:920px;top:1600px;height:240px;border-radius:50%;background:radial-gradient(ellipse at center, rgba(80,130,255,0.35), rgba(80,130,255,0) 70%);}
+#st-green{position:absolute;inset:0;opacity:0;background:
+  radial-gradient(ellipse 70% 42% at 56% 34%, #1f7a35 0%, #0f4a22 34%, #0a2a15 64%, #07160C 100%);}
+#st-green .gfloor{position:absolute;left:0;right:0;top:1380px;bottom:0;background:linear-gradient(180deg, rgba(7,22,12,0), #0b2a16 40%, #07160C)}
+#st-green .gglow{position:absolute;left:60px;width:960px;top:1580px;height:260px;border-radius:50%;background:radial-gradient(ellipse at center, rgba(91,227,107,0.32), rgba(91,227,107,0) 70%)}
+/* phone */
+#phone{position:absolute;left:340px;top:360px;width:520px;height:960px;border-radius:76px;overflow:hidden;
+  background:linear-gradient(162deg, rgba(120,170,255,0.62) 0%, rgba(54,108,235,0.5) 38%, rgba(20,52,160,0.55) 72%, rgba(12,30,100,0.6) 100%);
+  border:2px solid rgba(255,255,255,0.38);
+  box-shadow:0 40px 120px rgba(20,60,200,0.55), inset 0 2px 0 rgba(255,255,255,0.5), inset 0 -30px 60px rgba(0,10,60,0.35);}
+#phone .sheen{position:absolute;left:-40%;top:-20%;width:90%;height:70%;transform:rotate(-18deg);background:linear-gradient(90deg, rgba(255,255,255,0.18), rgba(255,255,255,0));}
+#phone .island{position:absolute;left:200px;top:22px;width:120px;height:34px;border-radius:20px;background:rgba(5,10,30,0.7)}
+#phone-green{position:absolute;inset:0;opacity:0;background:linear-gradient(162deg, rgba(91,227,107,0.38), rgba(20,90,45,0.45) 50%, rgba(7,40,20,0.6))}
+#ph-head{position:absolute;left:28px;right:28px;top:168px;height:76px;display:flex;align-items:center;gap:16px;border-bottom:1.5px solid rgba(255,255,255,0.22);padding-bottom:12px}
+.gav{width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,0.16);position:relative;flex:none;border:1.5px solid rgba(255,255,255,0.35)}
+.gav i{position:absolute;width:20px;height:20px;border-radius:50%}
+#ph-head .gn{font-weight:800;font-size:31px;letter-spacing:-0.01em;line-height:1.1}
+#ph-head .gs{font-family:Inter;font-size:20px;opacity:0.75}
+#ph-unread{position:absolute;right:30px;top:188px;min-width:66px;height:40px;border-radius:20px;background:var(--red);font-family:Inter;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center;padding:0 12px;opacity:0}
+#ph-in{position:absolute;left:30px;top:272px;display:flex;align-items:center;gap:14px;padding:14px 22px 14px 14px;border-radius:30px;background:rgba(255,255,255,0.2);border:1.5px solid rgba(255,255,255,0.4);transform-origin:20% 50%}
+#ph-in .cn{font-weight:800;font-size:26px}
+#ph-flood{position:absolute;left:24px;right:24px;top:262px;height:240px;overflow:hidden;opacity:0}
+#ph-flood .fr{display:flex;align-items:center;gap:12px;height:60px;background:rgba(4,12,48,0.55);padding:0 10px;border-radius:14px;margin-bottom:2px;font-family:Inter;font-size:21px;border-bottom:1px solid rgba(255,255,255,0.12)}
+#ph-flood .fr b{font-weight:700;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ph-flood .fr .ub{background:var(--red);border-radius:12px;padding:2px 9px;font-weight:700;font-size:17px}
+#ph-flood-in{position:absolute;left:0;right:0;top:0}
+.av{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;flex:none;box-shadow:inset 0 2px 0 rgba(255,255,255,0.45), 0 6px 18px rgba(0,0,0,0.25)}
+/* dashboard */
+#dash{position:absolute;inset:0;opacity:0}
+#dash .dh{position:absolute;left:30px;top:66px}
+#dash .dh1{font-weight:800;font-size:36px;letter-spacing:-0.01em}
+#dash .dh2{font-family:Inter;font-size:19px;opacity:0.8;margin-top:4px}
+#dash .tiles{position:absolute;left:22px;top:150px;width:476px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#dash .tile{height:132px;border-radius:26px;background:rgba(255,255,255,0.14);border:1.5px solid rgba(255,255,255,0.32);padding:16px 16px;box-shadow:inset 0 2px 0 rgba(255,255,255,0.25)}
+#dash .tn{font-family:Inter;font-weight:700;font-size:19px;display:flex;align-items:center;gap:8px;opacity:0.92}
+#dash .tc{width:12px;height:12px;border-radius:4px}
+#dash .gd{width:14px;height:14px;border-radius:50%;background:var(--neon);margin-left:auto;box-shadow:0 0 12px var(--neon)}
+#dash .tv{font-weight:800;font-size:31px;line-height:1.05;margin-top:10px;letter-spacing:-0.01em}
+#dash .flag{position:absolute;left:30px;right:30px;top:440px;height:50px;border-radius:26px;background:rgba(7,22,12,0.55);border:1.5px solid rgba(91,227,107,0.7);color:var(--neon);font-family:Inter;font-weight:700;font-size:21px;display:flex;align-items:center;gap:10px;padding:0 14px}
+.mlogo{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:9px;background:var(--neon);color:#07160C;font-weight:800;font-size:20px;font-family:Manrope}
+/* widgets beside phone */
+#pill{position:absolute;left:196px;top:600px;width:150px;height:60px;border-radius:30px;background:rgba(60,110,240,0.55);border:2px solid rgba(255,255,255,0.45);display:flex;align-items:center;justify-content:center;opacity:0}
+#badge{position:absolute;left:800px;top:330px;width:92px;height:92px;border-radius:26px;background:rgba(10,20,60,0.75);border:2px solid rgba(255,255,255,0.5);display:flex;align-items:center;justify-content:center;opacity:0;box-shadow:0 12px 30px rgba(0,0,0,0.35)}
+/* figure */
+#figwrap{position:absolute;inset:0}
+#fig{position:absolute;left:0;top:0}
+/* flying studio bubbles */
+.fbx{position:absolute;left:0;top:0;opacity:0;will-change:transform}
+.chip{display:flex;align-items:center;gap:14px;height:88px;padding:0 26px 0 14px;border-radius:44px;background:linear-gradient(150deg, rgba(255,255,255,0.32), rgba(255,255,255,0.12));border:1.5px solid rgba(255,255,255,0.55);box-shadow:0 18px 40px rgba(0,10,50,0.35), inset 0 2px 0 rgba(255,255,255,0.5);white-space:nowrap}
+.chip .cn{font-weight:800;font-size:30px;letter-spacing:-0.01em}
+.chip .dot{width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 0 10px var(--red)}
+.mcard{display:flex;align-items:center;gap:14px;width:400px;height:104px;padding:0 18px 0 14px;border-radius:30px;background:linear-gradient(150deg, rgba(255,255,255,0.3), rgba(255,255,255,0.1));border:1.5px solid rgba(255,255,255,0.5);box-shadow:0 18px 40px rgba(0,10,50,0.4), inset 0 2px 0 rgba(255,255,255,0.45)}
+.mcard .mt{display:flex;flex-direction:column;flex:1;min-width:0}
+.mcard .mn{font-family:Inter;font-size:19px;opacity:0.8}
+.mcard .mm{font-weight:800;font-size:25px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mcard .badge{width:30px;height:30px;border-radius:50%;background:var(--red);font-family:Inter;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center;flex:none}
+/* mascot in studio */
+.mascot{position:absolute;opacity:0;transform-origin:50% 100%}
+#mhero{left:42px;top:1150px;width:300px}
+#msol{left:-20px;top:1290px;width:470px;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%);mask-image:linear-gradient(180deg,#000 82%,transparent 100%)}
+#mgrowth{left:-40px;top:1270px;width:560px;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%);mask-image:linear-gradient(180deg,#000 82%,transparent 100%)}
+#mhero2{left:42px;top:1150px;width:300px}
+#beam{position:absolute;left:120px;top:-40px;width:150px;height:1800px;opacity:0;transform-origin:50% 100%;
+  background:linear-gradient(90deg, rgba(91,227,107,0), rgba(160,255,170,0.85) 46%, #fff 50%, rgba(160,255,170,0.85) 54%, rgba(91,227,107,0));}
+#landring{position:absolute;left:30px;top:1660px;width:330px;height:90px;border-radius:50%;border:4px solid rgba(140,255,150,0.9);box-shadow:0 0 40px rgba(91,227,107,0.9), inset 0 0 30px rgba(91,227,107,0.6);opacity:0}
+#cube{position:absolute;left:0;top:0;width:150px;height:150px;opacity:0}
+#flash{position:absolute;left:340px;top:360px;width:520px;height:960px;border-radius:76px;background:radial-gradient(circle at 50% 40%, rgba(200,255,205,0.95), rgba(91,227,107,0.4) 50%, rgba(91,227,107,0) 80%);opacity:0}
+#growline{position:absolute;inset:0;opacity:0}
+/* ---------- worlds ---------- */
+.world{z-index:2}
+.wbg{position:absolute;inset:0}
+.wshadow{position:absolute;left:290px;top:1290px;width:500px;height:70px;border-radius:50%;background:radial-gradient(ellipse at center, rgba(0,0,0,0.35), rgba(0,0,0,0) 70%)}
+.fgw{z-index:4}
+.wcard{position:absolute;left:110px;top:1260px;width:860px;height:150px;display:flex;align-items:center;gap:22px;padding:0 30px 0 26px;border-radius:44px;
+  background:linear-gradient(150deg, rgba(255,255,255,0.42), rgba(255,255,255,0.16));border:2px solid rgba(255,255,255,0.65);
+  box-shadow:0 26px 60px rgba(0,0,0,0.22), inset 0 2px 0 rgba(255,255,255,0.7);opacity:0}
+.wcard .mt{display:flex;flex-direction:column}
+.wcard .mn{font-family:Inter;font-weight:700;font-size:25px;opacity:0.85}
+.wcard .mm{font-weight:800;font-size:44px;letter-spacing:-0.015em;line-height:1.1}
+/* arrow world */
+#acard{position:absolute;left:340px;top:820px;width:400px;height:400px;border-radius:84px;
+  background:linear-gradient(150deg, rgba(64,72,96,0.85), rgba(14,16,26,0.92));border:2.5px solid rgba(170,185,255,0.35);
+  box-shadow:0 40px 90px rgba(0,0,0,0.6), inset 0 2px 0 rgba(255,255,255,0.25);display:flex;align-items:center;justify-content:center}
+#acard-red{position:absolute;inset:-2.5px;border-radius:84px;background:linear-gradient(150deg, rgba(120,10,20,0.92), rgba(40,0,6,0.95));border:2.5px solid rgba(255,70,80,0.85);box-shadow:0 0 120px rgba(255,30,45,0.55), inset 0 2px 0 rgba(255,140,140,0.45);opacity:0}
+#arrow{position:relative;width:200px;height:200px}
+#redglow{position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 60% 40% at 50% 54%, rgba(255,30,45,0.45), rgba(255,30,45,0) 70%)}
+#streak{position:absolute;inset:0;opacity:0}
+/* grey world */
+.smoke{position:absolute;padding:18px 26px;border-radius:28px;background:rgba(28,28,32,0.72);border:1.5px solid rgba(255,255,255,0.22);
+  font-family:Inter;font-weight:700;font-size:26px;color:rgba(255,255,255,0.9);white-space:nowrap;box-shadow:0 18px 40px rgba(0,0,0,0.35);opacity:0;display:flex;align-items:center;gap:12px}
+.smoke .sd{width:12px;height:12px;border-radius:50%;background:var(--red)}
+/* green worlds */
+.gbg{position:absolute;inset:0;background:radial-gradient(ellipse 75% 45% at 50% 62%, rgba(91,227,107,0.26), rgba(91,227,107,0) 62%), radial-gradient(ellipse at 50% 30%, #0c2a16, #07160C 70%)}
+.bokeh{position:absolute;border-radius:8px;background:rgba(160,255,170,0.25)}
+.pose{position:absolute;left:40px;width:1000px;-webkit-mask-image:linear-gradient(180deg,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,#000 84%,transparent 100%)}
+.gchip{position:absolute;opacity:0}
+#ring24{position:absolute;left:140px;top:620px;width:800px;height:800px;opacity:0}
+#check{position:absolute;left:150px;top:560px;width:780px;padding:26px 34px;border-radius:44px;background:linear-gradient(150deg, rgba(91,227,107,0.22), rgba(91,227,107,0.06));border:2px solid rgba(91,227,107,0.6);box-shadow:0 0 60px rgba(91,227,107,0.2), inset 0 2px 0 rgba(200,255,205,0.35)}
+#check .row{display:flex;align-items:center;gap:26px;height:104px;opacity:0.25}
+#check .bx{width:64px;height:64px;border-radius:18px;border:3px solid rgba(160,255,170,0.8);display:flex;align-items:center;justify-content:center;flex:none}
+#check .lab{font-weight:800;font-size:72px;letter-spacing:-0.02em}
+#check .lab.acc{font-family:"Instrument Serif";font-style:italic;font-weight:400;color:var(--neon);font-size:88px}
+/* end card */
+#endlogo{position:absolute;left:310px;top:575px;width:460px;opacity:0}
+#dmpill{position:absolute;left:250px;top:820px;width:580px;height:132px;border-radius:66px;display:flex;align-items:center;justify-content:center;gap:24px;
+  background:linear-gradient(150deg, rgba(255,255,255,0.22), rgba(255,255,255,0.06));border:2.5px solid rgba(255,255,255,0.55);box-shadow:0 0 60px rgba(91,227,107,0.25), inset 0 2px 0 rgba(255,255,255,0.5);opacity:0}
+#dmpill .dm{font-weight:800;font-size:64px}
+#dmpill .gr{font-weight:800;font-size:64px;color:var(--neon);letter-spacing:0.02em}
+#mglobal{position:absolute;left:30px;top:1010px;width:1020px;-webkit-mask-image:linear-gradient(180deg,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,#000 84%,transparent 100%);opacity:0}
+/* ---------- kinetic text ---------- */
+.tg{z-index:20;pointer-events:none}
+.tg .lead{position:absolute;left:90px;right:90px;text-align:center;font-weight:500;font-size:50px;letter-spacing:-0.01em;color:rgba(255,255,255,0.92)}
+.tg .main{position:absolute;left:70px;right:70px;text-align:center;font-weight:800;letter-spacing:-0.035em;line-height:1.02}
+.band-top .lead{top:300px}.band-top .main{top:372px}
+.band-low .lead{top:1060px}.band-low .main{top:1128px}
+.band-hero .main{top:1010px}
+.band-end .main{top:330px;line-height:1.05}
+.band-bubble .lead{top:300px}
+.bigbubble{position:absolute;left:80px;right:80px;top:1060px;padding:34px 36px 40px;border-radius:56px;background:linear-gradient(150deg, rgba(30,60,170,0.88), rgba(8,20,70,0.9));border:2px solid rgba(255,255,255,0.6);box-shadow:0 30px 70px rgba(0,10,50,0.45), inset 0 2px 0 rgba(255,255,255,0.6)}
+.bigbubble .main{position:relative;left:auto;right:auto;top:auto}
+.tg .w{display:inline-block;opacity:0;will-change:transform}
+.tg .w.acc{font-family:"Instrument Serif";font-style:italic;font-weight:400;color:var(--neon);letter-spacing:-0.01em;font-size:1.16em;line-height:0.9;padding:0 0.04em;text-shadow:0 4px 26px rgba(0,20,8,0.55)}
+.tg .w{text-shadow:0 4px 22px rgba(0,8,40,0.35)}
+.shadowtext .w{text-shadow:0 6px 30px rgba(0,0,0,0.45)}
+#vig{z-index:30;position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 85% 70% at 50% 50%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.38) 100%)}
+#gl{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:3}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="45.5" data-width="1080" data-height="1920" data-fps="30">
+
+<!-- ===== STUDIO (presenter, glass phone, mascot) ===== -->
+<div id="studio" class="clip" data-start="0" data-duration="41.98" data-track-index="1" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow>
+ <div id="st-cam">
+  <div class="st-bg"></div><div class="st-floor"></div><div class="st-floorglow"></div>
+  <div id="st-green"><div class="gfloor"></div><div class="gglow"></div></div>
+  <div id="phone"><div class="sheen"></div><div id="phone-green"></div><div class="island"></div>
+    <div id="ph-head"><span class="gav"><i style="left:8px;top:8px;background:#FF8A3D"></i><i style="left:32px;top:8px;background:#2EC4B6"></i><i style="left:8px;top:32px;background:#FF5C8A"></i><i style="left:32px;top:32px;background:#FFC93C"></i></span><div><div class="gn">Boss's Businesses</div><div class="gs">4 businesses · all need you</div></div></div>
+    <div id="ph-unread">99+</div>
+    <div id="ph-in"><span class="av" style="width:52px;height:52px;background:#FF8A3D"><svg width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><span class="cn">The Restaurant</span></div>
+    <div id="ph-flood"><div id="ph-flood-in"><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF8A3D"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><b>Sales down 12% this week</b><span class="ub">1</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#2EC4B6"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg></span><b>Client waiting since Monday</b><span class="ub">8</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF5C8A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span><b>Out of stock: size M</b><span class="ub">6</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FFC93C"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5h11.5v10H2zM13.5 8.5h4.5l3.5 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></span><b>Driver delayed 3 hours</b><span class="ub">4</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF8A3D"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><b>Chef called in sick</b><span class="ub">2</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#2EC4B6"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg></span><b>Contract needs signing</b><span class="ub">9</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF5C8A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span><b>Supplier invoice overdue</b><span class="ub">7</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FFC93C"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5h11.5v10H2zM13.5 8.5h4.5l3.5 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></span><b>Fuel costs up 9%</b><span class="ub">5</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF8A3D"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><b>Refund request: table 7</b><span class="ub">3</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF5C8A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span><b>Website down?</b><span class="ub">1</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF8A3D"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><b>Sales down 12% this week</b><span class="ub">8</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#2EC4B6"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg></span><b>Client waiting since Monday</b><span class="ub">6</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF5C8A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span><b>Out of stock: size M</b><span class="ub">4</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FFC93C"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5h11.5v10H2zM13.5 8.5h4.5l3.5 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></span><b>Driver delayed 3 hours</b><span class="ub">2</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF8A3D"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><b>Chef called in sick</b><span class="ub">9</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#2EC4B6"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg></span><b>Contract needs signing</b><span class="ub">7</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF5C8A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span><b>Supplier invoice overdue</b><span class="ub">5</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FFC93C"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5h11.5v10H2zM13.5 8.5h4.5l3.5 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></span><b>Fuel costs up 9%</b><span class="ub">3</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF8A3D"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><b>Refund request: table 7</b><span class="ub">1</span></div><div class="fr"><span class="av" style="width:40px;height:40px;background:#FF5C8A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span><b>Website down?</b><span class="ub">8</span></div></div></div>
+    <div id="dash"><div class="dh"><div class="dh1">Good morning, Boss</div><div class="dh2">Monday · 7:00 AM · MYST AI report</div></div><div class="tiles"><div class="tile" id="tile0"><div class="tn"><span class="tc" style="background:#FF8A3D"></span>Restaurant<span class="gd"></span></div><div class="tv">Sales +8%</div></div><div class="tile" id="tile1"><div class="tn"><span class="tc" style="background:#2EC4B6"></span>Real Estate<span class="gd"></span></div><div class="tv">3 viewings today</div></div><div class="tile" id="tile2"><div class="tn"><span class="tc" style="background:#FF5C8A"></span>Clothing<span class="gd"></span></div><div class="tv">Stock restocked</div></div><div class="tile" id="tile3"><div class="tn"><span class="tc" style="background:#FFC93C"></span>Logistics<span class="gd"></span></div><div class="tv">All on time</div></div></div><div class="flag" id="flag"><span class="mlogo">M</span>1 item flagged, handled</div></div>
+  </div>
+  <div id="flash"></div>
+  <div id="pill"><svg width="56" height="40" viewBox="0 0 56 40" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30 L44 8M24 8h20v20"/></svg></div>
+  <div id="badge"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M7.5 12.5l3 3 6-6.5"/></svg></div>
+  <svg id="growline" viewBox="0 0 1080 1920"><defs><filter id="gg" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter></defs><g id="growbars" fill="rgba(91,227,107,0.22)" stroke="rgba(150,255,160,0.6)" stroke-width="3"><rect x="770" y="1200" width="70" height="200" rx="12"/><rect x="860" y="1080" width="70" height="320" rx="12"/><rect x="950" y="930" width="70" height="470" rx="12"/></g><path id="growp" d="M120 1300 L 380 1120 L 560 1180 L 960 760" fill="none" stroke="#5BE36B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" filter="url(#gg)" stroke-dasharray="1300" stroke-dashoffset="1300"/><path id="growc" d="M120 1300 L 380 1120 L 560 1180 L 960 760" fill="none" stroke="#d9ffdc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1300" stroke-dashoffset="1300"/><path id="growhead" d="M900 748 L 968 752 L 958 818" fill="none" stroke="#d9ffdc" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0"/></svg>
+  <div id="beam"></div><div id="landring"></div>
+  <div id="figwrap">
+<svg id="fig" viewBox="0 0 1080 1920" width="1080" height="1920">
+ <defs>
+  <linearGradient id="gTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26346f"/><stop offset="1" stop-color="#121a40"/></linearGradient>
+  <linearGradient id="gSleeve" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#25336d"/><stop offset="1" stop-color="#141c45"/></linearGradient>
+  <linearGradient id="gPant" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8c8a3"/><stop offset="1" stop-color="#a39271"/></linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a4836"/><stop offset="1" stop-color="#3a271d"/></linearGradient>
+  <radialGradient id="gFace" cx="0.42" cy="0.4" r="0.7"><stop offset="0" stop-color="#7a533e"/><stop offset="1" stop-color="#3a261c"/></radialGradient>
+  <linearGradient id="gSeat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2d36"/><stop offset="1" stop-color="#07080b"/></linearGradient>
+ </defs>
+ <ellipse id="shadow" cx="600" cy="1728" rx="300" ry="34" fill="rgba(0,0,0,0.45)"/>
+ <g id="stool" stroke-linecap="round">
+  <line id="sl1" x1="0" y1="0" x2="0" y2="0" stroke="#0b0c10" stroke-width="16"/>
+  <line id="sl3" x1="0" y1="0" x2="0" y2="0" stroke="#0b0c10" stroke-width="13"/>
+  <line id="sl2" x1="0" y1="0" x2="0" y2="0" stroke="#0b0c10" stroke-width="16"/>
+  <ellipse id="sring" cx="0" cy="0" rx="98" ry="15" fill="none" stroke="#14161c" stroke-width="9"/>
+  <ellipse id="sseat" cx="0" cy="0" rx="122" ry="22" fill="url(#gSeat)"/>
+ </g>
+ <g id="legs" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path id="legR" stroke="url(#gPant)" stroke-width="76"/>
+  <path id="shinR" stroke="url(#gPant)" stroke-width="62"/>
+  <path id="legL" stroke="url(#gPant)" stroke-width="80"/>
+  <path id="shinL" stroke="url(#gPant)" stroke-width="64"/>
+  <path id="foldL" stroke="rgba(90,75,50,0.35)" stroke-width="4"/>
+ </g>
+ <ellipse id="shoeR" fill="#eef0f3"/><ellipse id="soleR" fill="#c9ccd3"/>
+ <ellipse id="shoeL" fill="#f5f6f8"/><ellipse id="soleL" fill="#cfd2d8"/>
+ <path id="torso" fill="url(#gTop)"/>
+ <path id="hem" fill="none" stroke="#0e1433" stroke-width="12" stroke-linecap="round"/>
+ <rect id="neck" width="44" height="58" rx="18" fill="url(#gSkin)"/>
+ <path id="collar" fill="none" stroke="#0f1638" stroke-width="10" stroke-linecap="round"/>
+ <g id="headg">
+  <ellipse id="earL" rx="9" ry="15" fill="#4a3226"/>
+  <ellipse id="earR" rx="9" ry="15" fill="#4a3226"/>
+  <ellipse id="head" rx="49" ry="61" fill="url(#gFace)"/>
+  <path id="beard" fill="rgba(20,12,10,0.55)"/>
+  <path id="hair" fill="#141012"/>
+ </g>
+ <g id="arms" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path id="uarmR" stroke="url(#gSleeve)" stroke-width="56"/>
+  <path id="farmR" stroke="url(#gSleeve)" stroke-width="46"/>
+  <path id="uarmL" stroke="url(#gSleeve)" stroke-width="56"/>
+  <path id="farmL" stroke="url(#gSleeve)" stroke-width="46"/>
+ </g>
+ <g id="mphone"><rect id="mph" width="40" height="70" rx="8" fill="#0b0d14" stroke="#2a3350" stroke-width="3"/><rect id="mphs" width="32" height="58" rx="5" fill="#9fc3ff"/></g>
+ <circle id="handR" r="22" fill="url(#gSkin)"/>
+ <circle id="handL" r="22" fill="url(#gSkin)"/>
+</svg></div>
+  <img class="mascot" id="mhero" src="assets/img/mascot_hero.png" alt=""/>
+  <div id="cube"><svg viewBox="0 0 150 150" width="150" height="150"><defs><filter id="cg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g filter="url(#cg)"><polygon points="75,12 135,45 75,78 15,45" fill="rgba(140,255,150,0.55)" stroke="#bfffc6" stroke-width="3"/>
+<polygon points="15,45 75,78 75,142 15,108" fill="rgba(60,200,80,0.55)" stroke="#9dff9f" stroke-width="3"/>
+<polygon points="135,45 75,78 75,142 135,108" fill="rgba(40,160,60,0.55)" stroke="#9dff9f" stroke-width="3"/>
+<text x="45" y="122" font-family="Manrope" font-weight="800" font-size="40" fill="#eaffea" transform="skewY(28) translate(0,-26)">M</text></g></svg></div>
+  <div class="chip fbx" id="chip0"><span class="av" style="width:58px;height:58px;background:#FF8A3D"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><span class="cn">The Restaurant</span><span class="dot"></span></div>
+<div class="chip fbx" id="chip1"><span class="av" style="width:58px;height:58px;background:#2EC4B6"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg></span><span class="cn">Real Estate</span><span class="dot"></span></div>
+<div class="chip fbx" id="chip2"><span class="av" style="width:58px;height:58px;background:#FF5C8A"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span><span class="cn">Clothing Brand</span><span class="dot"></span></div>
+<div class="chip fbx" id="chip3"><span class="av" style="width:58px;height:58px;background:#FFC93C"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5h11.5v10H2zM13.5 8.5h4.5l3.5 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></span><span class="cn">Logistics</span><span class="dot"></span></div>
+  <div class="mcard fbx" id="mc0"><span class="av" style="width:56px;height:56px;background:#FF8A3D"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><div class="mt"><span class="mn">The Restaurant</span><span class="mm">Sales down 12% this week</span></div><span class="badge">!</span></div>
+<div class="mcard fbx" id="mc1"><span class="av" style="width:56px;height:56px;background:#2EC4B6"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg></span><div class="mt"><span class="mn">Real Estate</span><span class="mm">Client waiting since Monday</span></div><span class="badge">!</span></div>
+<div class="mcard fbx" id="mc2"><span class="av" style="width:56px;height:56px;background:#FF5C8A"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span><div class="mt"><span class="mn">Clothing Brand</span><span class="mm">Out of stock: size M</span></div><span class="badge">!</span></div>
+<div class="mcard fbx" id="mc3"><span class="av" style="width:56px;height:56px;background:#FFC93C"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5h11.5v10H2zM13.5 8.5h4.5l3.5 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></span><div class="mt"><span class="mn">Logistics</span><span class="mm">Driver delayed 3 hours</span></div><span class="badge">!</span></div>
+<div class="mcard fbx" id="mc4"><span class="av" style="width:56px;height:56px;background:#FF8A3D"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><div class="mt"><span class="mn">The Restaurant</span><span class="mm">Chef called in sick</span></div><span class="badge">!</span></div>
+<div class="mcard fbx" id="mc5"><span class="av" style="width:56px;height:56px;background:#2EC4B6"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg></span><div class="mt"><span class="mn">Real Estate</span><span class="mm">Contract needs signing</span></div><span class="badge">!</span></div>
+<div class="mcard fbx" id="mc6"><span class="av" style="width:56px;height:56px;background:#FF5C8A"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span><div class="mt"><span class="mn">Clothing Brand</span><span class="mm">Supplier invoice overdue</span></div><span class="badge">!</span></div>
+<div class="mcard fbx" id="mc7"><span class="av" style="width:56px;height:56px;background:#FFC93C"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5h11.5v10H2zM13.5 8.5h4.5l3.5 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></span><div class="mt"><span class="mn">Logistics</span><span class="mm">Fuel costs up 9%</span></div><span class="badge">!</span></div>
+<div class="mcard fbx" id="mc8"><span class="av" style="width:56px;height:56px;background:#FF8A3D"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><div class="mt"><span class="mn">The Restaurant</span><span class="mm">Refund request: table 7</span></div><span class="badge">!</span></div>
+<div class="mcard fbx" id="mc9"><span class="av" style="width:56px;height:56px;background:#FF5C8A"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span><div class="mt"><span class="mn">Clothing Brand</span><span class="mm">Website down?</span></div><span class="badge">!</span></div>
+ </div>
+</div>
+
+<!-- ===== WORLDS (background layer, under the 3D canvas) ===== -->
+<div id="w-arrow" class="clip world" data-start="6.36" data-duration="4.46" data-track-index="2" data-track-kind="graphics" data-layout-allow-overlap>
+ <div class="wbg" style="background:radial-gradient(ellipse at 50% 50%, #12141c, #030306 75%)"></div>
+ <div id="redglow"></div><svg id="streak" viewBox="0 0 1080 1920"><defs><filter id="rg" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter></defs><path id="streakp" d="M-60 520 C 260 560, 380 900, 560 1020 S 900 1500, 1160 1560" fill="none" stroke="#ff1f33" stroke-width="70" filter="url(#rg)" stroke-dasharray="2200" stroke-dashoffset="2200"/><path id="streakc" d="M-60 520 C 260 560, 380 900, 560 1020 S 900 1500, 1160 1560" fill="none" stroke="#ff6a74" stroke-width="10" stroke-dasharray="2200" stroke-dashoffset="2200"/></svg>
+ <div id="acard"><div id="acard-red"></div><svg id="arrow" viewBox="0 0 200 200"><g id="arrowg" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path d="M40 100H160M110 50l50 50-50 50"/></g></svg></div>
+</div>
+<div id="w-rest" class="clip world" data-start="10.82" data-duration="1.66" data-track-index="2" data-track-kind="graphics">
+ <div class="wbg" style="background:radial-gradient(ellipse 80% 55% at 50% 50%, #ffb27a, #FF8A3D 45%, #e0601c)"></div><div class="wshadow"></div></div>
+<div id="w-estate" class="clip world" data-start="12.48" data-duration="1.62" data-track-index="2" data-track-kind="graphics">
+ <div class="wbg" style="background:radial-gradient(ellipse 80% 55% at 50% 50%, #7fe6db, #2EC4B6 45%, #14958a)"></div><div class="wshadow"></div></div>
+<div id="w-cloth" class="clip world" data-start="14.1" data-duration="1.46" data-track-index="2" data-track-kind="graphics">
+ <div class="wbg" style="background:radial-gradient(ellipse 80% 55% at 50% 50%, #ff9ab6, #FF5C8A 45%, #d93366)"></div><div class="wshadow"></div></div>
+<div id="w-logi" class="clip world" data-start="15.56" data-duration="1.7" data-track-index="2" data-track-kind="graphics">
+ <div class="wbg" style="background:radial-gradient(ellipse 80% 55% at 50% 50%, #ffe08a, #FFC93C 45%, #e0a40e)"></div><div class="wshadow"></div></div>
+<div id="w-grey" class="clip world" data-start="18.2" data-duration="1.32" data-track-index="2" data-track-kind="graphics">
+ <div class="wbg" style="background:radial-gradient(ellipse 80% 60% at 50% 45%, #b9b9bb, #8c8c90 45%, #5a5a5e)"></div><div class="wshadow" style="top:1340px"></div></div>
+<div id="w-green" class="clip world" data-start="25.96" data-duration="8.72" data-track-index="2" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow>
+ <div class="gbg"></div><div class="bokeh" style="left:646px;top:1374px;width:23px;height:23px;opacity:0.32"></div><div class="bokeh" style="left:525px;top:1541px;width:35px;height:35px;opacity:0.57"></div><div class="bokeh" style="left:53px;top:1220px;width:35px;height:35px;opacity:0.39"></div><div class="bokeh" style="left:236px;top:1223px;width:23px;height:23px;opacity:0.55"></div><div class="bokeh" style="left:527px;top:1073px;width:33px;height:33px;opacity:0.60"></div><div class="bokeh" style="left:277px;top:1560px;width:20px;height:20px;opacity:0.33"></div><div class="bokeh" style="left:439px;top:291px;width:32px;height:32px;opacity:0.62"></div>
+ <svg id="ring24" viewBox="0 0 800 800"><circle cx="400" cy="400" r="380" fill="none" stroke="rgba(91,227,107,0.35)" stroke-width="3"/><line x1="400" y1="30" x2="400" y2="70" stroke="#9dff9f" stroke-width="6" transform="rotate(0 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(15 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(30 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(45 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(60 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(75 400 400)"/><line x1="400" y1="30" x2="400" y2="70" stroke="#9dff9f" stroke-width="6" transform="rotate(90 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(105 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(120 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(135 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(150 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(165 400 400)"/><line x1="400" y1="30" x2="400" y2="70" stroke="#9dff9f" stroke-width="6" transform="rotate(180 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(195 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(210 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(225 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(240 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(255 400 400)"/><line x1="400" y1="30" x2="400" y2="70" stroke="#9dff9f" stroke-width="6" transform="rotate(270 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(285 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(300 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(315 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(330 400 400)"/><line x1="400" y1="42" x2="400" y2="70" stroke="rgba(91,227,107,0.55)" stroke-width="3" transform="rotate(345 400 400)"/><g id="sweep"><path d="M400 400 L400 26 A374 374 0 0 1 664 136 Z" fill="rgba(91,227,107,0.16)"/><line x1="400" y1="400" x2="400" y2="26" stroke="#bfffc6" stroke-width="6" stroke-linecap="round"/></g><text x="400" y="440" text-anchor="middle" font-family="Manrope" font-weight="800" font-size="120" fill="rgba(200,255,205,0.16)">24h</text></svg>
+ <img class="pose" id="p-analysis" src="assets/img/cut_analysis.png" style="top:800px;opacity:0" alt=""/>
+ <img class="pose" id="p-auto" src="assets/img/cut_automation.png" style="top:840px;opacity:0" alt=""/>
+ <img class="pose" id="p-exec" src="assets/img/cut_execution.png" style="top:860px;opacity:0" alt=""/>
+ <img class="pose" id="p-plan" src="assets/img/cut_planning.png" style="top:1020px;opacity:0;left:120px;width:840px" alt=""/>
+ <svg id="links" viewBox="0 0 1080 1920" style="position:absolute;inset:0;opacity:0"><g fill="none" stroke="#5BE36B" stroke-width="5" stroke-linecap="round">
+  <path id="lk0" d="M180 760 C 260 900, 420 960, 560 1010" stroke-dasharray="520" stroke-dashoffset="520"/>
+  <path id="lk1" d="M420 700 C 470 840, 520 920, 560 1010" stroke-dasharray="340" stroke-dashoffset="340"/>
+  <path id="lk2" d="M660 700 C 620 840, 590 920, 560 1010" stroke-dasharray="340" stroke-dashoffset="340"/>
+  <path id="lk3" d="M900 760 C 820 900, 700 960, 560 1010" stroke-dasharray="520" stroke-dashoffset="520"/></g>
+  <circle id="hub" cx="560" cy="1010" r="26" fill="#5BE36B" opacity="0"/></svg>
+ <div class="gchip" id="gc0"><span class="av" style="width:110px;height:110px;background:#FF8A3D"><svg width="61" height="61" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span></div><div class="gchip" id="gc1"><span class="av" style="width:110px;height:110px;background:#2EC4B6"><svg width="61" height="61" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg></span></div><div class="gchip" id="gc2"><span class="av" style="width:110px;height:110px;background:#FF5C8A"><svg width="61" height="61" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span></div><div class="gchip" id="gc3"><span class="av" style="width:110px;height:110px;background:#FFC93C"><svg width="61" height="61" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5h11.5v10H2zM13.5 8.5h4.5l3.5 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></span></div>
+ <div id="check">
+  <div class="row" id="ck0"><span class="bx"><svg width="48" height="48" viewBox="0 0 64 64" fill="none" stroke="#d9ffdc" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path class="ckp" d="M14 34l12 12 24-26" stroke-dasharray="60" stroke-dashoffset="60"/></svg></span><span class="lab">Sales.</span></div>
+  <div class="row" id="ck1"><span class="bx"><svg width="48" height="48" viewBox="0 0 64 64" fill="none" stroke="#d9ffdc" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path class="ckp" d="M14 34l12 12 24-26" stroke-dasharray="60" stroke-dashoffset="60"/></svg></span><span class="lab">Staff.</span></div>
+  <div class="row" id="ck2"><span class="bx"><svg width="48" height="48" viewBox="0 0 64 64" fill="none" stroke="#d9ffdc" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path class="ckp" d="M14 34l12 12 24-26" stroke-dasharray="60" stroke-dashoffset="60"/></svg></span><span class="lab">Stock.</span></div>
+  <div class="row" id="ck3"><span class="bx"><svg width="48" height="48" viewBox="0 0 64 64" fill="none" stroke="#d9ffdc" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path class="ckp" d="M14 34l12 12 24-26" stroke-dasharray="60" stroke-dashoffset="60"/></svg></span><span class="lab acc">Problems.</span></div>
+ </div>
+</div>
+<div id="w-end" class="clip world" data-start="41.98" data-duration="3.52" data-track-index="2" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow>
+ <div class="gbg" style="background:radial-gradient(ellipse 80% 45% at 40% 72%, rgba(91,227,107,0.3), rgba(91,227,107,0) 62%), radial-gradient(ellipse at 50% 30%, #0c2a16, #07160C 70%)"></div><div class="bokeh" style="left:667px;top:1024px;width:30px;height:30px;opacity:0.40"></div><div class="bokeh" style="left:927px;top:1645px;width:21px;height:21px;opacity:0.25"></div><div class="bokeh" style="left:514px;top:1498px;width:32px;height:32px;opacity:0.29"></div><div class="bokeh" style="left:998px;top:1522px;width:33px;height:33px;opacity:0.64"></div><div class="bokeh" style="left:428px;top:606px;width:39px;height:39px;opacity:0.64"></div><div class="bokeh" style="left:782px;top:1125px;width:30px;height:30px;opacity:0.34"></div><div class="bokeh" style="left:92px;top:487px;width:23px;height:23px;opacity:0.32"></div>
+ <img id="endlogo" src="assets/img/myst_logo_light.png" alt="MYST International"/>
+ <div id="dmpill"><span class="dm">DM</span><span class="gr">GROUP</span></div>
+ <img id="mglobal" src="assets/img/cut_global.png" alt=""/>
+</div>
+
+<canvas id="gl" class="clip" data-start="0" data-duration="45.5" data-track-index="3" width="1080" height="1920"></canvas>
+
+<!-- ===== WORLD FOREGROUND (above the 3D canvas) ===== -->
+<div id="f-objects" class="clip fgw" data-start="10.82" data-duration="6.44" data-track-index="4" data-track-kind="graphics">
+ <div class="wcard" id="wc0" data-tin="11.06"><span class="av" style="width:84px;height:84px;background:#FF8A3D"><svg width="47" height="47" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1.5-3.5 5-3.5 8.5 0 2 1 3.5 3.5 3.5"/></svg></span><div class="mt"><span class="mn">The Restaurant</span><span class="mm">Sales down 12% this week</span></div></div><div class="wcard" id="wc1" data-tin="12.72"><span class="av" style="width:84px;height:84px;background:#2EC4B6"><svg width="47" height="47" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg></span><div class="mt"><span class="mn">Real Estate</span><span class="mm">Client waiting since Monday</span></div></div><div class="wcard" id="wc2" data-tin="14.46"><span class="av" style="width:84px;height:84px;background:#FF5C8A"><svg width="47" height="47" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3 3 6l2.2 4.6L8 9.6V21h8V9.6l2.8 1L21 6l-5.5-3c-.7 1.8-2 2.8-3.5 2.8S9.2 4.8 8.5 3z"/></svg></span><div class="mt"><span class="mn">Clothing Brand</span><span class="mm">Out of stock: size M</span></div></div><div class="wcard" id="wc3" data-tin="15.86"><span class="av" style="width:84px;height:84px;background:#FFC93C"><svg width="47" height="47" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5h11.5v10H2zM13.5 8.5h4.5l3.5 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg></span><div class="mt"><span class="mn">Logistics</span><span class="mm">Driver delayed 3 hours</span></div></div>
+</div>
+<div id="f-grey" class="clip fgw" data-start="18.2" data-duration="1.32" data-track-index="4" data-track-kind="graphics" data-layout-allow-overlap data-layout-allow-overflow>
+ <div class="smoke" id="sm0" style="left:240px;top:650px"><span class="sd"></span>Payroll due Friday</div>
+<div class="smoke" id="sm1" style="left:850px;top:700px"><span class="sd"></span>3 missed calls</div>
+<div class="smoke" id="sm2" style="left:215px;top:990px"><span class="sd"></span>Refund request</div>
+<div class="smoke" id="sm3" style="left:875px;top:1070px"><span class="sd"></span>Invoice overdue</div>
+<div class="smoke" id="sm4" style="left:230px;top:1330px"><span class="sd"></span>Staff off sick</div>
+<div class="smoke" id="sm5" style="left:850px;top:1390px"><span class="sd"></span>Stock count wrong</div>
+<div class="smoke" id="sm6" style="left:390px;top:1490px"><span class="sd"></span>Review: 2 stars</div>
+<div class="smoke" id="sm7" style="left:720px;top:1510px"><span class="sd"></span>Late delivery</div>
+<div class="smoke" id="sm8" style="left:540px;top:1600px"><span class="sd"></span>Rent due</div>
+</div>
+
+<!-- ===== KINETIC TEXT ===== -->
+<div id="t1" class="clip tg band-top" data-start="0" data-duration="1.96" data-track-index="20"><div class="lead"><span class="w" data-t="0">You</span> <span class="w" data-t="0">started</span></div><div class="main" style="font-size:100px"><span class="w acc" data-t="0.7">one</span> <span class="w" data-t="0.92">business.</span></div></div>
+<div id="t2" class="clip tg band-top" data-start="1.96" data-duration="2.54" data-track-index="20"><div class="lead"><span class="w" data-t="1.96">Then</span> <span class="w" data-t="2.2">two.</span></div><div class="main" style="font-size:100px"><span class="w" data-t="3.1">Then</span> <span class="w acc" data-t="3.42">four.</span></div></div>
+<div id="t3" class="clip tg band-top" data-start="4.5" data-duration="1.86" data-track-index="20"><div class="lead"><span class="w" data-t="4.5">Everyone</span> <span class="w" data-t="4.94">calls</span> <span class="w" data-t="5.2">it</span></div><div class="main" style="font-size:120px"><span class="w acc" data-t="5.36">growing.</span></div></div>
+<div id="t4" class="clip tg band-top" data-start="6.36" data-duration="2.24" data-track-index="20"><div class="lead"><span class="w" data-t="6.36">But</span> <span class="w" data-t="6.58">here's</span> <span class="w" data-t="6.86">what</span></div><div class="main" style="font-size:92px"><span class="w acc" data-t="7.14">nobody</span> <span class="w" data-t="7.58">tells</span> <span class="w" data-t="7.9">you.</span></div></div>
+<div id="t5" class="clip tg band-top" data-start="8.6" data-duration="2.22" data-track-index="20"><div class="lead"><span class="w" data-t="8.6">Your</span> <span class="w" data-t="8.76">attention</span></div><div class="main" style="font-size:100px"><span class="w" data-t="9.46">doesn't</span> <span class="w acc" data-t="9.88">scale.</span></div></div>
+<div id="t6" class="clip tg band-top" data-start="10.82" data-duration="1.66" data-track-index="20"><div class="lead"><span class="w" data-t="10.82">The</span> <span class="w" data-t="10.96">restaurant</span></div><div class="main" style="font-size:100px"><span class="w" data-t="11.58">needs</span> <span class="w acc" data-t="11.92">you.</span></div></div>
+<div id="t7" class="clip tg band-top" data-start="12.48" data-duration="1.62" data-track-index="20"><div class="lead"><span class="w" data-t="12.48">The</span> <span class="w" data-t="12.62">clients</span></div><div class="main" style="font-size:100px"><span class="w" data-t="13.22">need</span> <span class="w acc" data-t="13.48">you.</span></div></div>
+<div id="t8" class="clip tg band-top" data-start="14.1" data-duration="1.46" data-track-index="20"><div class="lead"><span class="w" data-t="14.1">The</span> <span class="w" data-t="14.36">store</span></div><div class="main" style="font-size:100px"><span class="w" data-t="14.72">needs</span> <span class="w acc" data-t="15.04">you.</span></div></div>
+<div id="t9" class="clip tg band-top" data-start="15.56" data-duration="1.7" data-track-index="20"><div class="lead"><span class="w" data-t="15.56">The</span> <span class="w" data-t="15.76">trucks</span></div><div class="main" style="font-size:100px"><span class="w" data-t="16.2">need</span> <span class="w acc" data-t="16.48">you.</span></div></div>
+<div id="t10" class="clip tg band-top" data-start="17.26" data-duration="0.94" data-track-index="20"><div class="main" style="font-size:118px"><span class="w" data-t="17.26">One</span> <span class="w" data-t="17.48">meeting.</span></div></div>
+<div id="t11" class="clip tg band-top" data-start="18.2" data-duration="1.32" data-track-index="20"><div class="main" style="font-size:124px"><span class="w" data-t="18.2">Three</span> <span class="w acc" data-t="18.56">fires.</span></div></div>
+<div id="t12" class="clip tg band-bubble" data-start="19.52" data-duration="3.5" data-track-index="20"><div class="lead"><span class="w" data-t="19.52">And</span> <span class="w" data-t="19.68">you</span> <span class="w" data-t="19.88">still</span> <span class="w" data-t="20.2">ask,</span></div><div class="bigbubble"><div class="main" style="font-size:74px"><span class="w" data-t="20.92">“why</span> <span class="w" data-t="21.12">didn't</span> <span class="w" data-t="21.36">anyone</span> <span class="w acc" data-t="21.76">tell</span> <span class="w" data-t="22.0">me?”</span></div></div></div>
+<div id="t13" class="clip tg band-top" data-start="24.5" data-duration="1.46" data-track-index="20"><div class="lead"><span class="w" data-t="24.88">What</span> <span class="w" data-t="25.02">if</span></div><div class="main" style="font-size:100px"><span class="w" data-t="25.28">every</span> <span class="w" data-t="25.58">business</span></div></div>
+<div id="t14" class="clip tg band-top" data-start="25.96" data-duration="1.8" data-track-index="20"><div class="lead"><span class="w" data-t="25.96">reported</span> <span class="w" data-t="26.42">to</span></div><div class="main" style="font-size:110px"><span class="w acc" data-t="26.6">one</span> <span class="w" data-t="26.8">place?</span></div></div>
+<div id="t15" class="clip tg band-top" data-start="27.76" data-duration="2.28" data-track-index="20"><div class="lead"><span class="w" data-t="27.76">MYST</span> <span class="w" data-t="28.12">AI</span> <span class="w" data-t="28.54">watches</span></div><div class="main" style="font-size:100px"><span class="w" data-t="29.08">all</span> <span class="w" data-t="29.24">of</span> <span class="w acc" data-t="29.36">them.</span></div></div>
+<div id="t16" class="clip tg band-top" data-start="30.04" data-duration="1.26" data-track-index="20"><div class="main" style="font-size:112px"><span class="w acc" data-t="30.04">Twenty-four</span> <span class="w acc" data-t="30.42">seven.</span></div></div>
+<div id="t17" class="clip tg band-low" data-start="34.68" data-duration="1.82" data-track-index="20"><div class="lead"><span class="w" data-t="34.68">One</span> <span class="w" data-t="25.96">report,</span></div><div class="main" style="font-size:96px"><span class="w" data-t="35.66">every</span> <span class="w acc" data-t="35.92">morning</span></div></div>
+<div id="t18" class="clip tg band-low" data-start="36.5" data-duration="2.24" data-track-index="20"><div class="lead"><span class="w" data-t="36.5">before</span> <span class="w" data-t="36.96">anything</span></div><div class="main" style="font-size:96px"><span class="w" data-t="37.38">becomes</span> <span class="w" data-t="37.72">a</span> <span class="w acc" data-t="18.56">fire.</span></div></div>
+<div id="t19" class="clip tg band-low" data-start="38.74" data-duration="2.08" data-track-index="20"><div class="lead"><span class="w" data-t="38.74">One</span> <span class="w" data-t="38.92">owner.</span></div><div class="main" style="font-size:92px"><span class="w acc" data-t="39.64">Many</span> <span class="w" data-t="39.9">businesses.</span></div></div>
+<div id="t20" class="clip tg band-hero" data-start="40.82" data-duration="1.16" data-track-index="20"><div class="main" style="font-size:230px"><span class="w acc" data-t="40.82">One</span> <span class="w" data-t="41.02">AI.</span></div></div>
+<div id="t21" class="clip tg band-end" data-start="41.98" data-duration="3.52" data-track-index="20"><div class="main" style="font-size:84px"><span class="w" data-t="41.98">Running</span> <span class="w" data-t="42.24">more</span> <span class="w" data-t="42.4">than</span> <span class="w acc" data-t="42.56">one</span> <span class="w" data-t="42.74">business?</span></div></div>
+<div id="vig" class="clip" data-start="0" data-duration="45.5" data-track-index="30"></div>
+
+<audio id="soundtrack" class="clip" data-start="0" data-duration="45.5" data-track-index="9" data-volume="1" src="assets/audio/soundtrack.wav"></audio>
+</div>
+<script>
+const K = {"C": {"s5": 6.36, "s6": 7.14, "s7": 8.6, "s8": 10.82, "s9": 12.48, "s10": 14.1, "s11": 15.56, "s12": 17.26, "s13": 18.2, "s14": 19.52, "s15": 22.12, "s16": 24.5, "s17": 25.96, "s18": 27.76, "s19": 30.04, "s20": 31.3, "s21": 34.68, "s22": 38.74, "s23": 40.82, "s24": 41.98}, "FILM": 45.5, "T_DM": 43.68, "T_GROUP": 44.34, "T_SALES": 31.3, "T_STAFF": 32.08, "T_STOCK": 32.84, "T_PROB": 33.54, "T_MORNING": 35.92, "T_EVERY": 25.28, "T_REPORTED": 25.96, "T_ONEP": 26.6, "T_PLACE": 26.8, "T_MYST": 27.76, "T_AI": 28.12, "T_WATCHES": 28.54, "T_ALL": 29.08, "CHIP_T": [0.92, 2.2, 3.1, 3.42], "WCARD_T": [11.06, 12.72, 14.46, 15.86], "OBJS": ["plate", "house", "shirt", "truck"], "REG": "master"};
+/* ================= helpers ================= */
+const C = K.C, FILM = K.FILM;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, p) => a + (b - a) * p;
+const sm = (p) => { p = clamp(p); return p * p * (3 - 2 * p); };
+const eOutC = (p) => 1 - Math.pow(1 - clamp(p), 3);
+const eInC = (p) => Math.pow(clamp(p), 3);
+const eOutBack = (p, s = 1.6) => { p = clamp(p) - 1; return 1 + (s + 1) * p * p * p + s * p * p; };
+const prog = (t, a, d) => clamp((t - a) / d);
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => Array.from(document.querySelectorAll(s));
+
+/* ================= presenter poses ================= */
+// all points in frame pixels
+const POSES = {
+  neutral: { hx: 612, hy: 936, hr: 0, nx: 610, ny: 1012, slx: 520, sly: 1042, srx: 702, sry: 1044, hlx: 548, hly: 1338, hrx: 660, hry: 1344,
+    elx: 492, ely: 1206, wlx: 498, wly: 1338, erx: 716, ery: 1212, wrx: 578, wry: 1352, klx: 418, kly: 1392, alx: 402, aly: 1652, krx: 520, kry: 1404, arx: 506, ary: 1662, ph: 0 },
+  temple: { hx: 606, hy: 944, hr: -10, nx: 608, ny: 1014, slx: 520, sly: 1040, srx: 704, sry: 1036, hlx: 548, hly: 1338, hrx: 660, hry: 1344,
+    elx: 492, ely: 1206, wlx: 498, wly: 1338, erx: 770, ery: 1070, wrx: 662, wry: 930, klx: 418, kly: 1392, alx: 402, aly: 1652, krx: 520, kry: 1404, arx: 506, ary: 1662, ph: 0 },
+  phone: { hx: 598, hy: 958, hr: 15, nx: 604, ny: 1018, slx: 518, sly: 1048, srx: 700, sry: 1050, hlx: 548, hly: 1338, hrx: 660, hry: 1344,
+    elx: 498, ely: 1196, wlx: 560, wly: 1262, erx: 712, ery: 1196, wrx: 612, wry: 1266, klx: 418, kly: 1392, alx: 402, aly: 1652, krx: 520, kry: 1404, arx: 506, ary: 1662, ph: 1 },
+  slump: { hx: 604, hy: 962, hr: 9, nx: 606, ny: 1026, slx: 522, sly: 1058, srx: 700, sry: 1060, hlx: 548, hly: 1340, hrx: 660, hry: 1346,
+    elx: 496, ely: 1218, wlx: 506, wly: 1346, erx: 712, ery: 1222, wrx: 580, wry: 1360, klx: 418, kly: 1392, alx: 402, aly: 1652, krx: 520, kry: 1404, arx: 506, ary: 1662, ph: 0 },
+  watch: { hx: 604, hy: 934, hr: -9, nx: 608, ny: 1010, slx: 520, sly: 1040, srx: 702, sry: 1042, hlx: 548, hly: 1338, hrx: 660, hry: 1344,
+    elx: 492, ely: 1206, wlx: 498, wly: 1338, erx: 716, ery: 1212, wrx: 578, wry: 1352, klx: 418, kly: 1392, alx: 402, aly: 1652, krx: 520, kry: 1404, arx: 506, ary: 1662, ph: 0 },
+  relaxed: { hx: 640, hy: 926, hr: -5, nx: 632, ny: 1004, slx: 542, sly: 1036, srx: 724, sry: 1040, hlx: 550, hly: 1338, hrx: 662, hry: 1344,
+    elx: 504, ely: 1214, wlx: 430, wly: 1382, erx: 706, ery: 1226, wrx: 534, wry: 1396, klx: 418, kly: 1392, alx: 402, aly: 1652, krx: 520, kry: 1404, arx: 506, ary: 1662, ph: 0 },
+};
+// [time the blend starts, blend length, pose]
+const PKEYS = [[0, 0, "neutral"], [C.s12 - 0.25, 0.45, "temple"], [C.s14 - 0.15, 0.4, "phone"], [C.s15 + 0.25, 1.0, "slump"],
+  [24.45, 0.45, "watch"], [C.s21 - 0.3, 0.3, "watch"], [36.1, 0.7, "relaxed"]];
+function poseAt(t) {
+  let cur = POSES[PKEYS[0][2]], out = Object.assign({}, cur);
+  for (let i = 1; i < PKEYS.length; i++) {
+    const [t0, d, name] = PKEYS[i];
+    if (t < t0) break;
+    const p = d > 0 ? sm((t - t0) / d) : 1, nxt = POSES[name], o = {};
+    for (const k in out) o[k] = lerp(out[k], nxt[k], p);
+    out = o;
+  }
+  return out;
+}
+const S = (id) => document.getElementById(id);
+const pt = (x, y) => `${x.toFixed(1)} ${y.toFixed(1)}`;
+function drawFig(p, t) {
+  // breathing + exhale
+  const br = Math.sin(t * 2 * Math.PI / 3.6) * 2.4;
+  const ex = 9 * Math.exp(-Math.pow((t - (C.s15 + 0.7)) / 0.5, 2));
+  const up = (y) => y + br * 0.6 + ex;
+  const sl = [p.slx, up(p.sly)], sr = [p.srx, up(p.sry)], n = [p.nx, up(p.ny)];
+  const hl = [p.hlx, p.hly], hr = [p.hrx, p.hry];
+  // stool
+  const sx = (hl[0] + hr[0]) / 2 + 6, sy = 1362;
+  S("sseat").setAttribute("cx", sx); S("sseat").setAttribute("cy", sy);
+  S("sring").setAttribute("cx", sx); S("sring").setAttribute("cy", 1580);
+  const L = (id, x1, y1, x2, y2) => { const e = S(id); e.setAttribute("x1", x1); e.setAttribute("y1", y1); e.setAttribute("x2", x2); e.setAttribute("y2", y2); };
+  L("sl1", sx - 92, sy + 6, sx - 120, 1724); L("sl2", sx + 92, sy + 6, sx + 120, 1724); L("sl3", sx + 4, sy + 10, sx + 8, 1700);
+  // legs
+  S("legR").setAttribute("d", `M${pt(hr[0], hr[1])} L${pt(p.krx, p.kry)}`);
+  S("shinR").setAttribute("d", `M${pt(p.krx, p.kry)} L${pt(p.arx, p.ary)}`);
+  S("legL").setAttribute("d", `M${pt(hl[0], hl[1])} L${pt(p.klx, p.kly)}`);
+  S("shinL").setAttribute("d", `M${pt(p.klx, p.kly)} L${pt(p.alx, p.aly)}`);
+  S("foldL").setAttribute("d", `M${pt(p.klx + 8, p.kly + 40)} Q${pt(p.klx - 4, p.kly + 120)} ${pt(p.alx + 6, p.aly - 70)}`);
+  const shoe = (id, sid, ax, ay) => { const e = S(id), s = S(sid);
+    e.setAttribute("cx", ax - 26); e.setAttribute("cy", ay + 26); e.setAttribute("rx", 60); e.setAttribute("ry", 27); e.setAttribute("transform", `rotate(-6 ${ax - 26} ${ay + 26})`);
+    s.setAttribute("cx", ax - 26); s.setAttribute("cy", ay + 44); s.setAttribute("rx", 62); s.setAttribute("ry", 10); };
+  shoe("shoeR", "soleR", p.arx, p.ary); shoe("shoeL", "soleL", p.alx, p.aly);
+  // torso
+  const tor = `M${pt(sl[0] - 8, sl[1] + 34)} C${pt(sl[0] - 10, sl[1] - 6)} ${pt(sl[0] + 12, sl[1] - 18)} ${pt(n[0] - 42, n[1] + 4)} L${pt(n[0] + 42, n[1] + 4)} C${pt(sr[0] - 12, sr[1] - 18)} ${pt(sr[0] + 10, sr[1] - 6)} ${pt(sr[0] + 8, sr[1] + 34)} L${pt(hr[0] + 22, hr[1] - 6)} Q${pt((hl[0] + hr[0]) / 2, hr[1] + 26)} ${pt(hl[0] - 22, hl[1] - 6)} Z`;
+  S("torso").setAttribute("d", tor);
+  S("hem").setAttribute("d", `M${pt(hl[0] - 14, hl[1] - 14)} Q${pt((hl[0] + hr[0]) / 2, hr[1] + 14)} ${pt(hr[0] + 14, hr[1] - 14)}`);
+  S("neck").setAttribute("x", n[0] - 22); S("neck").setAttribute("y", n[1] - 52);
+  S("collar").setAttribute("d", `M${pt(n[0] - 36, n[1] + 2)} Q${pt(n[0], n[1] + 28)} ${pt(n[0] + 36, n[1] + 2)}`);
+  // head
+  const hx = p.hx, hy = up(p.hy);
+  S("head").setAttribute("cx", hx); S("head").setAttribute("cy", hy);
+  S("earL").setAttribute("cx", hx - 47); S("earL").setAttribute("cy", hy + 6);
+  S("earR").setAttribute("cx", hx + 47); S("earR").setAttribute("cy", hy + 6);
+  S("hair").setAttribute("d", `M${pt(hx - 52, hy - 6)} C${pt(hx - 56, hy - 66)} ${pt(hx - 12, hy - 76)} ${pt(hx + 6, hy - 70)} C${pt(hx + 40, hy - 72)} ${pt(hx + 58, hy - 44)} ${pt(hx + 52, hy - 4)} C${pt(hx + 44, hy - 34)} ${pt(hx + 20, hy - 46)} ${pt(hx - 4, hy - 44)} C${pt(hx - 28, hy - 44)} ${pt(hx - 44, hy - 30)} ${pt(hx - 52, hy - 6)} Z`);
+  S("beard").setAttribute("d", `M${pt(hx - 44, hy + 10)} C${pt(hx - 40, hy + 52)} ${pt(hx - 18, hy + 64)} ${pt(hx, hy + 64)} C${pt(hx + 18, hy + 64)} ${pt(hx + 40, hy + 52)} ${pt(hx + 44, hy + 10)} C${pt(hx + 30, hy + 30)} ${pt(hx - 30, hy + 30)} ${pt(hx - 44, hy + 10)} Z`);
+  S("headg").setAttribute("transform", `rotate(${p.hr.toFixed(2)} ${n[0]} ${n[1] - 20})`);
+  // arms
+  const sR = [sr[0] - 16, sr[1] + 22], sL = [sl[0] + 16, sl[1] + 22];
+  S("uarmR").setAttribute("d", `M${pt(sR[0], sR[1])} L${pt(p.erx, up(p.ery))}`);
+  S("farmR").setAttribute("d", `M${pt(p.erx, up(p.ery))} L${pt(p.wrx, p.wry)}`);
+  S("uarmL").setAttribute("d", `M${pt(sL[0], sL[1])} L${pt(p.elx, up(p.ely))}`);
+  S("farmL").setAttribute("d", `M${pt(p.elx, up(p.ely))} L${pt(p.wlx, p.wly)}`);
+  S("handR").setAttribute("cx", p.wrx); S("handR").setAttribute("cy", p.wry);
+  S("handL").setAttribute("cx", p.wlx); S("handL").setAttribute("cy", p.wly);
+  // small phone in hands
+  const mx = (p.wlx + p.wrx) / 2, my = (p.wly + p.wry) / 2 - 30;
+  S("mph").setAttribute("x", mx - 20); S("mph").setAttribute("y", my - 35);
+  S("mphs").setAttribute("x", mx - 16); S("mphs").setAttribute("y", my - 29);
+  S("mphone").setAttribute("opacity", clamp(p.ph * 1.4 - 0.2).toFixed(3));
+}
+
+/* ================= studio bubbles ================= */
+const chipEls = [0, 1, 2, 3].map((i) => S("chip" + i));
+const mcEls = Array.from({ length: 10 }, (_, i) => S("mc" + i));
+let sizes = null;
+function measure() { sizes = { chip: chipEls.map((e) => [e.offsetWidth, e.offsetHeight]), mc: mcEls.map((e) => [e.offsetWidth, e.offsetHeight]) }; }
+const CHIP_TARGET = [[236, 806], [796, 760], [226, 1086], [812, 1046]];
+const PH_IN = [520, 672];
+function placeEl(el, wh, x, y, sc, op, rot = 0, z = 5, blur = 0) {
+  el.style.transform = `translate(${(x - wh[0] / 2).toFixed(1)}px, ${(y - wh[1] / 2).toFixed(1)}px) scale(${sc.toFixed(3)}) rotate(${rot.toFixed(2)}deg)`;
+  el.style.opacity = op.toFixed(3); el.style.zIndex = z;
+  el.style.filter = blur > 0.05 ? `blur(${blur.toFixed(2)}px)` : "none";
+}
+function swarmAngle(t) {
+  const a = C.s12, b = C.s14, c = C.s15;
+  if (t < a) return 0;
+  if (t < b) return 1.55 * (t - a);
+  const A1 = 1.55 * (b - a);
+  if (t < c) return A1 + 0.45 * (t - b);
+  const A2 = A1 + 0.45 * (c - b);
+  return A2 + 0.45 * 0.3 * (1 - Math.exp(-(t - c) / 0.3)); // eases to a stop: the freeze
+}
+const VOFF = [-360, -210, -70, 70, 210, -290, -140, 0, 140, 300];
+function renderBubbles(t) {
+  if (!sizes) measure();
+  chipEls.forEach((el, i) => {
+    const tA = K.CHIP_T[i];
+    if (t < tA - 0.02 || t > C.s5 + 0.1) { el.style.opacity = 0; return; }
+    const p = prog(t, tA, 0.5), q = eOutBack(p, 1.4);
+    const [tx, ty] = CHIP_TARGET[i];
+    const x = lerp(PH_IN[0], tx, q) + Math.sin(t * 1.3 + i * 1.9) * 8;
+    const y = lerp(PH_IN[1], ty, q) + Math.sin(t * 1.6 + i * 2.3) * 10;
+    placeEl(el, sizes.chip[i], x, y, lerp(0.35, 1, eOutC(p)), clamp((t - tA) / 0.1), Math.sin(t * 1.1 + i) * 2.2, 6);
+  });
+  mcEls.forEach((el, i) => {
+    const tA = C.s12 + i * 0.055;
+    if (t < tA - 0.02 || t > C.s15 + 1.4) { el.style.opacity = 0; return; }
+    const th = i * (2 * Math.PI / 10) + swarmAngle(t);
+    const depth = Math.sin(th);
+    const ox = 540 + 300 * Math.cos(th), oy = 1110 + VOFF[i] + 110 * depth;
+    const p = eOutC(prog(t, tA, 0.42));
+    const x = lerp(600, ox, p), y = lerp(700, oy, p);
+    let op = clamp((t - tA) / 0.08) * (depth > 0 ? 1 : 0.78);
+    if (t > C.s14) op *= lerp(1, 0.6, prog(t, C.s14, 0.4));
+    const fade = prog(t, C.s15 + 0.3, 1.0);
+    op *= 1 - fade;
+    placeEl(el, sizes.mc[i], x, y, (0.8 + 0.22 * (depth + 1) / 2) * lerp(0.4, 1, p), op, Math.cos(th) * 4, depth > 0 ? 7 : 2, fade * 10);
+  });
+}
+
+/* ================= rim light + focus ================= */
+function renderStudio(t) {
+  const g = sm(prog(t, 24.55, 0.7));
+  const r = Math.round(lerp(150, 120, g)), gg = Math.round(lerp(190, 255, g)), b = Math.round(lerp(255, 140, g));
+  S("figwrap").style.filter = `drop-shadow(0 -2px 2px rgba(${r},${gg},${b},0.9)) drop-shadow(0 0 22px rgba(${r},${gg},${b},0.32))`;
+  drawFig(poseAt(t), t);
+}
+
+/* ================= THREE.js objects ================= */
+let R3 = null;
+function build3D() {
+  const canvas = S("gl");
+  const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true });
+  renderer.setPixelRatio(1); renderer.setSize(1080, 1920, false);
+  renderer.outputEncoding = THREE.sRGBEncoding; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+  renderer.setClearColor(0x000000, 0);
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(30, 1080 / 1920, 0.1, 100);
+  camera.position.set(0, 0.5, 10); camera.lookAt(0, -0.15, 0);
+  // studio environment for reflections
+  const env = new THREE.Scene();
+  const panel = (w, h, x, y, z, ry, rx, I) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(I, I, I), side: THREE.DoubleSide })); m.position.set(x, y, z); m.rotation.y = ry; m.rotation.x = rx; env.add(m); };
+  env.background = new THREE.Color(0x15161a);
+  panel(8, 3, 0, 6, 0, 0, Math.PI / 2, 3.2); panel(2, 8, -6, 1, 1, Math.PI / 2, 0, 2.2); panel(2, 8, 6, 1, -1, -Math.PI / 2, 0, 1.4);
+  panel(10, 2, 0, -1, -7, 0, 0, 0.8); panel(3, 3, 3, 2, 7, Math.PI, 0, 1.8);
+  const pm = new THREE.PMREMGenerator(renderer);
+  scene.environment = pm.fromScene(env, 0.03).texture;
+  const key = new THREE.DirectionalLight(0xfff1e0, 1.6); key.position.set(-3, 5, 6); scene.add(key);
+  const rim = new THREE.DirectionalLight(0xdfe9ff, 1.2); rim.position.set(4, 3, -5); scene.add(rim);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x404050, 0.55));
+  const Y = -0.15;
+  const chrome = new THREE.MeshStandardMaterial({ color: 0xe6e8ee, metalness: 1, roughness: 0.2, envMapIntensity: 1.3 });
+
+  // --- plate + cutlery
+  const plate = new THREE.Group();
+  const prof = [[0, 0], [0.86, 0], [0.92, 0.03], [0.98, 0.1], [1.14, 0.17], [1.2, 0.19], [1.19, 0.215], [1.12, 0.2], [0.97, 0.15], [0.88, 0.075], [0, 0.065]].map(([x, y]) => new THREE.Vector2(x, y));
+  const porcelain = new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.16, clearcoat: 1, clearcoatRoughness: 0.06, envMapIntensity: 1.1 });
+  plate.add(new THREE.Mesh(new THREE.LatheGeometry(prof, 120), porcelain));
+  const rimLine = new THREE.Mesh(new THREE.TorusGeometry(1.06, 0.012, 8, 120), new THREE.MeshStandardMaterial({ color: 0xd9a441, metalness: 1, roughness: 0.25 }));
+  rimLine.rotation.x = Math.PI / 2; rimLine.position.y = 0.165; plate.add(rimLine);
+  const fork = new THREE.Group();
+  fork.add(new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.035, 1.25), chrome));
+  const fneck = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.03, 0.22), chrome); fneck.position.z = -0.72; fork.add(fneck);
+  for (let k = 0; k < 4; k++) { const tine = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.03, 0.42), chrome); tine.position.set(-0.075 + k * 0.05, 0, -1.03); fork.add(tine); }
+  fork.position.set(-1.48, 0.02, 0.1); plate.add(fork);
+  const knife = new THREE.Group();
+  const kh = new THREE.Mesh(new THREE.BoxGeometry(0.15, 0.05, 0.8), chrome); kh.position.z = 0.35; knife.add(kh);
+  const bs = new THREE.Shape(); bs.moveTo(-0.08, 0); bs.lineTo(0.08, 0); bs.lineTo(0.08, 0.86); bs.quadraticCurveTo(0.06, 1.02, -0.08, 1.02); bs.lineTo(-0.08, 0);
+  const blade = new THREE.Mesh(new THREE.ExtrudeGeometry(bs, { depth: 0.02, bevelEnabled: false }), chrome); blade.rotation.x = Math.PI / 2; blade.position.set(0, 0.0, -0.05); blade.rotation.z = Math.PI; knife.add(blade);
+  knife.position.set(1.48, 0.02, 0.1); plate.add(knife);
+  const plateRoot = new THREE.Group(); plateRoot.add(plate); plateRoot.position.y = Y; scene.add(plateRoot);
+
+  // --- glass house
+  const house = new THREE.Group();
+  const glass = new THREE.MeshPhysicalMaterial({ color: 0xeafffb, roughness: 0.04, metalness: 0, transparent: true, opacity: 0.3, clearcoat: 1, envMapIntensity: 2.2, side: THREE.DoubleSide, depthWrite: false });
+  const edgeMat = new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.95 });
+  const addGlass = (geo, x, y, z) => { const m = new THREE.Mesh(geo, glass); m.position.set(x, y, z); house.add(m); const e = new THREE.LineSegments(new THREE.EdgesGeometry(geo), edgeMat); e.position.set(x, y, z); house.add(e); return m; };
+  addGlass(new THREE.BoxGeometry(1.6, 1.05, 1.15), 0, 0, 0);
+  const rs = new THREE.Shape(); rs.moveTo(-0.92, 0); rs.lineTo(0.92, 0); rs.lineTo(0, 0.72); rs.lineTo(-0.92, 0);
+  const roofGeo = new THREE.ExtrudeGeometry(rs, { depth: 1.27, bevelEnabled: false }); roofGeo.translate(0, 0, -0.635);
+  addGlass(roofGeo, 0, 0.525, 0);
+  addGlass(new THREE.BoxGeometry(0.2, 0.42, 0.2), 0.45, 1.0, -0.1);
+  const warm = new THREE.MeshBasicMaterial({ color: 0xffd38a, transparent: true, opacity: 0.9 });
+  const glow = new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.55, 0.6), new THREE.MeshBasicMaterial({ color: 0xfff0c8, transparent: true, opacity: 0.35 })); glow.position.y = -0.1; house.add(glow);
+  const door = new THREE.Mesh(new THREE.PlaneGeometry(0.28, 0.5), warm); door.position.set(0.0, -0.27, 0.58); house.add(door);
+  const w1 = new THREE.Mesh(new THREE.PlaneGeometry(0.28, 0.24), warm); w1.position.set(-0.48, 0.08, 0.58); house.add(w1);
+  const w2 = w1.clone(); w2.position.x = 0.48; house.add(w2);
+  const houseRoot = new THREE.Group(); houseRoot.add(house); houseRoot.position.y = Y - 0.1; scene.add(houseRoot);
+
+  // --- folded shirt
+  const shirt = new THREE.Group();
+  const fabric = new THREE.MeshPhysicalMaterial({ color: 0xfbf7f2, roughness: 0.62, sheen: 1, sheenColor: new THREE.Color(0xffd6e2), sheenRoughness: 0.5, clearcoat: 0.15 });
+  const rr = (w, h, r) => { const s = new THREE.Shape(); s.moveTo(-w / 2 + r, -h / 2); s.lineTo(w / 2 - r, -h / 2); s.quadraticCurveTo(w / 2, -h / 2, w / 2, -h / 2 + r); s.lineTo(w / 2, h / 2 - r); s.quadraticCurveTo(w / 2, h / 2, w / 2 - r, h / 2); s.lineTo(-w / 2 + r, h / 2); s.quadraticCurveTo(-w / 2, h / 2, -w / 2, h / 2 - r); s.lineTo(-w / 2, -h / 2 + r); s.quadraticCurveTo(-w / 2, -h / 2, -w / 2 + r, -h / 2); return s; };
+  shirt.add(new THREE.Mesh(new THREE.ExtrudeGeometry(rr(1.55, 1.75, 0.16), { depth: 0.2, bevelEnabled: true, bevelSize: 0.06, bevelThickness: 0.06, bevelSegments: 6, curveSegments: 12 }), fabric));
+  const collarMat = new THREE.MeshPhysicalMaterial({ color: 0xf2ece6, roughness: 0.55, sheen: 1, sheenColor: new THREE.Color(0xffc2d4) });
+  const band = new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.07, 16, 48, Math.PI), collarMat); band.rotation.z = Math.PI; band.position.set(0, 0.84, 0.3); band.scale.set(1, 0.55, 1); shirt.add(band);
+  const flap = new THREE.Shape(); flap.moveTo(0, 0); flap.lineTo(0.36, 0.06); flap.lineTo(0.06, -0.36); flap.lineTo(0, 0);
+  const fl = new THREE.Mesh(new THREE.ExtrudeGeometry(flap, { depth: 0.04, bevelEnabled: true, bevelSize: 0.02, bevelThickness: 0.02 }), collarMat); fl.position.set(0.02, 0.78, 0.3); shirt.add(fl);
+  const fr = fl.clone(); fr.scale.x = -1; fr.position.x = -0.02; shirt.add(fr);
+  const plk = new THREE.Mesh(new THREE.BoxGeometry(0.16, 1.2, 0.03), collarMat); plk.position.set(0, 0.0, 0.29); shirt.add(plk);
+  const btnMat = new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.2, clearcoat: 1 });
+  for (let k = 0; k < 4; k++) { const bt = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.02, 20), btnMat); bt.rotation.x = Math.PI / 2; bt.position.set(0, 0.45 - k * 0.3, 0.315); shirt.add(bt); }
+  const pocket = new THREE.Mesh(new THREE.ExtrudeGeometry(rr(0.34, 0.36, 0.05), { depth: 0.015, bevelEnabled: false }), collarMat); pocket.position.set(-0.42, 0.28, 0.29); shirt.add(pocket);
+  const fold = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.02, 0.02), new THREE.MeshStandardMaterial({ color: 0xe3d9d2, roughness: 0.8 })); fold.position.set(0, -0.48, 0.29); shirt.add(fold);
+  const shirtRoot = new THREE.Group(); shirtRoot.add(shirt); shirtRoot.position.y = Y; scene.add(shirtRoot);
+
+  // --- chrome truck
+  const truck = new THREE.Group();
+  const cargo = new THREE.Mesh(new THREE.BoxGeometry(1.9, 1.05, 0.95), chrome); cargo.position.set(-0.45, 0.62, 0); truck.add(cargo);
+  const cp = new THREE.Shape(); cp.moveTo(0, 0); cp.lineTo(0.82, 0); cp.lineTo(0.82, 0.5); cp.lineTo(0.56, 0.9); cp.lineTo(0, 0.9); cp.lineTo(0, 0);
+  const cabGeo = new THREE.ExtrudeGeometry(cp, { depth: 0.9, bevelEnabled: true, bevelSize: 0.04, bevelThickness: 0.04, bevelSegments: 3 }); cabGeo.translate(0, 0, -0.45);
+  const cab = new THREE.Mesh(cabGeo, chrome); cab.position.set(0.55, 0.1, 0); truck.add(cab);
+  const dark = new THREE.MeshPhysicalMaterial({ color: 0x0d1220, roughness: 0.05, metalness: 0.2, clearcoat: 1, envMapIntensity: 1.6 });
+  const win = new THREE.Mesh(new THREE.PlaneGeometry(0.42, 0.3), dark); win.position.set(1.0, 0.82, 0.497); truck.add(win);
+  const ws = new THREE.Mesh(new THREE.PlaneGeometry(0.46, 0.8), dark); ws.position.set(1.25, 0.8, 0); ws.rotation.y = Math.PI / 2; ws.rotation.x = 0; ws.rotation.z = 0; ws.rotateOnAxis(new THREE.Vector3(1, 0, 0), 0); ws.position.x = 1.25; truck.add(ws);
+  ws.rotation.set(0, Math.PI / 2, 0); ws.rotateX(-0.57);
+  const chassis = new THREE.Mesh(new THREE.BoxGeometry(2.95, 0.14, 0.8), new THREE.MeshStandardMaterial({ color: 0x1a1c22, roughness: 0.5, metalness: 0.4 })); chassis.position.set(-0.05, 0.08, 0); truck.add(chassis);
+  const lamp = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.1, 0.18), new THREE.MeshBasicMaterial({ color: 0xfff6d0 })); lamp.position.set(1.4, 0.38, 0.3); truck.add(lamp);
+  const lamp2 = lamp.clone(); lamp2.position.z = -0.3; truck.add(lamp2);
+  const tyre = new THREE.MeshStandardMaterial({ color: 0x141417, roughness: 0.75 });
+  const wheels = [];
+  [[-1.15, 0.48], [-0.55, 0.48], [0.95, 0.48], [-1.15, -0.48], [-0.55, -0.48], [0.95, -0.48]].forEach(([x, z]) => {
+    const wg = new THREE.Group();
+    const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.23, 0.23, 0.17, 32), tyre); tr.rotation.x = Math.PI / 2; wg.add(tr);
+    const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.18, 6), chrome); hub.rotation.x = Math.PI / 2; wg.add(hub);
+    wg.position.set(x, 0.02, z); truck.add(wg); wheels.push(wg);
+  });
+  const truckRoot = new THREE.Group(); truckRoot.add(truck); truck.position.set(0.1, -0.55, 0); truckRoot.position.y = Y; scene.add(truckRoot);
+
+  // --- cracked gear
+  const gear = new THREE.Group();
+  const stone = new THREE.MeshStandardMaterial({ color: 0x8d8d92, roughness: 0.82, metalness: 0.05 });
+  const rOf = (th) => { const ph = ((th * 10 / (2 * Math.PI)) % 1 + 1) % 1; if (ph < 0.05) return 0.8; if (ph < 0.15) return lerp(0.8, 1.0, (ph - 0.05) / 0.1); if (ph < 0.4) return 1.0; if (ph < 0.5) return lerp(1.0, 0.8, (ph - 0.4) / 0.1); return 0.8; };
+  const half = (a0, a1, jag) => {
+    const s = new THREE.Shape(); const N = 160;
+    for (let k = 0; k <= N; k++) { const th = lerp(a0, a1, k / N), r = rOf(th); k ? s.lineTo(r * Math.cos(th), r * Math.sin(th)) : s.moveTo(r * Math.cos(th), r * Math.sin(th)); }
+    for (let k = 1; k <= 5; k++) { const r = lerp(0.8, 0.34, k / 5), th = a1 + (k % 2 ? jag : -jag); s.lineTo(r * Math.cos(th), r * Math.sin(th)); }
+    for (let k = 0; k <= 40; k++) { const th = lerp(a1, a0, k / 40); s.lineTo(0.34 * Math.cos(th), 0.34 * Math.sin(th)); }
+    for (let k = 1; k <= 5; k++) { const r = lerp(0.34, 0.8, k / 5), th = a0 + (k % 2 ? -jag : jag); s.lineTo(r * Math.cos(th), r * Math.sin(th)); }
+    return new THREE.Mesh(new THREE.ExtrudeGeometry(s, { depth: 0.34, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.03, bevelSegments: 2, curveSegments: 4 }), stone);
+  };
+  const gA = half(0.35, 3.55, 0.05), gB = half(3.55, 0.35 + 2 * Math.PI, 0.05);
+  gA.position.set(-0.05, 0.05, 0); gA.rotation.z = 0.05; gB.position.set(0.06, -0.05, 0); gB.rotation.z = -0.06;
+  gear.add(gA, gB);
+  const debris = [];
+  for (let k = 0; k < 5; k++) { const d = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.07, 0.08), stone); d.position.set(Math.cos(k * 1.7 + 0.3) * 1.25, Math.sin(k * 2.3) * 0.9, 0.3); gear.add(d); debris.push(d); }
+  const gearRoot = new THREE.Group(); gearRoot.add(gear); gearRoot.position.y = Y + 0.05; scene.add(gearRoot);
+
+  // ---------- region objects ----------
+  const gloss = (c, extra = {}) => new THREE.MeshPhysicalMaterial(Object.assign({ color: c, roughness: 0.16, clearcoat: 1, clearcoatRoughness: 0.08, envMapIntensity: 1.2 }, extra));
+  const add = (g, m, x = 0, y = 0, z = 0) => { m.position.set(x, y, z); g.add(m); return m; };
+  const mkRoot = (inner, y = Y) => { const r = new THREE.Group(); r.add(inner); r.position.y = y; r.visible = false; scene.add(r); return r; };
+
+  // capsule (pharmacy)
+  const capsule = new THREE.Group();
+  const capHalf = (mat, dir) => { const h = new THREE.Group();
+    add(h, new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.62, 48), mat), 0, 0.31 * dir, 0);
+    const cap = add(h, new THREE.Mesh(new THREE.SphereGeometry(0.42, 48, 24, 0, Math.PI * 2, 0, Math.PI / 2), mat), 0, 0.62 * dir, 0); if (dir < 0) cap.rotation.x = Math.PI; return h; };
+  capsule.add(capHalf(gloss(0xffffff), 1), capHalf(gloss(0x12a06a), -1));
+  const tabletM = gloss(0xf7f7f2, { roughness: 0.35 });
+  const tab1 = add(capsule, new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.13, 40), tabletM), -1.05, 0.75, 0.3);
+  const tab2 = add(capsule, new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, 0.12, 40), tabletM), 1.0, -0.7, 0.2);
+  const capsuleRoot = mkRoot(capsule);
+
+  // dumbbell (gym)
+  const dumbbell = new THREE.Group();
+  const rubber = gloss(0x1c1e24, { roughness: 0.45, clearcoat: 0.4 });
+  const cyl = (r, h, m) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, 48), m); c.rotation.z = Math.PI / 2; return c; };
+  add(dumbbell, cyl(0.075, 1.9, chrome));
+  [-1, 1].forEach((s) => { add(dumbbell, cyl(0.52, 0.17, rubber), 0.5 * s); add(dumbbell, cyl(0.43, 0.15, rubber), 0.67 * s); add(dumbbell, cyl(0.12, 0.09, chrome), 0.8 * s); add(dumbbell, cyl(0.2, 0.03, chrome), 0.405 * s); });
+  const dumbbellRoot = mkRoot(dumbbell);
+
+  // car (car wash) with bubbles
+  const car = new THREE.Group();
+  const paint = gloss(0xf3f5f8, { metalness: 0.25, roughness: 0.22 });
+  const cpf = new THREE.Shape(); [[-1.2, 0.1], [1.2, 0.1], [1.22, 0.4], [0.8, 0.5], [0.36, 0.86], [-0.55, 0.86], [-0.98, 0.5], [-1.22, 0.45]].forEach(([x, y], i) => (i ? cpf.lineTo(x, y) : cpf.moveTo(x, y)));
+  const cg = new THREE.ExtrudeGeometry(cpf, { depth: 0.86, bevelEnabled: true, bevelSize: 0.06, bevelThickness: 0.06, bevelSegments: 4 }); cg.translate(0, 0, -0.43);
+  add(car, new THREE.Mesh(cg, paint));
+  const wsh = new THREE.Shape(); [[-0.9, 0.5], [0.72, 0.5], [0.34, 0.82], [-0.52, 0.82]].forEach(([x, y], i) => (i ? wsh.lineTo(x, y) : wsh.moveTo(x, y)));
+  const wg2 = new THREE.ExtrudeGeometry(wsh, { depth: 1.0, bevelEnabled: false }); wg2.translate(0, 0, -0.5);
+  add(car, new THREE.Mesh(wg2, dark));
+  const carWheels = [];
+  [[-0.72, 0.47], [0.72, 0.47], [-0.72, -0.47], [0.72, -0.47]].forEach(([x, z]) => { const w = new THREE.Group();
+    const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.23, 0.23, 0.16, 32), tyre); tr.rotation.x = Math.PI / 2; w.add(tr);
+    const hb = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.17, 10), chrome); hb.rotation.x = Math.PI / 2; w.add(hb);
+    add(car, w, x, 0.1, z); carWheels.push(w); });
+  const bubbleM = new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.02, transparent: true, opacity: 0.3, clearcoat: 1, envMapIntensity: 2.5, depthWrite: false });
+  const bubbles = [];
+  for (let k = 0; k < 9; k++) { const r = 0.08 + ((k * 37) % 10) / 70; const b = add(car, new THREE.Mesh(new THREE.SphereGeometry(r, 24, 16), bubbleM), -1.1 + k * 0.28, 0.85 + ((k * 53) % 7) / 16, ((k * 29) % 9) / 10 - 0.45); b.userData.y0 = b.position.y; bubbles.push(b); }
+  const carRoot = mkRoot(car, Y - 0.3);
+
+  // coffee cup (cafe)
+  const cup = new THREE.Group();
+  const porc2 = porcelain.clone(); porc2.side = THREE.DoubleSide;
+  const cupProf = [[0, 0.1], [0.42, 0.12], [0.54, 0.72], [0.57, 0.76], [0.62, 0.76], [0.6, 0.7], [0.46, 0.04], [0.38, 0], [0, 0]].map(([x, y]) => new THREE.Vector2(x, y));
+  add(cup, new THREE.Mesh(new THREE.LatheGeometry(cupProf, 96), porc2));
+  add(cup, new THREE.Mesh(new THREE.CylinderGeometry(0.53, 0.53, 0.02, 64), gloss(0x5a3216, { roughness: 0.25 })), 0, 0.64, 0);
+  add(cup, new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.03, 12, 32), gloss(0xe9d7bd)), 0, 0.655, 0).rotation.x = Math.PI / 2;
+  const handle = add(cup, new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.055, 16, 40, Math.PI * 1.25), porcelain), 0.6, 0.4, 0); handle.rotation.z = -Math.PI * 0.62;
+  const saucerProf = [[0, 0], [0.95, 0.02], [1.05, 0.1], [1.0, 0.12], [0.62, 0.06], [0, 0.05]].map(([x, y]) => new THREE.Vector2(x, y));
+  add(cup, new THREE.Mesh(new THREE.LatheGeometry(saucerProf, 96), porc2), 0, -0.06, 0);
+  const cupRoot = mkRoot(cup, Y - 0.3);
+
+  // scissors (salon)
+  const scissors = new THREE.Group();
+  const handleM = gloss(0x101216, { roughness: 0.3 });
+  const arm = (side) => { const a = new THREE.Group();
+    const bs2 = new THREE.Shape(); bs2.moveTo(-0.08, 0.07); bs2.lineTo(1.35, 0.01); bs2.lineTo(1.35, -0.01); bs2.lineTo(-0.08, -0.07); bs2.lineTo(-0.08, 0.07);
+    add(a, new THREE.Mesh(new THREE.ExtrudeGeometry(bs2, { depth: 0.04, bevelEnabled: true, bevelSize: 0.015, bevelThickness: 0.01 }), chrome), 0, 0, side * 0.03);
+    const sh = add(a, new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.08, 0.05), chrome), -0.36, -side * 0.08, side * 0.03); sh.rotation.z = side * 0.28;
+    add(a, new THREE.Mesh(new THREE.TorusGeometry(0.24, 0.07, 16, 48), handleM), -0.82, -side * 0.28, side * 0.03);
+    return a; };
+  const armA = arm(1), armB = arm(-1); scissors.add(armA, armB);
+  add(scissors, new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.16, 16), chrome)).rotation.x = Math.PI / 2;
+  const scissorsRoot = mkRoot(scissors);
+
+  // hard hat (construction)
+  const hat = new THREE.Group();
+  const hatM = gloss(0xf2a000, { roughness: 0.36, envMapIntensity: 0.7 });
+  const hp = []; for (let k = 0; k <= 24; k++) { const a = (k / 24) * Math.PI / 2; hp.push(new THREE.Vector2(0.78 * Math.cos(a), 0.74 * Math.sin(a))); }
+  hp.reverse(); hp.push(new THREE.Vector2(0.78, -0.02), new THREE.Vector2(1.08, -0.06), new THREE.Vector2(1.1, -0.1), new THREE.Vector2(0.76, -0.08));
+  add(hat, new THREE.Mesh(new THREE.LatheGeometry(hp, 96), new THREE.MeshPhysicalMaterial({ color: 0xf2a000, roughness: 0.36, clearcoat: 1, envMapIntensity: 0.7, side: THREE.DoubleSide })));
+  const ridge = add(hat, new THREE.Mesh(new THREE.TorusGeometry(0.75, 0.055, 12, 64, Math.PI), hatM)); ridge.rotation.y = Math.PI / 2;
+  const hatRoot = mkRoot(hat, Y - 0.25);
+
+  // key (lettings)
+  const keyObj = new THREE.Group();
+  add(keyObj, new THREE.Mesh(new THREE.TorusGeometry(0.36, 0.12, 24, 64), chrome), -0.95, 0, 0);
+  add(keyObj, new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.16, 0.1), chrome), 0.2, 0, 0);
+  [[0.62, 0.22], [0.8, 0.14], [0.96, 0.26]].forEach(([x, h]) => add(keyObj, new THREE.Mesh(new THREE.BoxGeometry(0.12, h, 0.1), chrome), x, -0.08 - h / 2, 0));
+  const tagS = rr(0.42, 0.62, 0.1); const tag = add(keyObj, new THREE.Mesh(new THREE.ExtrudeGeometry(tagS, { depth: 0.05, bevelEnabled: true, bevelSize: 0.02, bevelThickness: 0.02 }), gloss(0x2ec4b6)), -1.15, -0.62, -0.03); tag.rotation.z = 0.35;
+  add(keyObj, new THREE.Mesh(new THREE.TorusGeometry(0.1, 0.025, 10, 32), chrome), -1.2, -0.3, 0);
+  const keyRoot = mkRoot(keyObj);
+
+  // tooth (dental)
+  const tooth = new THREE.Group();
+  const enamel = gloss(0xfdfbf6, { roughness: 0.1 });
+  const crown = add(tooth, new THREE.Mesh(new THREE.SphereGeometry(0.62, 64, 48), enamel), 0, 0.42, 0); crown.scale.set(1, 0.72, 0.85);
+  [-0.26, 0.26].forEach((x) => add(tooth, new THREE.Mesh(new THREE.SphereGeometry(0.3, 32, 24), enamel), x, 0.66, 0));
+  add(tooth, new THREE.Mesh(new THREE.CylinderGeometry(0.52, 0.42, 0.45, 48), enamel), 0, 0.12, 0);
+  [-1, 1].forEach((s) => { const r = add(tooth, new THREE.Mesh(new THREE.ConeGeometry(0.22, 1.0, 32), enamel), 0.24 * s, -0.5, 0); r.rotation.z = Math.PI - s * 0.12; });
+  const toothRoot = mkRoot(tooth, Y + 0.05);
+
+  // wrench (auto repair)
+  const wrench = new THREE.Group();
+  add(wrench, new THREE.Mesh(new THREE.ExtrudeGeometry(rr(1.9, 0.3, 0.14), { depth: 0.1, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.03 }), chrome), -0.3, 0, -0.05);
+  const hs = new THREE.Shape(); const R0 = 0.44, a0 = Math.asin(0.16 / R0);
+  for (let k = 0; k <= 48; k++) { const a = lerp(a0, 2 * Math.PI - a0, k / 48); const x = R0 * Math.cos(a), y = R0 * Math.sin(a); k ? hs.lineTo(x, y) : hs.moveTo(x, y); }
+  hs.lineTo(0.02, -0.16); hs.lineTo(0.02, 0.16); hs.lineTo(R0 * Math.cos(a0), 0.16);
+  add(wrench, new THREE.Mesh(new THREE.ExtrudeGeometry(hs, { depth: 0.12, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.03 }), chrome), 0.86, 0, -0.06);
+  add(wrench, new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.05, 12, 32), dark), -1.1, 0, 0.06);
+  const nut = add(wrench, new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.14, 6), chrome), -0.8, 0.8, 0.2); nut.rotation.x = Math.PI / 2;
+  const wrenchRoot = mkRoot(wrench);
+
+  // ---------- registry: each object = root + its motion from local time u ----------
+  const spinIn = (root, inner, s0, s1, rx, ry0, ry1, spin, yb, amp = 0.04) => (u) => { const p = eOutC(u / 0.7);
+    root.scale.setScalar(lerp(s0, s1, p)); inner.rotation.set(rx, lerp(ry0, ry1, p) + u * spin, inner.rotation.z); root.position.y = yb + Math.sin(u * 2.2) * amp; };
+  const OBJ = {
+    plate: { root: plateRoot, anim: (u) => { const p = eOutC(u / 0.7); plateRoot.scale.setScalar(lerp(0.45, 0.82, p)); plate.rotation.set(0.95, lerp(-2.6, 0, p) + u * 0.25, 0); plateRoot.position.y = -0.15 + Math.sin(u * 2) * 0.03; } },
+    house: { root: houseRoot, anim: (u) => { const p = eOutC(u / 0.7); houseRoot.scale.setScalar(lerp(0.5, 1.0, p)); house.rotation.set(0.28, lerp(-1.9, -0.55, p) + u * 0.32, 0); houseRoot.position.y = -0.25 + Math.sin(u * 2.2) * 0.04; } },
+    shirt: { root: shirtRoot, anim: (u) => { const p = eOutC(u / 0.7); shirtRoot.scale.setScalar(lerp(0.5, 0.95, p)); shirt.rotation.set(-0.55 + Math.sin(u * 1.8) * 0.05, lerp(1.2, 0, p) + Math.sin(u * 1.3) * 0.12, lerp(0.4, -0.08, p)); shirtRoot.position.y = -0.1 + Math.sin(u * 2.4) * 0.06; } },
+    truck: { root: truckRoot, anim: (u) => { const p = eOutC(u / 0.85); const x = lerp(-5.2, 0, p); truckRoot.position.x = x; truckRoot.scale.setScalar(0.78);
+      truck.rotation.set(0.12, -0.62, 0); truck.position.y = -0.55 + Math.abs(Math.sin(u * 14)) * 0.02 * (1 - p); wheels.forEach((w) => (w.rotation.z = -(x + 5.2) / 0.23)); } },
+    capsule: { root: capsuleRoot, anim: (u) => { const p = eOutC(u / 0.7); capsuleRoot.scale.setScalar(lerp(0.5, 1.0, p)); capsule.rotation.set(0.25, lerp(-2.4, 0, p) + u * 0.5, 0.85 + Math.sin(u * 1.5) * 0.08);
+      tab1.rotation.set(0.9 + u, u * 0.7, 0); tab2.rotation.set(-0.6 - u * 0.8, u, 0.4); capsuleRoot.position.y = Y + Math.sin(u * 2.2) * 0.05; } },
+    dumbbell: { root: dumbbellRoot, anim: (u) => { const p = eOutC(u / 0.7); dumbbellRoot.scale.setScalar(lerp(0.5, 1.0, p)); dumbbell.rotation.set(0.3, lerp(-2.2, -0.55, p) + u * 0.35, 0.18); dumbbellRoot.position.y = Y + lerp(-0.6, 0, eOutBack(prog(u, 0, 0.6), 2)) + Math.sin(u * 2.4) * 0.04; } },
+    car: { root: carRoot, anim: (u) => { const p = eOutC(u / 0.85); const x = lerp(-5.0, 0, p); carRoot.position.x = x; carRoot.scale.setScalar(1.0);
+      car.rotation.set(0.14, -0.55, 0); carWheels.forEach((w) => (w.rotation.z = -(x + 5) / 0.23));
+      bubbles.forEach((b, k) => { b.position.y = b.userData.y0 + ((u * 0.25 + k * 0.11) % 0.35); b.scale.setScalar(0.6 + 0.4 * eOutC(prog(u, 0.3 + k * 0.05, 0.4))); }); } },
+    cup: { root: cupRoot, anim: (u) => { const p = eOutC(u / 0.7); cupRoot.scale.setScalar(lerp(0.6, 1.05, p)); cup.rotation.set(0.42, lerp(-2.0, -0.4, p) + u * 0.3, 0); cupRoot.position.y = Y - 0.12 + Math.sin(u * 2) * 0.03; } },
+    scissors: { root: scissorsRoot, anim: (u) => { const p = eOutC(u / 0.7); scissorsRoot.scale.setScalar(lerp(0.5, 1.0, p)); scissors.rotation.set(0.4, lerp(-1.8, -0.2, p) + Math.sin(u) * 0.15, 0.55);
+      const o = 0.12 + 0.2 * Math.abs(Math.sin(u * 4.2)); armA.rotation.z = o; armB.rotation.z = -o; scissorsRoot.position.y = Y + Math.sin(u * 2.2) * 0.04; } },
+    hardhat: { root: hatRoot, anim: (u) => { const p = eOutC(u / 0.7); hatRoot.scale.setScalar(lerp(0.5, 0.95, p)); hat.rotation.set(0.5 + Math.sin(u * 1.6) * 0.05, lerp(-2.2, -0.3, p) + u * 0.3, 0.1);
+      hatRoot.position.y = Y + 0.02 + lerp(1.2, 0, eOutBack(prog(u, 0, 0.55), 1.8)); } },
+    key: { root: keyRoot, anim: (u) => { const p = eOutC(u / 0.7); keyRoot.scale.setScalar(lerp(0.5, 1.0, p)); keyObj.rotation.set(0.45, lerp(-2.4, -0.35, p) + u * 0.45, -0.3 + Math.sin(u * 1.7) * 0.06); keyRoot.position.y = Y + Math.sin(u * 2.2) * 0.05; } },
+    tooth: { root: toothRoot, anim: (u) => { const p = eOutC(u / 0.7); toothRoot.scale.setScalar(lerp(0.5, 1.05, p)); tooth.rotation.set(0.2, lerp(-2.2, -0.3, p) + u * 0.45, 0.05); toothRoot.position.y = Y + 0.05 + Math.sin(u * 2.2) * 0.05; } },
+    wrench: { root: wrenchRoot, anim: (u) => { const p = eOutC(u / 0.7); wrenchRoot.scale.setScalar(lerp(0.5, 0.95, p)); wrench.rotation.set(0.35, lerp(-2.0, -0.3, p) + Math.sin(u * 1.2) * 0.12, 0.62 + Math.sin(u * 1.5) * 0.05);
+      nut.rotation.y = u * 2; wrenchRoot.position.y = Y + Math.sin(u * 2.2) * 0.04; } },
+  };
+  plateRoot.visible = houseRoot.visible = shirtRoot.visible = truckRoot.visible = false;
+  R3 = { renderer, scene, camera, OBJ, gearRoot, gear, debris };
+}
+function render3D(t) {
+  if (!R3) return;
+  const { renderer, scene, camera, OBJ } = R3;
+  const W = [[C.s8, C.s9], [C.s9, C.s10], [C.s10, C.s11], [C.s11, C.s12]];
+  for (const k in OBJ) OBJ[k].root.visible = false;
+  K.OBJS.forEach((name, i) => { const [a, b] = W[i]; if (t >= a && t < b) { OBJ[name].root.visible = true; OBJ[name].anim(t - a); } });
+  R3.gearRoot.visible = t >= C.s13 && t < C.s14;
+  if (R3.gearRoot.visible) { const u = t - C.s13, p = eOutC(u / 0.5);
+    R3.gearRoot.scale.setScalar(lerp(0.6, 1.08, p)); R3.gear.rotation.set(0.35, -0.3, u * 0.5);
+    R3.debris.forEach((d, k) => { d.position.z = 0.3 + u * 0.15 * (k + 1); d.rotation.set(u * 2 + k, u * 1.5, 0); }); }
+  renderer.render(scene, camera);
+}
+
+/* ================= GSAP timeline ================= */
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+// kinetic words
+$$(".tg .w").forEach((w) => {
+  const t = parseFloat(w.dataset.t);
+  const acc = w.classList.contains("acc");
+  if (t <= 0.01) { tl.set(w, { opacity: 1 }, 0); return; }
+  if (acc) tl.fromTo(w, { opacity: 0, y: 30, scale: 0.7, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.34, ease: "back.out(2)" }, t - 0.02);
+  else tl.fromTo(w, { opacity: 0, y: 34, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.28, ease: "power3.out" }, t - 0.02);
+});
+// big bubble (t12)
+const firstBub = $("#t12 .bigbubble .w");
+tl.fromTo("#t12 .bigbubble", { opacity: 0, scale: 0.8, y: 50 }, { opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.6)" }, parseFloat(firstBub.dataset.t) - 0.18);
+tl.to("#t12", { opacity: 0, filter: "blur(10px)", duration: 0.4, ease: "power2.in" }, C.s15 + 0.45);
+// hero text (t20) punch
+tl.fromTo("#t20 .main", { scale: 1.5 }, { scale: 1, duration: 0.5, ease: "expo.out" }, C.s23);
+
+// studio camera: focus pulls and push-ins
+tl.fromTo("#t1 .lead", { scale: 1.12 }, { scale: 1, duration: 0.7, ease: "power3.out" }, 0);
+tl.fromTo("#st-cam", { filter: "blur(12px)", scale: 1.06 }, { filter: "blur(0px)", scale: 1, duration: 0.75, ease: "power2.out" }, 0);
+tl.fromTo("#st-cam", { filter: "blur(14px)", scale: 1.05 }, { filter: "blur(0px)", scale: 1, duration: 0.35, ease: "power2.out", immediateRender: false }, C.s12);
+tl.fromTo("#st-cam", { filter: "blur(10px)" }, { filter: "blur(0px)", duration: 0.3, ease: "power2.out", immediateRender: false }, C.s14);
+tl.to("#st-cam", { filter: "blur(7px)", scale: 1.03, duration: 1.2, ease: "sine.inOut" }, C.s15 + 0.9);
+tl.to("#st-cam", { filter: "blur(0px)", scale: 1, duration: 0.3, ease: "power2.out" }, 24.3);
+tl.fromTo("#st-cam", { filter: "blur(12px)" }, { filter: "blur(0px)", duration: 0.35, ease: "power2.out", immediateRender: false }, C.s21);
+tl.fromTo("#st-cam", { scale: 1.0 }, { scale: 1.07, duration: 3.9, ease: "sine.out", immediateRender: false }, C.s21);
+tl.set("#st-cam", { scale: 1 }, C.s22);
+tl.fromTo("#st-cam", { scale: 1 }, { scale: 1.05, duration: 2.0, ease: "sine.inOut", immediateRender: false }, C.s22);
+tl.fromTo("#st-cam", { scale: 1.12 }, { scale: 1.0, duration: 0.6, ease: "expo.out", immediateRender: false }, C.s23);
+
+// phone states
+tl.to("#ph-in", { scale: 0.2, opacity: 0, duration: 0.2, ease: "power2.in" }, K.CHIP_T[0] - 0.06);
+tl.fromTo("#pill", { opacity: 0, x: 40, scale: 0.6 }, { opacity: 1, x: 0, scale: 1, duration: 0.45, ease: "back.out(2)" }, 4.55);
+tl.fromTo("#badge", { opacity: 0, y: 30, scale: 0.6, rotation: -15 }, { opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(2)" }, 4.75);
+tl.to("#pill", { y: -14, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: 1 }, 5.0);
+tl.set(["#pill", "#badge"], { opacity: 0 }, C.s5 + 0.05);
+tl.fromTo("#ph-head .gs", { opacity: 0.75 }, { opacity: 1, duration: 0.2 }, 4.5);
+tl.set("#ph-flood", { opacity: 1 }, C.s12);
+tl.fromTo("#ph-flood-in", { y: 0 }, { y: -540, duration: C.s15 - C.s12, ease: "power1.out" }, C.s12);
+tl.fromTo("#ph-unread", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, C.s12 + 0.1);
+tl.to("#phone", { opacity: 0.55, duration: 1.0 }, C.s15 + 0.3);
+tl.to("#phone", { opacity: 1, duration: 0.5 }, 24.5);
+tl.to("#phone-green", { opacity: 1, duration: 0.7 }, 24.55);
+tl.to("#st-green", { opacity: 1, duration: 0.8, ease: "sine.inOut" }, 24.55);
+// MYST mascot lands
+tl.fromTo("#beam", { opacity: 0, scaleY: 0 }, { opacity: 1, scaleY: 1, duration: 0.18, ease: "power2.out" }, 24.22);
+tl.to("#beam", { opacity: 0, scaleX: 2.2, duration: 0.7, ease: "power2.out" }, 24.8);
+tl.fromTo("#mhero", { opacity: 0, y: -1250 }, { opacity: 1, y: -140, duration: 0.3, ease: "power2.in" }, 24.3);
+tl.to("#mhero", { y: 0, duration: 0.32, ease: "power2.out" }, 24.6);
+tl.to("#mhero", { scaleY: 0.92, scaleX: 1.06, duration: 0.1, ease: "power2.out" }, 24.9);
+tl.to("#mhero", { scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(3)" }, 25.0);
+tl.fromTo("#landring", { opacity: 1, scale: 0.4 }, { opacity: 0, scale: 1.5, duration: 0.8, ease: "power2.out", immediateRender: false }, 24.9);
+tl.set("#mhero", { opacity: 0 }, C.s17);
+// solution: cube into the phone, dashboard
+const T_HIT = K.T_MORNING - 0.25;
+tl.set("#mhero", { opacity: 1, y: 0 }, C.s21);
+tl.to("#mhero", { scaleY: 1.018, scaleX: 0.995, duration: 0.85, ease: "sine.inOut", yoyo: true, repeat: 3 }, C.s21 + 0.4);
+tl.fromTo("#cube", { opacity: 0, x: 150, y: 1300, scale: 0.6, rotation: 0 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, C.s21 + 0.05);
+tl.to("#cube", { x: 525, duration: T_HIT - C.s21 - 0.35, ease: "power1.inOut" }, C.s21 + 0.32);
+tl.to("#cube", { y: 560, scale: 0.55, rotation: 360, duration: T_HIT - C.s21 - 0.35, ease: "power2.inOut" }, C.s21 + 0.32);
+tl.to("#cube", { opacity: 0, scale: 0.2, duration: 0.12 }, T_HIT);
+tl.fromTo("#flash", { opacity: 0 }, { opacity: 1, duration: 0.1 }, T_HIT);
+tl.to("#flash", { opacity: 0, duration: 0.5 }, T_HIT + 0.12);
+tl.to(["#ph-head", "#ph-flood", "#ph-unread"], { opacity: 0, duration: 0.15 }, T_HIT + 0.02);
+tl.fromTo("#dash", { opacity: 0 }, { opacity: 1, duration: 0.2 }, T_HIT + 0.08);
+tl.fromTo("#dash .dh", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T_HIT + 0.1);
+$$("#dash .tile").forEach((el, i) => tl.fromTo(el, { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.7)" }, T_HIT + 0.22 + i * 0.12));
+tl.fromTo("#flag", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, T_HIT + 0.9);
+// growth
+tl.set("#growline", { opacity: 1 }, C.s22);
+tl.fromTo("#growbars rect", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.5, ease: "back.out(1.5)", stagger: 0.12 }, C.s22 + 0.1);
+tl.to(["#growp", "#growc"], { strokeDashoffset: 0, duration: 1.1, ease: "power2.inOut" }, C.s22 + 0.15);
+tl.to("#growhead", { opacity: 1, duration: 0.2 }, C.s22 + 1.2);
+tl.set("#growline", { opacity: 0 }, C.s23);
+// hero nod
+tl.fromTo("#mhero", { opacity: 1, scale: 1, y: 0, rotation: 0 }, { scaleY: 0.96, rotation: -2, y: 6, duration: 0.18, ease: "power2.out", immediateRender: false }, C.s23 + 0.12);
+tl.to("#mhero", { scaleY: 1, rotation: 0, y: 0, duration: 0.3, ease: "back.out(2)" }, C.s23 + 0.3);
+
+// ---- arrow world
+tl.fromTo("#acard", { x: -760, rotationY: 55, rotation: -8, transformPerspective: 1200 }, { x: 0, rotationY: 0, rotation: 0, duration: 0.55, ease: "expo.out" }, C.s5);
+tl.to("#acard-red", { opacity: 1, duration: 0.22 }, C.s6);
+tl.to("#arrowg", { rotation: 50, svgOrigin: "100 100", duration: 0.45, ease: "back.out(2.2)" }, C.s6);
+tl.to("#acard", { rotation: 7, y: 40, duration: 0.5, ease: "power3.out" }, C.s6);
+tl.to("#redglow", { opacity: 1, duration: 0.4 }, C.s6);
+tl.set("#streak", { opacity: 1 }, C.s6);
+tl.to(["#streakp", "#streakc"], { strokeDashoffset: 0, duration: 0.7, ease: "power2.out" }, C.s6 + 0.05);
+tl.to("#acard", { scale: 1.1, duration: C.s8 - C.s7, ease: "sine.inOut" }, C.s7);
+tl.to("#redglow", { opacity: 0.55, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: 3 }, C.s7);
+
+// ---- object worlds: message cards
+K.WCARD_T.forEach((t, i) => tl.fromTo("#wc" + i, { opacity: 0, y: 70, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)" }, t));
+K.WCARD_T.forEach((t, i) => tl.set("#wc" + i, { opacity: 0 }, [C.s9, C.s10, C.s11, C.s12][i]));
+// ---- grey world: smoked bubbles pile up
+$$(".smoke").forEach((el, i) => tl.fromTo(el, { opacity: 0, scale: 0.5, xPercent: -50, yPercent: -50 }, { opacity: 1, scale: 1, xPercent: -50, yPercent: -50, duration: 0.25, ease: "back.out(2.4)" }, C.s13 + 0.04 + i * 0.11));
+$$(".smoke").forEach((el, i) => tl.to(el, { y: (i % 2 ? -1 : 1) * 26, x: (i % 3 - 1) * 18, duration: C.s14 - C.s13, ease: "none" }, C.s13));
+
+// ---- green worlds
+const GC_START = [[125, 600], [345, 520], [625, 520], [845, 600]];
+const GC_NODE = [[125, 645], [365, 595], [605, 595], [845, 645]];
+const absorbT = [K.T_REPORTED + 0.1, K.T_REPORTED + 0.42, K.T_ONEP, K.T_PLACE];
+tl.fromTo("#p-analysis", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, C.s17);
+[0, 1, 2, 3].forEach((i) => {
+  tl.fromTo("#gc" + i, { opacity: 0, x: GC_START[i][0], y: GC_START[i][1], scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, C.s17 + 0.04 * i);
+  tl.to("#gc" + i, { x: 745, y: 1040, scale: 0.15, duration: 0.34, ease: "power2.in" }, absorbT[i] - 0.3);
+  tl.set("#gc" + i, { opacity: 0 }, absorbT[i] + 0.04);
+});
+tl.set("#p-analysis", { opacity: 0 }, C.s18);
+tl.fromTo("#p-auto", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, C.s18);
+tl.set("#links", { opacity: 1 }, C.s18);
+const nodeT = [K.T_MYST, K.T_AI, K.T_WATCHES, K.T_ALL];
+[0, 1, 2, 3].forEach((i) => {
+  tl.fromTo("#gc" + i, { opacity: 0, x: GC_NODE[i][0], y: GC_NODE[i][1], scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false }, nodeT[i] - 0.05);
+  tl.to("#lk" + i, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out" }, nodeT[i]);
+});
+tl.fromTo("#hub", { opacity: 0, scale: 0.3, svgOrigin: "560 1010" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(3)" }, K.T_ALL + 0.25);
+tl.set(["#p-auto", "#links", "#gc0", "#gc1", "#gc2", "#gc3"], { opacity: 0 }, C.s19);
+tl.fromTo("#p-exec", { opacity: 0, x: 80 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, C.s19);
+tl.fromTo("#ring24", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" }, C.s19);
+tl.fromTo("#sweep", { rotation: 0, svgOrigin: "400 400" }, { rotation: 720, svgOrigin: "400 400", duration: C.s20 - C.s19, ease: "power1.inOut" }, C.s19);
+tl.set(["#p-exec", "#ring24"], { opacity: 0 }, C.s20);
+tl.set("#check", { opacity: 0 }, 0);
+tl.fromTo("#p-plan", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, C.s20);
+tl.fromTo("#check", { opacity: 0, y: 40, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, C.s20 - 0.05);
+[K.T_SALES, K.T_STAFF, K.T_STOCK, K.T_PROB].forEach((t, i) => {
+  tl.to("#ck" + i, { opacity: 1, duration: 0.2 }, t - 0.02);
+  tl.fromTo("#ck" + i + " .ckp", { strokeDashoffset: 60 }, { strokeDashoffset: 0, duration: 0.25, ease: "power2.out" }, t + 0.05);
+  tl.fromTo("#ck" + i + " .bx", { backgroundColor: "rgba(91,227,107,0)" }, { backgroundColor: "rgba(91,227,107,0.35)", duration: 0.2 }, t + 0.05);
+});
+
+// ---- end card
+tl.fromTo("#mglobal", { opacity: 0, y: 90 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, C.s24);
+tl.fromTo("#endlogo", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, K.T_DM - 0.55);
+tl.fromTo("#dmpill", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, K.T_DM - 0.05);
+tl.fromTo("#dmpill .gr", { opacity: 0.25, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(3)" }, K.T_GROUP - 0.03);
+tl.to("#dmpill", { scale: 1.05, boxShadow: "0 0 90px rgba(91,227,107,0.55), inset 0 2px 0 rgba(255,255,255,0.5)", duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: 1 }, K.T_GROUP + 0.35);
+
+tl.set({}, {}, FILM);
+tl.eventCallback("onUpdate", () => renderAll(tl.time()));
+window.__timelines["main"] = tl;
+
+/* ================= per-frame render ================= */
+function renderAll(t) {
+  renderStudio(t);
+  renderBubbles(t);
+  render3D(t);
+}
+try { build3D(); } catch (e) { console.error("3D build failed", e); }
+const ready = document.fonts.ready.then(() => { measure(); renderAll(0); });
+window.__hf = window.__hf || {};
+window.__hf.buildReady = window.__hf.buildReady || {};
+window.__hf.buildReady.film = ready;
+window.addEventListener("hf-seek", (e) => { const t = e.detail.time; if (sizes) renderAll(t); else e.detail.waitUntil(ready.then(() => renderAll(t))); });
+renderAll(0);
+
+</script>
+</body></html>

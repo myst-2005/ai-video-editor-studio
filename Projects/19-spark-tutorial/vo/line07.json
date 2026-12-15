@@ -1,0 +1,102 @@
+{
+ "text": "Tap the letter of the correct answer. Choose the timer, add a short explanation if you like, and save.",
+ "voice": "en-IN-PrabhatNeural",
+ "dur": 8.04,
+ "words": [
+  {
+   "text": "Tap",
+   "start": 0.098,
+   "end": 0.362
+  },
+  {
+   "text": "the",
+   "start": 0.374,
+   "end": 0.507
+  },
+  {
+   "text": "letter",
+   "start": 0.507,
+   "end": 0.915
+  },
+  {
+   "text": "of",
+   "start": 0.976,
+   "end": 1.144
+  },
+  {
+   "text": "the",
+   "start": 1.144,
+   "end": 1.264
+  },
+  {
+   "text": "correct",
+   "start": 1.264,
+   "end": 1.649
+  },
+  {
+   "text": "answer",
+   "start": 1.709,
+   "end": 2.177
+  },
+  {
+   "text": "Choose",
+   "start": 3.041,
+   "end": 3.341
+  },
+  {
+   "text": "the",
+   "start": 3.341,
+   "end": 3.462
+  },
+  {
+   "text": "timer",
+   "start": 3.474,
+   "end": 3.966
+  },
+  {
+   "text": "add",
+   "start": 4.183,
+   "end": 4.375
+  },
+  {
+   "text": "a",
+   "start": 4.375,
+   "end": 4.423
+  },
+  {
+   "text": "short",
+   "start": 4.423,
+   "end": 4.808
+  },
+  {
+   "text": "explanation",
+   "start": 4.868,
+   "end": 5.673
+  },
+  {
+   "text": "if",
+   "start": 5.769,
+   "end": 5.974
+  },
+  {
+   "text": "you",
+   "start": 5.974,
+   "end": 6.118
+  },
+  {
+   "text": "like",
+   "start": 6.118,
+   "end": 6.454
+  },
+  {
+   "text": "and",
+   "start": 6.647,
+   "end": 6.863
+  },
+  {
+   "text": "save",
+   "start": 6.863,
+   "end": 7.224
+  }
+ ]
+}

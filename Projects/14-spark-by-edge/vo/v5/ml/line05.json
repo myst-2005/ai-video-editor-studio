@@ -1,0 +1,128 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ആ silence-ന്റെ അർത്ഥം മനസ്സിലായോ confused ആണോ അതോ ചോദിക്കാൻ മടിയോ.",
+ "words": [
+  {
+   "text": "ആ",
+   "start": 0.14,
+   "end": 0.2,
+   "type": "word",
+   "logprob": -0.008462522178888321
+  },
+  {
+   "text": " ",
+   "start": 0.2,
+   "end": 0.3,
+   "type": "spacing",
+   "logprob": -0.03349107503890991
+  },
+  {
+   "text": "silence-ന്റെ",
+   "start": 0.3,
+   "end": 1.06,
+   "type": "word",
+   "logprob": -0.16149994730949402
+  },
+  {
+   "text": " ",
+   "start": 1.06,
+   "end": 1.08,
+   "type": "spacing",
+   "logprob": -0.001660279231145978
+  },
+  {
+   "text": "അർത്ഥം",
+   "start": 1.08,
+   "end": 1.48,
+   "type": "word",
+   "logprob": -0.11462879733395918
+  },
+  {
+   "text": " ",
+   "start": 1.48,
+   "end": 2.26,
+   "type": "spacing",
+   "logprob": -0.005039489362388849
+  },
+  {
+   "text": "മനസ്സിലായോ",
+   "start": 2.26,
+   "end": 2.96,
+   "type": "word",
+   "logprob": -0.0045887493819463995
+  },
+  {
+   "text": " ",
+   "start": 2.96,
+   "end": 3.44,
+   "type": "spacing",
+   "logprob": -0.3512045443058014
+  },
+  {
+   "text": "confused",
+   "start": 3.44,
+   "end": 3.98,
+   "type": "word",
+   "logprob": -0.3512045443058014
+  },
+  {
+   "text": " ",
+   "start": 3.98,
+   "end": 4.059,
+   "type": "spacing",
+   "logprob": -0.023914577439427376
+  },
+  {
+   "text": "ആണോ",
+   "start": 4.059,
+   "end": 4.28,
+   "type": "word",
+   "logprob": -0.017387238641579945
+  },
+  {
+   "text": " ",
+   "start": 4.28,
+   "end": 4.76,
+   "type": "spacing",
+   "logprob": -0.0011249411618337035
+  },
+  {
+   "text": "അതോ",
+   "start": 4.76,
+   "end": 4.94,
+   "type": "word",
+   "logprob": -0.0016656597144901752
+  },
+  {
+   "text": " ",
+   "start": 4.94,
+   "end": 5.04,
+   "type": "spacing",
+   "logprob": -0.0007559779332950711
+  },
+  {
+   "text": "ചോദിക്കാൻ",
+   "start": 5.04,
+   "end": 5.58,
+   "type": "word",
+   "logprob": -0.005675047170370817
+  },
+  {
+   "text": " ",
+   "start": 5.58,
+   "end": 5.62,
+   "type": "spacing",
+   "logprob": -0.0014018717920407653
+  },
+  {
+   "text": "മടിയോ.",
+   "start": 5.62,
+   "end": 5.9,
+   "type": "word",
+   "logprob": -0.10729356178004916
+  }
+ ],
+ "transcription_id": "JgaUE8op5LpTR7J3lRip",
+ "audio_duration_secs": 5.92
+}

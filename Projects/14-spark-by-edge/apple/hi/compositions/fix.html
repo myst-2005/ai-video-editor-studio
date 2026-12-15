@@ -1,0 +1,51 @@
+<template>
+  <style>
+    @font-face { font-family: "InterV"; src: url("assets/fonts/Inter.ttf") format("truetype"); font-weight: 100 900; }
+    @font-face { font-family: "AnekDev"; src: url("assets/fonts/AnekDevanagari.ttf") format("truetype"); font-weight: 100 800; }
+
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "InterV", sans-serif; color: #1D1D1F;
+             -webkit-font-smoothing: antialiased; }
+    #root .abs { position: absolute; }
+    #root .h { position: absolute; left: 120px; width: 840px; text-align: center; font-weight: 650;
+               letter-spacing: -0.035em; line-height: 1.04; font-size: 112px; }
+    #root .sub { position: absolute; left: 120px; width: 840px; text-align: center; font-weight: 450;
+                 font-size: 40px; letter-spacing: -0.01em; color: #6E6E73; }
+    #root .w { display: inline-block; }
+
+    #root #f-see { top: 296px; }
+    #root #f-h { top: 296px; font-size: 100px; }
+    #root #f-card { left: 120px; top: 520px; width: 840px; height: 520px; border-radius: 40px; background: #FFFFFF;
+                    box-shadow: 0 24px 70px rgba(0,0,0,0.08), 0 0 0 1px rgba(0,0,0,0.04); }
+    #root #f-card .ti { position: absolute; left: 60px; top: 56px; font-size: 34px; font-weight: 650; letter-spacing: -0.02em; }
+    #root #f-card .row { position: absolute; left: 56px; width: 728px; height: 80px; }
+    #root #f-card .lb { position: absolute; left: 0; top: 0; width: 160px; font-size: 32px; font-weight: 600; line-height: 80px; }
+    #root #f-card .lb i { font-style: normal; color: #6E6E73; margin-right: 14px; }
+    #root #f-card .tr { position: absolute; left: 160px; top: 14px; width: 470px; height: 52px; border-radius: 26px; background: #F2F2F7; overflow: hidden; }
+    #root #f-card .fl { position: absolute; left: 0; top: 0; height: 52px; border-radius: 26px; transform-origin: 0 50%; }
+    #root #f-card .ct { position: absolute; right: 0; top: 0; width: 70px; text-align: right; font-size: 34px; font-weight: 650;
+                        line-height: 80px; font-variant-numeric: tabular-nums; }
+    #root #f-card .tot { position: absolute; left: 56px; bottom: 40px; font-size: 28px; color: #6E6E73; font-weight: 500; }
+    #root #f-tag { top: 1054px; color: #B4632E; font-weight: 600; font-size: 40px; }
+  </style>
+  <div id="root" data-composition-id="fix" data-width="1080" data-height="1920">
+    <div class="h" id="f-see">See.</div>
+    <div class="h" id="f-h">Fix it while<br>it's fresh.</div>
+    <div class="abs" id="f-card"><div class="ti">Which part of a plant absorbs light?</div><div class="row" id="f-r0" style="top:130px"><div class="lb"><i>A</i>Leaf</div><div class="tr"><div class="fl" id="f-f0" style="width:279px;background:#A1E6CD"></div></div><div class="ct">19</div></div><div class="row" id="f-r1" style="top:238px"><div class="lb"><i>B</i>Root</div><div class="tr"><div class="fl" id="f-f1" style="width:162px;background:#D2D2D7"></div></div><div class="ct">11</div></div><div class="row" id="f-r2" style="top:346px"><div class="lb"><i>C</i>Stem</div><div class="tr"><div class="fl" id="f-f2" style="width:29px;background:#D2D2D7"></div></div><div class="ct">2</div></div><div class="tot">32 of 32 answered</div></div>
+    <div class="sub" id="f-tag">11 students · same mistake</div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#f-see", { opacity: 0, y: 0, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 0.1);
+    tl.fromTo("#f-card", { opacity: 0, y: 50, filter: "blur(12px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.0, ease: "expo.out" }, 0.0);
+    tl.fromTo("#f-card .fl", { scaleX: 0 }, { scaleX: 1, duration: 1.0, ease: "expo.out", stagger: 0.12 }, 0.45);
+    tl.to("#f-see", { opacity: 0, filter: "blur(8px)", duration: 0.25, ease: "power2.in" }, 2.7);
+    tl.to("#f-f1", { backgroundColor: "#F0B58D", duration: 0.5, ease: "power2.inOut" }, 2.5);
+    tl.to("#f-r0, #f-r2", { opacity: 0.35, duration: 0.5, ease: "power2.inOut" }, 2.5);
+    tl.fromTo("#f-tag", { opacity: 0, y: 0, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 2.65);
+    tl.fromTo("#f-h", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power2.out" }, 3.0);
+    tl.to("#f-h, #f-card, #f-tag", { opacity: 0, filter: "blur(8px)", duration: 0.28, ease: "power2.in" }, 5.04);
+
+    window.__timelines["fix"] = tl;
+  </script>
+</template>

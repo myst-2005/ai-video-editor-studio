@@ -1,0 +1,100 @@
+{
+"clip": "IMG_0923",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.72,
+"end": 6.8,
+"text": "It's a very grey area. Very, very grey area. But I always urge people...",
+"avg_logprob": -0.57,
+"no_speech_prob": 0.0,
+"words": [
+{
+"text": "It's",
+"start": 0.72,
+"end": 1.28,
+"p": 0.61
+},
+{
+"text": "a",
+"start": 1.28,
+"end": 1.3,
+"p": 0.95
+},
+{
+"text": "very",
+"start": 1.3,
+"end": 1.78,
+"p": 0.97
+},
+{
+"text": "grey",
+"start": 1.78,
+"end": 1.98,
+"p": 0.63
+},
+{
+"text": "area.",
+"start": 1.98,
+"end": 2.42,
+"p": 0.98
+},
+{
+"text": "Very,",
+"start": 2.76,
+"end": 3.44,
+"p": 0.62
+},
+{
+"text": "very",
+"start": 3.52,
+"end": 3.7,
+"p": 0.98
+},
+{
+"text": "grey",
+"start": 3.7,
+"end": 3.82,
+"p": 0.96
+},
+{
+"text": "area.",
+"start": 3.82,
+"end": 4.16,
+"p": 0.98
+},
+{
+"text": "But",
+"start": 4.34,
+"end": 5.0,
+"p": 0.93
+},
+{
+"text": "I",
+"start": 5.0,
+"end": 5.3,
+"p": 0.83
+},
+{
+"text": "always",
+"start": 5.3,
+"end": 5.8,
+"p": 0.99
+},
+{
+"text": "urge",
+"start": 5.8,
+"end": 6.14,
+"p": 0.9
+},
+{
+"text": "people...",
+"start": 6.14,
+"end": 6.8,
+"p": 0.69
+}
+]
+}
+]
+}

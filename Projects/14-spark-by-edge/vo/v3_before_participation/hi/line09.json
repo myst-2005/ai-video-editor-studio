@@ -1,0 +1,142 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "11 students की एक ही गलती? अभी तुरंत समझा दीजिए।",
+ "words": [
+  {
+   "text": "11",
+   "start": 0.12,
+   "end": 0.44,
+   "type": "word",
+   "logprob": -0.0006518931904793135
+  },
+  {
+   "text": " ",
+   "start": 0.44,
+   "end": 0.52,
+   "type": "spacing",
+   "logprob": -0.06529735028743744
+  },
+  {
+   "text": "students",
+   "start": 0.52,
+   "end": 0.84,
+   "type": "word",
+   "logprob": -0.06529735028743744
+  },
+  {
+   "text": " ",
+   "start": 0.84,
+   "end": 0.9,
+   "type": "spacing",
+   "logprob": -6.603976362384856e-05
+  },
+  {
+   "text": "की",
+   "start": 0.9,
+   "end": 1.0,
+   "type": "word",
+   "logprob": -6.603976362384856e-05
+  },
+  {
+   "text": " ",
+   "start": 1.0,
+   "end": 1.12,
+   "type": "spacing",
+   "logprob": -0.0002101439022226259
+  },
+  {
+   "text": "एक",
+   "start": 1.12,
+   "end": 1.26,
+   "type": "word",
+   "logprob": -0.0002101439022226259
+  },
+  {
+   "text": " ",
+   "start": 1.26,
+   "end": 1.28,
+   "type": "spacing",
+   "logprob": -5.8530047681415454e-05
+  },
+  {
+   "text": "ही",
+   "start": 1.28,
+   "end": 1.36,
+   "type": "word",
+   "logprob": -5.8530047681415454e-05
+  },
+  {
+   "text": " ",
+   "start": 1.36,
+   "end": 1.42,
+   "type": "spacing",
+   "logprob": -0.00022575691400561482
+  },
+  {
+   "text": "गलती?",
+   "start": 1.42,
+   "end": 1.74,
+   "type": "word",
+   "logprob": -0.006494974822271615
+  },
+  {
+   "text": " ",
+   "start": 1.74,
+   "end": 1.74,
+   "type": "spacing",
+   "logprob": -0.00041654970846138895
+  },
+  {
+   "text": "अभी",
+   "start": 2.7,
+   "end": 2.94,
+   "type": "word",
+   "logprob": -0.00041654970846138895
+  },
+  {
+   "text": " ",
+   "start": 2.94,
+   "end": 3.32,
+   "type": "spacing",
+   "logprob": -0.017882665619254112
+  },
+  {
+   "text": "तुरंत",
+   "start": 3.32,
+   "end": 3.56,
+   "type": "word",
+   "logprob": -0.017882665619254112
+  },
+  {
+   "text": " ",
+   "start": 3.56,
+   "end": 3.62,
+   "type": "spacing",
+   "logprob": -9.536288416711614e-05
+  },
+  {
+   "text": "समझा",
+   "start": 3.62,
+   "end": 3.88,
+   "type": "word",
+   "logprob": -9.536288416711614e-05
+  },
+  {
+   "text": " ",
+   "start": 3.88,
+   "end": 3.94,
+   "type": "spacing",
+   "logprob": -0.0002932118659373373
+  },
+  {
+   "text": "दीजिए।",
+   "start": 3.94,
+   "end": 4.22,
+   "type": "word",
+   "logprob": -0.0002976609830511734
+  }
+ ],
+ "transcription_id": "DndgXvKKEZr8mF4TNFMi",
+ "audio_duration_secs": 4.24
+}

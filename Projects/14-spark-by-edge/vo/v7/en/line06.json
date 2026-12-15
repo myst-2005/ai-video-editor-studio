@@ -1,0 +1,170 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "End with a speed round. First correct answer gets a thousand points.",
+ "words": [
+  {
+   "text": "End",
+   "start": 0.16,
+   "end": 0.4,
+   "type": "word",
+   "logprob": -0.02
+  },
+  {
+   "text": " ",
+   "start": 0.4,
+   "end": 0.56,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "with",
+   "start": 0.56,
+   "end": 0.68,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.68,
+   "end": 0.72,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "a",
+   "start": 0.72,
+   "end": 0.78,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.78,
+   "end": 0.84,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "speed",
+   "start": 0.9,
+   "end": 1.14,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.14,
+   "end": 1.2,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "round.",
+   "start": 1.22,
+   "end": 1.56,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.56,
+   "end": 1.98,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "First",
+   "start": 1.98,
+   "end": 2.24,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.24,
+   "end": 2.3,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "correct",
+   "start": 2.3,
+   "end": 2.58,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.58,
+   "end": 2.64,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "answer",
+   "start": 2.64,
+   "end": 2.96,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.96,
+   "end": 3.16,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "gets",
+   "start": 3.16,
+   "end": 3.34,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.34,
+   "end": 3.38,
+   "type": "spacing",
+   "logprob": -0.35
+  },
+  {
+   "text": "a",
+   "start": 3.4,
+   "end": 3.46,
+   "type": "word",
+   "logprob": -0.35
+  },
+  {
+   "text": " ",
+   "start": 3.46,
+   "end": 3.52,
+   "type": "spacing",
+   "logprob": -0.1
+  },
+  {
+   "text": "thousand",
+   "start": 3.52,
+   "end": 3.88,
+   "type": "word",
+   "logprob": -0.1
+  },
+  {
+   "text": " ",
+   "start": 3.88,
+   "end": 3.96,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "points.",
+   "start": 3.96,
+   "end": 4.36,
+   "type": "word",
+   "logprob": 0.0
+  }
+ ],
+ "transcription_id": "9lelKZtDDNVbRUhuuJa7",
+ "audio_duration_secs": 4.4
+}

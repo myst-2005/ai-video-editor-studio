@@ -1,0 +1,170 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ഓരോ question കഴിയുമ്പോഴും class എങ്ങനെ answer ചെയ്തു എന്ന് നിങ്ങൾക്ക് അപ്പോൾ തന്നെ കാണാം.",
+ "words": [
+  {
+   "text": "ഓരോ",
+   "start": 0.1,
+   "end": 0.3,
+   "type": "word",
+   "logprob": -0.004764281795360148
+  },
+  {
+   "text": " ",
+   "start": 0.3,
+   "end": 0.36,
+   "type": "spacing",
+   "logprob": -0.2385701686143875
+  },
+  {
+   "text": "question",
+   "start": 0.38,
+   "end": 0.7,
+   "type": "word",
+   "logprob": -0.2385701686143875
+  },
+  {
+   "text": " ",
+   "start": 0.7,
+   "end": 0.76,
+   "type": "spacing",
+   "logprob": -0.0012010273057967424
+  },
+  {
+   "text": "കഴിയുമ്പോഴും",
+   "start": 0.76,
+   "end": 1.22,
+   "type": "word",
+   "logprob": -0.008377111284062266
+  },
+  {
+   "text": " ",
+   "start": 1.22,
+   "end": 1.38,
+   "type": "spacing",
+   "logprob": -0.10424961894750595
+  },
+  {
+   "text": "class",
+   "start": 1.38,
+   "end": 1.64,
+   "type": "word",
+   "logprob": -0.10424961894750595
+  },
+  {
+   "text": " ",
+   "start": 1.64,
+   "end": 1.68,
+   "type": "spacing",
+   "logprob": -0.005543336272239685
+  },
+  {
+   "text": "എങ്ങനെ",
+   "start": 1.68,
+   "end": 1.94,
+   "type": "word",
+   "logprob": -0.005543336272239685
+  },
+  {
+   "text": " ",
+   "start": 1.94,
+   "end": 1.98,
+   "type": "spacing",
+   "logprob": -0.015695607289671898
+  },
+  {
+   "text": "answer",
+   "start": 1.98,
+   "end": 2.26,
+   "type": "word",
+   "logprob": -0.015695607289671898
+  },
+  {
+   "text": " ",
+   "start": 2.26,
+   "end": 2.34,
+   "type": "spacing",
+   "logprob": -0.002923264866694808
+  },
+  {
+   "text": "ചെയ്തു",
+   "start": 2.34,
+   "end": 2.6,
+   "type": "word",
+   "logprob": -0.002923264866694808
+  },
+  {
+   "text": " ",
+   "start": 2.6,
+   "end": 2.62,
+   "type": "spacing",
+   "logprob": -0.2830922603607178
+  },
+  {
+   "text": "എന്ന്",
+   "start": 2.64,
+   "end": 2.84,
+   "type": "word",
+   "logprob": -0.2830922603607178
+  },
+  {
+   "text": " ",
+   "start": 2.84,
+   "end": 3.02,
+   "type": "spacing",
+   "logprob": -0.16123320162296295
+  },
+  {
+   "text": "നിങ്ങൾക്ക്",
+   "start": 3.02,
+   "end": 3.3,
+   "type": "word",
+   "logprob": -0.16123320162296295
+  },
+  {
+   "text": " ",
+   "start": 3.3,
+   "end": 3.34,
+   "type": "spacing",
+   "logprob": -0.002116346498951316
+  },
+  {
+   "text": "അപ്പോൾ",
+   "start": 3.34,
+   "end": 3.58,
+   "type": "word",
+   "logprob": -0.0026905140451466045
+  },
+  {
+   "text": " ",
+   "start": 3.58,
+   "end": 3.64,
+   "type": "spacing",
+   "logprob": -0.05584912747144699
+  },
+  {
+   "text": "തന്നെ",
+   "start": 3.64,
+   "end": 3.84,
+   "type": "word",
+   "logprob": -0.05584912747144699
+  },
+  {
+   "text": " ",
+   "start": 3.84,
+   "end": 3.9,
+   "type": "spacing",
+   "logprob": -0.0007353700930252671
+  },
+  {
+   "text": "കാണാം.",
+   "start": 3.9,
+   "end": 4.2,
+   "type": "word",
+   "logprob": -0.0008626238389600379
+  }
+ ],
+ "transcription_id": "mhno4ls8xjl0EzrcYrJi",
+ "audio_duration_secs": 4.4
+}

@@ -1,0 +1,142 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ആ silence അർത്ഥം എന്താ? മനസ്സിലായോ? confused ആണോ? അതോ ചോദിക്കാൻ മടിയാണോ?",
+ "words": [
+  {
+   "text": "ആ",
+   "start": 0.08,
+   "end": 0.14,
+   "type": "word",
+   "logprob": -0.01986735314130783
+  },
+  {
+   "text": " ",
+   "start": 0.14,
+   "end": 0.22,
+   "type": "spacing",
+   "logprob": -0.03790793940424919
+  },
+  {
+   "text": "silence",
+   "start": 0.22,
+   "end": 0.74,
+   "type": "word",
+   "logprob": -0.03790793940424919
+  },
+  {
+   "text": " ",
+   "start": 0.74,
+   "end": 0.78,
+   "type": "spacing",
+   "logprob": -1.2255167961120605
+  },
+  {
+   "text": "അർത്ഥം",
+   "start": 0.96,
+   "end": 1.38,
+   "type": "word",
+   "logprob": -0.27883680754651624
+  },
+  {
+   "text": " ",
+   "start": 1.38,
+   "end": 1.38,
+   "type": "spacing",
+   "logprob": -0.0012862751027569175
+  },
+  {
+   "text": "എന്താ?",
+   "start": 1.38,
+   "end": 1.66,
+   "type": "word",
+   "logprob": -0.07530408713500947
+  },
+  {
+   "text": " ",
+   "start": 1.66,
+   "end": 1.66,
+   "type": "spacing",
+   "logprob": -0.00205163168720901
+  },
+  {
+   "text": "മനസ്സിലായോ?",
+   "start": 2.72,
+   "end": 3.26,
+   "type": "word",
+   "logprob": -0.0022264534200076014
+  },
+  {
+   "text": " ",
+   "start": 3.26,
+   "end": 3.28,
+   "type": "spacing",
+   "logprob": -0.4831036329269409
+  },
+  {
+   "text": "confused",
+   "start": 4.1,
+   "end": 4.68,
+   "type": "word",
+   "logprob": -0.4831036329269409
+  },
+  {
+   "text": " ",
+   "start": 4.68,
+   "end": 4.76,
+   "type": "spacing",
+   "logprob": -0.018118353560566902
+  },
+  {
+   "text": "ആണോ?",
+   "start": 4.76,
+   "end": 4.94,
+   "type": "word",
+   "logprob": -0.03535080861183815
+  },
+  {
+   "text": " ",
+   "start": 4.94,
+   "end": 4.94,
+   "type": "spacing",
+   "logprob": -0.0006267252028919756
+  },
+  {
+   "text": "അതോ",
+   "start": 5.84,
+   "end": 6.08,
+   "type": "word",
+   "logprob": -0.0011204899055883288
+  },
+  {
+   "text": " ",
+   "start": 6.08,
+   "end": 6.42,
+   "type": "spacing",
+   "logprob": -0.0033197076991200447
+  },
+  {
+   "text": "ചോദിക്കാൻ",
+   "start": 6.42,
+   "end": 6.98,
+   "type": "word",
+   "logprob": -0.003873645146894786
+  },
+  {
+   "text": " ",
+   "start": 6.98,
+   "end": 7.04,
+   "type": "spacing",
+   "logprob": -0.00035124807618558407
+  },
+  {
+   "text": "മടിയാണോ?",
+   "start": 7.04,
+   "end": 7.56,
+   "type": "word",
+   "logprob": -0.005851699272170663
+  }
+ ],
+ "transcription_id": "4B6M6m0QXuk0Pvqo1KhO",
+ "audio_duration_secs": 7.6
+}

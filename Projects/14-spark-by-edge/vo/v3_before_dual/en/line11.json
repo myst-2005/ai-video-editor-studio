@@ -1,0 +1,128 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "Spark by Edge, real participation in every online class.",
+ "words": [
+  {
+   "text": "Spark",
+   "start": 0.1,
+   "end": 0.46,
+   "type": "word",
+   "logprob": -0.05386676639318466
+  },
+  {
+   "text": " ",
+   "start": 0.46,
+   "end": 0.54,
+   "type": "spacing",
+   "logprob": -0.005256996490061283
+  },
+  {
+   "text": "by",
+   "start": 0.56,
+   "end": 0.7,
+   "type": "word",
+   "logprob": -0.005256996490061283
+  },
+  {
+   "text": " ",
+   "start": 0.7,
+   "end": 0.82,
+   "type": "spacing",
+   "logprob": -0.09464576840400696
+  },
+  {
+   "text": "Edge,",
+   "start": 0.82,
+   "end": 1.1,
+   "type": "word",
+   "logprob": -0.17087700963020325
+  },
+  {
+   "text": " ",
+   "start": 1.1,
+   "end": 1.74,
+   "type": "spacing",
+   "logprob": -0.001157209975644946
+  },
+  {
+   "text": "real",
+   "start": 1.74,
+   "end": 1.96,
+   "type": "word",
+   "logprob": -0.001157209975644946
+  },
+  {
+   "text": " ",
+   "start": 1.96,
+   "end": 2.04,
+   "type": "spacing",
+   "logprob": -3.7788631743751466e-05
+  },
+  {
+   "text": "participation",
+   "start": 2.04,
+   "end": 2.86,
+   "type": "word",
+   "logprob": -3.7788631743751466e-05
+  },
+  {
+   "text": " ",
+   "start": 2.86,
+   "end": 3.12,
+   "type": "spacing",
+   "logprob": -1.9430925021879375e-05
+  },
+  {
+   "text": "in",
+   "start": 3.12,
+   "end": 3.36,
+   "type": "word",
+   "logprob": -1.9430925021879375e-05
+  },
+  {
+   "text": " ",
+   "start": 3.36,
+   "end": 3.44,
+   "type": "spacing",
+   "logprob": -7.390948667307384e-06
+  },
+  {
+   "text": "every",
+   "start": 3.44,
+   "end": 3.76,
+   "type": "word",
+   "logprob": -7.390948667307384e-06
+  },
+  {
+   "text": " ",
+   "start": 3.76,
+   "end": 3.84,
+   "type": "spacing",
+   "logprob": -1.5258672647178173e-05
+  },
+  {
+   "text": "online",
+   "start": 3.84,
+   "end": 4.18,
+   "type": "word",
+   "logprob": -1.5258672647178173e-05
+  },
+  {
+   "text": " ",
+   "start": 4.18,
+   "end": 4.24,
+   "type": "spacing",
+   "logprob": -1.0251946150674485e-05
+  },
+  {
+   "text": "class.",
+   "start": 4.24,
+   "end": 4.64,
+   "type": "word",
+   "logprob": -1.6053304534580093e-05
+  }
+ ],
+ "transcription_id": "VtPsHEyH161p84AreI32",
+ "audio_duration_secs": 4.72
+}

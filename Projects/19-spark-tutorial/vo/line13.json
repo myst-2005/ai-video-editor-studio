@@ -1,0 +1,112 @@
+{
+ "text": "Back in Spark, give your quiz a title, choose the quiz type, and pick your file. Then select Review imported questions.",
+ "voice": "en-IN-PrabhatNeural",
+ "dur": 9.576,
+ "words": [
+  {
+   "text": "Back",
+   "start": 0.098,
+   "end": 0.375
+  },
+  {
+   "text": "in",
+   "start": 0.447,
+   "end": 0.615
+  },
+  {
+   "text": "Spark",
+   "start": 0.615,
+   "end": 1.108
+  },
+  {
+   "text": "give",
+   "start": 1.348,
+   "end": 1.588
+  },
+  {
+   "text": "your",
+   "start": 1.588,
+   "end": 1.841
+  },
+  {
+   "text": "quiz",
+   "start": 1.841,
+   "end": 2.153
+  },
+  {
+   "text": "a",
+   "start": 2.153,
+   "end": 2.213
+  },
+  {
+   "text": "title",
+   "start": 2.225,
+   "end": 2.73
+  },
+  {
+   "text": "choose",
+   "start": 3.043,
+   "end": 3.319
+  },
+  {
+   "text": "the",
+   "start": 3.319,
+   "end": 3.439
+  },
+  {
+   "text": "quiz",
+   "start": 3.463,
+   "end": 3.776
+  },
+  {
+   "text": "type",
+   "start": 3.776,
+   "end": 4.161
+  },
+  {
+   "text": "and",
+   "start": 4.389,
+   "end": 4.605
+  },
+  {
+   "text": "pick",
+   "start": 4.605,
+   "end": 4.834
+  },
+  {
+   "text": "your",
+   "start": 4.846,
+   "end": 5.086
+  },
+  {
+   "text": "file",
+   "start": 5.086,
+   "end": 5.519
+  },
+  {
+   "text": "Then",
+   "start": 6.31,
+   "end": 6.574
+  },
+  {
+   "text": "select",
+   "start": 6.574,
+   "end": 7.031
+  },
+  {
+   "text": "Review",
+   "start": 7.091,
+   "end": 7.476
+  },
+  {
+   "text": "imported",
+   "start": 7.524,
+   "end": 8.077
+  },
+  {
+   "text": "questions",
+   "start": 8.089,
+   "end": 8.738
+  }
+ ]
+}

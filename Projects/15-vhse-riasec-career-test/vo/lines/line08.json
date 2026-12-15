@@ -1,0 +1,184 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "Government of Kerala VHSCയുമായുള്ള ഈ collaboration-ൽ nSchool-ന്റെ technology partner ആയതിൽ അഭിമാനം. MIST International.",
+ "words": [
+  {
+   "text": "Government",
+   "start": 0.14,
+   "end": 0.52,
+   "type": "word",
+   "logprob": -0.3885250389575958
+  },
+  {
+   "text": " ",
+   "start": 0.52,
+   "end": 0.56,
+   "type": "spacing",
+   "logprob": -0.027577707543969154
+  },
+  {
+   "text": "of",
+   "start": 0.56,
+   "end": 0.64,
+   "type": "word",
+   "logprob": -0.027577707543969154
+  },
+  {
+   "text": " ",
+   "start": 0.64,
+   "end": 0.7,
+   "type": "spacing",
+   "logprob": -0.1435813456773758
+  },
+  {
+   "text": "Kerala",
+   "start": 0.7,
+   "end": 1.06,
+   "type": "word",
+   "logprob": -0.1435813456773758
+  },
+  {
+   "text": " ",
+   "start": 1.06,
+   "end": 1.26,
+   "type": "spacing",
+   "logprob": -1.1537610292434692
+  },
+  {
+   "text": "VHSCയുമായുള്ള",
+   "start": 1.26,
+   "end": 2.28,
+   "type": "word",
+   "logprob": -0.2945820026887724
+  },
+  {
+   "text": " ",
+   "start": 2.28,
+   "end": 2.34,
+   "type": "spacing",
+   "logprob": -0.00044371772673912346
+  },
+  {
+   "text": "ഈ",
+   "start": 2.36,
+   "end": 2.44,
+   "type": "word",
+   "logprob": -0.00044371772673912346
+  },
+  {
+   "text": " ",
+   "start": 2.44,
+   "end": 2.52,
+   "type": "spacing",
+   "logprob": -0.024050746113061905
+  },
+  {
+   "text": "collaboration-ൽ",
+   "start": 2.52,
+   "end": 3.26,
+   "type": "word",
+   "logprob": -0.05370685905218124
+  },
+  {
+   "text": " ",
+   "start": 3.26,
+   "end": 3.68,
+   "type": "spacing",
+   "logprob": -0.9098764657974243
+  },
+  {
+   "text": "nSchool-ന്റെ",
+   "start": 3.68,
+   "end": 4.28,
+   "type": "word",
+   "logprob": -0.2634921971087654
+  },
+  {
+   "text": " ",
+   "start": 4.28,
+   "end": 4.32,
+   "type": "spacing",
+   "logprob": -0.10507041215896606
+  },
+  {
+   "text": "technology",
+   "start": 4.32,
+   "end": 4.86,
+   "type": "word",
+   "logprob": -0.10507041215896606
+  },
+  {
+   "text": " ",
+   "start": 4.86,
+   "end": 4.94,
+   "type": "spacing",
+   "logprob": -0.0023166504688560963
+  },
+  {
+   "text": "partner",
+   "start": 4.94,
+   "end": 5.3,
+   "type": "word",
+   "logprob": -0.0023166504688560963
+  },
+  {
+   "text": " ",
+   "start": 5.3,
+   "end": 5.34,
+   "type": "spacing",
+   "logprob": -0.0015380469849333167
+  },
+  {
+   "text": "ആയതിൽ",
+   "start": 5.34,
+   "end": 5.68,
+   "type": "word",
+   "logprob": -0.004654587851837278
+  },
+  {
+   "text": " ",
+   "start": 5.68,
+   "end": 5.76,
+   "type": "spacing",
+   "logprob": -0.0050592971965670586
+  },
+  {
+   "text": "അഭിമാനം.",
+   "start": 5.76,
+   "end": 6.22,
+   "type": "word",
+   "logprob": -0.07014708148199134
+  },
+  {
+   "text": " ",
+   "start": 6.22,
+   "end": 6.6,
+   "type": "spacing",
+   "logprob": -0.7601752281188965
+  },
+  {
+   "text": "MIST",
+   "start": 6.6,
+   "end": 6.86,
+   "type": "word",
+   "logprob": -0.31172721460461617
+  },
+  {
+   "text": " ",
+   "start": 6.86,
+   "end": 6.92,
+   "type": "spacing",
+   "logprob": -0.020928384736180305
+  },
+  {
+   "text": "International.",
+   "start": 6.92,
+   "end": 7.48,
+   "type": "word",
+   "logprob": -0.02247218242181199
+  }
+ ],
+ "transcription_id": "2YgEDQTUg5Nb0P04VkA8",
+ "audio_duration_secs": 7.52
+}

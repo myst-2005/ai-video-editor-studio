@@ -1,0 +1,223 @@
+{
+"clip": "IMG_0892",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 5.18,
+"text": "Hello guys, welcome back to the final day of GuideTex. Today we came to North Hall to cover the main thing.",
+"avg_logprob": -0.69,
+"no_speech_prob": 0.01,
+"words": [
+{
+"text": "Hello",
+"start": 0.0,
+"end": 0.0,
+"p": 0.02
+},
+{
+"text": "guys,",
+"start": 0.0,
+"end": 0.1,
+"p": 0.78
+},
+{
+"text": "welcome",
+"start": 0.1,
+"end": 0.32,
+"p": 0.75
+},
+{
+"text": "back",
+"start": 0.32,
+"end": 0.56,
+"p": 0.97
+},
+{
+"text": "to",
+"start": 0.56,
+"end": 0.88,
+"p": 0.98
+},
+{
+"text": "the",
+"start": 0.88,
+"end": 0.92,
+"p": 0.47
+},
+{
+"text": "final",
+"start": 0.92,
+"end": 1.22,
+"p": 0.95
+},
+{
+"text": "day",
+"start": 1.22,
+"end": 1.4,
+"p": 0.98
+},
+{
+"text": "of",
+"start": 1.4,
+"end": 1.58,
+"p": 0.98
+},
+{
+"text": "GuideTex.",
+"start": 1.58,
+"end": 2.08,
+"p": 0.43
+},
+{
+"text": "Today",
+"start": 2.26,
+"end": 2.54,
+"p": 0.26
+},
+{
+"text": "we",
+"start": 2.54,
+"end": 2.78,
+"p": 0.82
+},
+{
+"text": "came",
+"start": 2.78,
+"end": 3.08,
+"p": 0.15
+},
+{
+"text": "to",
+"start": 3.08,
+"end": 4.38,
+"p": 0.78
+},
+{
+"text": "North",
+"start": 4.38,
+"end": 4.56,
+"p": 0.85
+},
+{
+"text": "Hall",
+"start": 4.56,
+"end": 4.9,
+"p": 0.73
+},
+{
+"text": "to",
+"start": 4.9,
+"end": 5.18,
+"p": 0.4
+},
+{
+"text": "cover",
+"start": 5.18,
+"end": 5.18,
+"p": 0.69
+},
+{
+"text": "the",
+"start": 5.18,
+"end": 5.18,
+"p": 0.31
+},
+{
+"text": "main",
+"start": 5.18,
+"end": 5.18,
+"p": 0.53
+},
+{
+"text": "thing.",
+"start": 5.18,
+"end": 5.18,
+"p": 0.13
+}
+]
+},
+{
+"start": 8.16,
+"end": 12.96,
+"text": "We didn't cover North Hall yesterday also because it's very very big.",
+"avg_logprob": -0.69,
+"no_speech_prob": 0.01,
+"words": [
+{
+"text": "We",
+"start": 8.16,
+"end": 8.72,
+"p": 0.16
+},
+{
+"text": "didn't",
+"start": 8.72,
+"end": 9.28,
+"p": 0.55
+},
+{
+"text": "cover",
+"start": 9.28,
+"end": 9.28,
+"p": 0.66
+},
+{
+"text": "North",
+"start": 9.28,
+"end": 9.42,
+"p": 0.35
+},
+{
+"text": "Hall",
+"start": 9.42,
+"end": 9.78,
+"p": 0.92
+},
+{
+"text": "yesterday",
+"start": 9.78,
+"end": 10.06,
+"p": 0.75
+},
+{
+"text": "also",
+"start": 10.06,
+"end": 10.2,
+"p": 0.3
+},
+{
+"text": "because",
+"start": 10.2,
+"end": 11.28,
+"p": 0.42
+},
+{
+"text": "it's",
+"start": 11.28,
+"end": 12.08,
+"p": 0.56
+},
+{
+"text": "very",
+"start": 12.08,
+"end": 12.3,
+"p": 0.81
+},
+{
+"text": "very",
+"start": 12.3,
+"end": 12.58,
+"p": 0.38
+},
+{
+"text": "big.",
+"start": 12.58,
+"end": 12.96,
+"p": 0.88
+}
+]
+}
+]
+}

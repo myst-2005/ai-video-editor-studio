@@ -1,0 +1,43 @@
+<template>
+  <style>
+    @font-face { font-family: "InterV"; src: url("assets/fonts/Inter.ttf") format("truetype"); font-weight: 100 900; }
+    @font-face { font-family: "AnekMal"; src: url("assets/fonts/AnekMalayalam.ttf") format("truetype"); font-weight: 100 800; }
+
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "InterV", sans-serif; color: #1D1D1F;
+             -webkit-font-smoothing: antialiased; }
+    #root .abs { position: absolute; }
+    #root .h { position: absolute; left: 120px; width: 840px; text-align: center; font-weight: 650;
+               letter-spacing: -0.035em; line-height: 1.04; font-size: 112px; }
+    #root .sub { position: absolute; left: 120px; width: 840px; text-align: center; font-weight: 450;
+                 font-size: 40px; letter-spacing: -0.01em; color: #6E6E73; }
+    #root .w { display: inline-block; }
+
+    #root #t-pre { top: 560px; color: #86868B; font-size: 42px; }
+    #root #t-pre b { color: #F5F5F7; font-weight: 600; }
+    #root #t-word { top: 630px; font-size: 250px; color: #FFFFFF; letter-spacing: -0.05em; }
+    #root #t-word .l { display: inline-block; }
+    #root #t-acr { position: absolute; left: 120px; top: 935px; width: 840px; text-align: center; font-size: 56px;
+                   font-weight: 500; line-height: 1.3; letter-spacing: -0.02em; color: #6E6E73; }
+    #root #t-acr b { color: #FFFFFF; font-weight: 700; }
+  </style>
+  <div id="root" data-composition-id="turn" data-width="1080" data-height="1920">
+    <div class="sub" id="t-pre"><b>edge</b> introduces</div>
+    <div class="h" id="t-word"><span class="l">S</span><span class="l">p</span><span class="l">a</span><span class="l">r</span><span class="l">k</span></div>
+    <div id="t-acr"><span class="w aw" id="t-a0"><b>S</b><span class="rest">tudent</span></span> <span class="w aw" id="t-a1"><b>P</b><span class="rest">articipation</span></span><br><span class="w aw" id="t-a2"><b>A</b><span class="rest">nd</span></span> <span class="w aw" id="t-a3"><b>R</b><span class="rest">eal-time</span></span> <span class="w aw" id="t-a4"><b>K</b><span class="rest">nowledge</span></span> </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t-pre", { opacity: 0, y: 0, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 0.6);
+    tl.fromTo("#t-word .l", { opacity: 0.0, filter: "blur(14px)", scale: 1.06 }, { opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.55, ease: "expo.out", stagger: 0.07 }, 3.99);
+    tl.fromTo("#t-a0", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "power2.out" }, 5.029999999999999);
+    tl.fromTo("#t-a1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "power2.out" }, 5.569999999999999);
+    tl.fromTo("#t-a2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "power2.out" }, 6.59);
+    tl.fromTo("#t-a3", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "power2.out" }, 6.87);
+    tl.fromTo("#t-a4", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "power2.out" }, 7.489999999999999);
+    tl.to("#t-a1 .rest, #t-a1 b", { color: "#A1E6CD", duration: 0.6, ease: "power2.inOut" }, 7.9399999999999995);
+    tl.to("#t-pre, #t-word, #t-acr", { opacity: 0, filter: "blur(8px)", duration: 0.3, ease: "power2.in" }, 8.32);
+
+    window.__timelines["turn"] = tl;
+  </script>
+</template>

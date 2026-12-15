@@ -1,0 +1,86 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "രണ്ടുപേർ Yes Ma'am ബാക്കി മുപ്പതും mute.",
+ "words": [
+  {
+   "text": "രണ്ടുപേർ",
+   "start": 0.58,
+   "end": 1.06,
+   "type": "word",
+   "logprob": -0.19545133353676647
+  },
+  {
+   "text": " ",
+   "start": 1.06,
+   "end": 1.62,
+   "type": "spacing",
+   "logprob": -0.8235155940055847
+  },
+  {
+   "text": "Yes",
+   "start": 1.62,
+   "end": 1.78,
+   "type": "word",
+   "logprob": -0.8235155940055847
+  },
+  {
+   "text": " ",
+   "start": 1.78,
+   "end": 1.84,
+   "type": "spacing",
+   "logprob": -0.7972849607467651
+  },
+  {
+   "text": "Ma'am",
+   "start": 1.84,
+   "end": 2.04,
+   "type": "word",
+   "logprob": -0.3197550118668005
+  },
+  {
+   "text": " ",
+   "start": 2.04,
+   "end": 2.7,
+   "type": "spacing",
+   "logprob": -0.12050186097621918
+  },
+  {
+   "text": "ബാക്കി",
+   "start": 2.7,
+   "end": 3.12,
+   "type": "word",
+   "logprob": -0.04201865677411357
+  },
+  {
+   "text": " ",
+   "start": 3.12,
+   "end": 3.16,
+   "type": "spacing",
+   "logprob": -0.1301000714302063
+  },
+  {
+   "text": "മുപ്പതും",
+   "start": 3.16,
+   "end": 3.68,
+   "type": "word",
+   "logprob": -0.03427443931286689
+  },
+  {
+   "text": " ",
+   "start": 3.68,
+   "end": 4.32,
+   "type": "spacing",
+   "logprob": -0.07180425524711609
+  },
+  {
+   "text": "mute.",
+   "start": 4.32,
+   "end": 4.78,
+   "type": "word",
+   "logprob": -0.06476386934518814
+  }
+ ],
+ "transcription_id": "qprSN1MgkHWEvBde81Zv",
+ "audio_duration_secs": 4.88
+}

@@ -1,0 +1,214 @@
+{
+"clip": "IMG_0891",
+"language": "ml",
+"lang_prob": 0.99,
+"segments": [
+{
+"start": 0.0,
+"end": 11.48,
+"text": "So guys we have come in an air taxi. We have to set the VRL in the taxi which is not a big deal. We just took the ticket and it is ready.",
+"avg_logprob": -0.81,
+"no_speech_prob": 0.01,
+"words": [
+{
+"text": "So",
+"start": 0.0,
+"end": 0.0,
+"p": 0.11
+},
+{
+"text": "guys",
+"start": 0.0,
+"end": 0.08,
+"p": 0.3
+},
+{
+"text": "we",
+"start": 0.08,
+"end": 0.44,
+"p": 0.44
+},
+{
+"text": "have",
+"start": 0.44,
+"end": 0.8,
+"p": 0.19
+},
+{
+"text": "come",
+"start": 0.8,
+"end": 0.8,
+"p": 0.44
+},
+{
+"text": "in",
+"start": 0.8,
+"end": 0.8,
+"p": 0.41
+},
+{
+"text": "an",
+"start": 0.8,
+"end": 0.86,
+"p": 0.48
+},
+{
+"text": "air",
+"start": 0.86,
+"end": 0.9,
+"p": 0.6
+},
+{
+"text": "taxi.",
+"start": 0.9,
+"end": 2.08,
+"p": 0.75
+},
+{
+"text": "We",
+"start": 3.22,
+"end": 3.82,
+"p": 0.38
+},
+{
+"text": "have",
+"start": 3.82,
+"end": 3.98,
+"p": 0.33
+},
+{
+"text": "to",
+"start": 3.98,
+"end": 4.02,
+"p": 0.6
+},
+{
+"text": "set",
+"start": 4.02,
+"end": 4.16,
+"p": 0.35
+},
+{
+"text": "the",
+"start": 4.16,
+"end": 4.16,
+"p": 0.22
+},
+{
+"text": "VRL",
+"start": 4.16,
+"end": 5.36,
+"p": 0.71
+},
+{
+"text": "in",
+"start": 5.36,
+"end": 5.88,
+"p": 0.14
+},
+{
+"text": "the",
+"start": 5.88,
+"end": 5.88,
+"p": 0.58
+},
+{
+"text": "taxi",
+"start": 5.88,
+"end": 5.88,
+"p": 0.58
+},
+{
+"text": "which",
+"start": 5.88,
+"end": 6.38,
+"p": 0.16
+},
+{
+"text": "is",
+"start": 6.38,
+"end": 6.58,
+"p": 0.93
+},
+{
+"text": "not",
+"start": 6.58,
+"end": 7.38,
+"p": 0.6
+},
+{
+"text": "a",
+"start": 7.38,
+"end": 7.76,
+"p": 0.37
+},
+{
+"text": "big",
+"start": 7.76,
+"end": 8.26,
+"p": 0.91
+},
+{
+"text": "deal.",
+"start": 8.26,
+"end": 8.52,
+"p": 0.92
+},
+{
+"text": "We",
+"start": 9.16,
+"end": 9.76,
+"p": 0.62
+},
+{
+"text": "just",
+"start": 9.76,
+"end": 9.94,
+"p": 0.78
+},
+{
+"text": "took",
+"start": 9.94,
+"end": 10.12,
+"p": 0.95
+},
+{
+"text": "the",
+"start": 10.12,
+"end": 10.24,
+"p": 0.89
+},
+{
+"text": "ticket",
+"start": 10.24,
+"end": 10.52,
+"p": 0.94
+},
+{
+"text": "and",
+"start": 10.52,
+"end": 10.84,
+"p": 0.18
+},
+{
+"text": "it",
+"start": 10.84,
+"end": 10.96,
+"p": 0.21
+},
+{
+"text": "is",
+"start": 10.96,
+"end": 11.46,
+"p": 0.7
+},
+{
+"text": "ready.",
+"start": 11.46,
+"end": 11.48,
+"p": 0.31
+}
+]
+}
+]
+}

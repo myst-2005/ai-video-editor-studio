@@ -1,0 +1,181 @@
+{
+"clip": "IMG_0914",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 0.98,
+"text": "Guys, there's a phone here.",
+"avg_logprob": -0.63,
+"no_speech_prob": 0.2,
+"words": [
+{
+"text": "Guys,",
+"start": 0.0,
+"end": 0.14,
+"p": 0.08
+},
+{
+"text": "there's",
+"start": 0.14,
+"end": 0.5,
+"p": 0.33
+},
+{
+"text": "a",
+"start": 0.5,
+"end": 0.56,
+"p": 0.95
+},
+{
+"text": "phone",
+"start": 0.56,
+"end": 0.72,
+"p": 0.17
+},
+{
+"text": "here.",
+"start": 0.72,
+"end": 0.98,
+"p": 0.62
+}
+]
+},
+{
+"start": 2.22,
+"end": 5.14,
+"text": "It's in ice and water.",
+"avg_logprob": -0.63,
+"no_speech_prob": 0.2,
+"words": [
+{
+"text": "It's",
+"start": 2.22,
+"end": 2.9,
+"p": 0.53
+},
+{
+"text": "in",
+"start": 2.9,
+"end": 3.26,
+"p": 0.41
+},
+{
+"text": "ice",
+"start": 3.26,
+"end": 4.08,
+"p": 0.71
+},
+{
+"text": "and",
+"start": 4.08,
+"end": 4.5,
+"p": 0.92
+},
+{
+"text": "water.",
+"start": 4.5,
+"end": 5.14,
+"p": 0.91
+}
+]
+},
+{
+"start": 6.56,
+"end": 8.38,
+"text": "It's in water for 100 minutes.",
+"avg_logprob": -0.63,
+"no_speech_prob": 0.2,
+"words": [
+{
+"text": "It's",
+"start": 6.56,
+"end": 7.24,
+"p": 0.49
+},
+{
+"text": "in",
+"start": 7.24,
+"end": 7.38,
+"p": 0.24
+},
+{
+"text": "water",
+"start": 7.38,
+"end": 7.38,
+"p": 0.78
+},
+{
+"text": "for",
+"start": 7.38,
+"end": 7.38,
+"p": 0.91
+},
+{
+"text": "100",
+"start": 7.38,
+"end": 7.74,
+"p": 0.59
+},
+{
+"text": "minutes.",
+"start": 7.74,
+"end": 8.38,
+"p": 0.71
+}
+]
+},
+{
+"start": 9.06,
+"end": 11.1,
+"text": "100 minutes, that is 1.5 hours.",
+"avg_logprob": -0.63,
+"no_speech_prob": 0.2,
+"words": [
+{
+"text": "100",
+"start": 9.06,
+"end": 9.74,
+"p": 0.08
+},
+{
+"text": "minutes,",
+"start": 9.74,
+"end": 10.14,
+"p": 0.6
+},
+{
+"text": "that",
+"start": 10.18,
+"end": 10.3,
+"p": 0.43
+},
+{
+"text": "is",
+"start": 10.3,
+"end": 10.38,
+"p": 0.63
+},
+{
+"text": "1",
+"start": 10.38,
+"end": 10.7,
+"p": 0.46
+},
+{
+"text": ".5",
+"start": 10.7,
+"end": 10.96,
+"p": 0.7
+},
+{
+"text": "hours.",
+"start": 10.96,
+"end": 11.1,
+"p": 0.86
+}
+]
+}
+]
+}

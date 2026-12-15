@@ -1,0 +1,315 @@
+{
+  "id": "03-nvidia-divorce-60s",
+  "title": "Could a divorce shake the AI stock market? (hypothetical, under 60 s)",
+  "language": "ml",
+  "scenes": [
+    {
+      "label": "Hook",
+      "look": "pop",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "1 DIVORCE",
+          "AI GIANT",
+          "STOCK *CRASH*?"
+        ]
+      },
+      "lines": [
+        {
+          "text": "ഒരു *Divorce Settlement* കാരണം",
+          "tag": "[mysterious]"
+        },
+        {
+          "text": "ലോകത്തിലെ ഏറ്റവും വലിയ AI company-യുടെ *stock* തകരുമെന്ന് പറഞ്ഞാൽ,"
+        },
+        {
+          "text": "നിങ്ങൾ വിശ്വസിക്കുമോ?",
+          "tag": "[curious]"
+        }
+      ]
+    },
+    {
+      "label": "Not a movie",
+      "look": "bold",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "NOT A",
+          "*MOVIE*"
+        ]
+      },
+      "lines": [
+        {
+          "text": "ഇത് സിനിമാക്കഥയല്ല.",
+          "tag": "[serious]"
+        }
+      ]
+    },
+    {
+      "label": "The shares",
+      "look": "brand",
+      "visual": {
+        "type": "icons",
+        "title": "Nvidia shares, held together",
+        "items": [
+          {
+            "icon": "User",
+            "label": "Jensen Huang",
+            "image": "images/jensen-huang.jpg",
+            "credit": "Photo: PMO India (GODL)"
+          },
+          {
+            "icon": "User",
+            "label": "Lori Huang"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Nvidia-യുടെ മുൻ CEO *Jensen Huang*-നും ഭാര്യ Lori-ക്കും"
+        },
+        {
+          "text": "ചേർന്ന് വലിയൊരു *Nvidia shareholding* ഉണ്ട്."
+        }
+      ]
+    },
+    {
+      "label": "Imagine",
+      "look": "paper",
+      "visual": {
+        "type": "doodle",
+        "kind": "split",
+        "labels": {
+          "stack": "SHARES",
+          "left": "50%",
+          "right": "50%",
+          "note": "HYPOTHETICAL"
+        }
+      },
+      "lines": [
+        {
+          "text": "*Imagine* ചെയ്യൂ, ഒരു divorce-ൽ ഈ shares divide ചെയ്യേണ്ടി വന്നാൽ?",
+          "tag": "[thoughtful]"
+        }
+      ]
+    },
+    {
+      "label": "The question",
+      "look": "pop",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "WHAT IF",
+          "THEY *SELL*?"
+        ]
+      },
+      "lines": [
+        {
+          "text": "അവ market-ൽ *വിറ്റഴിക്കപ്പെട്ടാൽ* എന്ത് സംഭവിക്കും?",
+          "tag": "[dramatic]"
+        }
+      ]
+    },
+    {
+      "label": "Hypothetical",
+      "look": "brand",
+      "visual": {
+        "type": "stamp",
+        "text": "Hypothetical",
+        "tone": "brand",
+        "icon": "Lightbulb",
+        "sub": "No divorce has been filed"
+      },
+      "lines": [
+        {
+          "text": "ഇതൊരു *hypothetical* situation മാത്രമാണ്.",
+          "tag": "[calm]"
+        }
+      ]
+    },
+    {
+      "label": "The backbone",
+      "look": "paper",
+      "visual": {
+        "type": "doodle",
+        "kind": "chip-ai",
+        "labels": {
+          "chip": "Nvidia chip",
+          "tools": "ChatGPT, Meta AI…"
+        }
+      },
+      "lines": [
+        {
+          "text": "പക്ഷേ ഓർക്കുക, AI ലോകത്തിന്റെ *backbone* ആണ് Nvidia.",
+          "tag": "[confidently]"
+        },
+        {
+          "text": "ChatGPT, Meta AI പോലുള്ള *AI services*-ന് Nvidia chips വേണം."
+        }
+      ],
+      "images": [
+        {
+          "src": "images/nvidia-logo.png",
+          "x": 70,
+          "y": 30,
+          "w": 320,
+          "style": "card",
+          "at": 0
+        },
+        {
+          "src": "images/chatgpt-logo.png",
+          "x": 630,
+          "y": 500,
+          "w": 120,
+          "style": "plain",
+          "at": 1
+        },
+        {
+          "src": "images/meta-ai-logo.png",
+          "x": 775,
+          "y": 500,
+          "w": 120,
+          "style": "card",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "label": "Example",
+      "look": "terminal",
+      "visual": {
+        "type": "flow",
+        "a": {
+          "label": "NVIDIA",
+          "image": "images/nvidia-logo.png"
+        },
+        "b": {
+          "label": "OPENAI",
+          "image": "images/openai-symbol.png"
+        },
+        "top": "UP TO $100B INVESTMENT",
+        "bottom": "MONEY USED ON NVIDIA SYSTEMS"
+      },
+      "lines": [
+        {
+          "text": "*2025*-ൽ Nvidia, OpenAI-യിൽ",
+          "say": "ടു തൗസൻഡ് ട്വന്റി ഫൈവിൽ Nvidia, OpenAI-യിൽ"
+        },
+        {
+          "text": "*$100 billion* വരെ invest ചെയ്യാനുള്ള പദ്ധതിയും പ്രഖ്യാപിച്ചു.",
+          "say": "നൂറ് ബില്യൺ ഡോളർ വരെ invest ചെയ്യാനുള്ള പദ്ധതിയും പ്രഖ്യാപിച്ചു.",
+          "tag": "[impressed]"
+        }
+      ]
+    },
+    {
+      "label": "Ripple",
+      "look": "brand",
+      "visual": {
+        "type": "domino",
+        "labels": [
+          "NVIDIA",
+          "AI LABS",
+          "CLOUD",
+          "TECH",
+          "MARKET"
+        ]
+      },
+      "lines": [
+        {
+          "text": "അപ്പോൾ ഒരു വലിയ company-ക്ക് *പ്രശ്നം* വന്നാൽ,",
+          "tag": "[serious]"
+        }
+      ]
+    },
+    {
+      "label": "Panic",
+      "look": "terminal",
+      "visual": {
+        "type": "ticker",
+        "symbol": "AI STOCKS",
+        "change": -8,
+        "tag": "WHAT IF",
+        "headline": "Example scenario, not real data",
+        "trend": "crash"
+      },
+      "lines": [
+        {
+          "text": "*Investors* panic ആകാം, stock prices താഴാം.",
+          "tag": "[worried]"
+        }
+      ]
+    },
+    {
+      "label": "Worldwide",
+      "look": "terminal",
+      "visual": {
+        "type": "globe",
+        "from": "USA",
+        "to": "INDIA",
+        "caption": "US market → the world"
+      },
+      "lines": [
+        {
+          "text": "അതിന്റെ *impact* അമേരിക്കയിൽ മാത്രമല്ല, ഇന്ത്യയിലും എത്താം.",
+          "tag": "[dramatic]"
+        }
+      ]
+    },
+    {
+      "label": "Connected",
+      "look": "bold",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "EVERYTHING IS",
+          "*CONNECTED*"
+        ]
+      },
+      "lines": [
+        {
+          "text": "കാരണം *economies* എല്ലാം connected ആണ്."
+        }
+      ]
+    },
+    {
+      "label": "Below the surface",
+      "look": "paper",
+      "visual": {
+        "type": "doodle",
+        "kind": "learn",
+        "labels": {
+          "tip": "TECHNOLOGY",
+          "mid": "INVESTMENTS",
+          "deep": "MARKETS"
+        }
+      },
+      "lines": [
+        {
+          "text": "AI വെറും *technology* അല്ല.",
+          "tag": "[thoughtful]"
+        },
+        {
+          "text": "അതിന്റെ പിന്നിൽ വലിയൊരു *financial ecosystem* ഉണ്ട്."
+        }
+      ]
+    },
+    {
+      "label": "Domino effect",
+      "look": "pop",
+      "visual": {
+        "type": "kinetic",
+        "phrases": [
+          "SMALL EVENT",
+          "*BIG* EFFECT"
+        ]
+      },
+      "lines": [
+        {
+          "text": "ഒരു ചെറിയ സംഭവം പോലും വലിയൊരു *domino effect* ഉണ്ടാക്കാം.",
+          "tag": "[dramatic]"
+        }
+      ]
+    }
+  ]
+}

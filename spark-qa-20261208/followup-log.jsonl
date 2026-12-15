@@ -1,0 +1,8 @@
+{"step":"teacher refresh in lobby","data":{"pin":"275857","count":"1"}}
+{"step":"host refresh during countdown","data":{"ready":false,"library":true}}
+{"step":"host offline-online without reload","data":{"questionStillOpen":true,"studentStillLocked":true}}
+{"step":"legacy sample scored","data":{"prompt":"What does 'AI' stand for?","result":"+995 points"}}
+{"step":"late join during reveal","data":{"message":"2 players in the room. You can go back to Meet. Spark keeps your place.","resultVisible":false}}
+{"step":"late join advances","data":{"round":"Question 2 of 5","question":"Which of these is a large language model (LLM) based assistant?"}}
+{"step":"blank cloud response","data":{"valid":false,"count":"0"}}
+{"step":"repeated word sizing","data":{"host":[{"text":"Rose 2","fontSize":"44.8px"},{"text":"Lily 1","fontSize":"30.4px"}],"student":[{"text":"Rose 2","fontSize":"44.8px"},{"text":"Lily 1","fontSize":"30.4px"}]}}

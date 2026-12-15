@@ -1,0 +1,72 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "മിനിറ്റുകൾക്കുള്ളിൽ നിങ്ങളുടെ സ്വന്തം Holland Code.",
+ "words": [
+  {
+   "text": "മിനിറ്റുകൾക്കുള്ളിൽ",
+   "start": 0.14,
+   "end": 1.04,
+   "type": "word",
+   "logprob": -0.02299611279618387
+  },
+  {
+   "text": " ",
+   "start": 1.04,
+   "end": 1.34,
+   "type": "spacing",
+   "logprob": -0.0018943476025015116
+  },
+  {
+   "text": "നിങ്ങളുടെ",
+   "start": 1.36,
+   "end": 1.78,
+   "type": "word",
+   "logprob": -0.0018943476025015116
+  },
+  {
+   "text": " ",
+   "start": 1.78,
+   "end": 1.82,
+   "type": "spacing",
+   "logprob": -0.00011002412065863609
+  },
+  {
+   "text": "സ്വന്തം",
+   "start": 1.82,
+   "end": 2.16,
+   "type": "word",
+   "logprob": -9.772935767874255e-05
+  },
+  {
+   "text": " ",
+   "start": 2.16,
+   "end": 2.4,
+   "type": "spacing",
+   "logprob": -0.06407902389764786
+  },
+  {
+   "text": "Holland",
+   "start": 2.4,
+   "end": 2.76,
+   "type": "word",
+   "logprob": -0.06407902389764786
+  },
+  {
+   "text": " ",
+   "start": 2.76,
+   "end": 2.84,
+   "type": "spacing",
+   "logprob": -0.3961799144744873
+  },
+  {
+   "text": "Code.",
+   "start": 2.84,
+   "end": 3.02,
+   "type": "word",
+   "logprob": -0.32064775489270686
+  }
+ ],
+ "transcription_id": "cugVVi9D2DQ7hRqgIPbP",
+ "audio_duration_secs": 3.04
+}

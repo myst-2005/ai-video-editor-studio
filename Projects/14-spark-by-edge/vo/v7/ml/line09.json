@@ -1,0 +1,156 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "students' engagement കൂടും, interaction മെച്ചപ്പെടും, അവർ കൂടുതൽ പഠിക്കും, നിങ്ങളുടെ channel വളരും.",
+ "words": [
+  {
+   "text": "students'",
+   "start": 0.16,
+   "end": 0.62,
+   "type": "word",
+   "logprob": -0.58
+  },
+  {
+   "text": " ",
+   "start": 0.62,
+   "end": 0.66,
+   "type": "spacing",
+   "logprob": -0.11
+  },
+  {
+   "text": "engagement",
+   "start": 0.68,
+   "end": 1.58,
+   "type": "word",
+   "logprob": -0.11
+  },
+  {
+   "text": " ",
+   "start": 1.58,
+   "end": 1.66,
+   "type": "spacing",
+   "logprob": -0.18
+  },
+  {
+   "text": "കൂടും,",
+   "start": 1.68,
+   "end": 1.9,
+   "type": "word",
+   "logprob": -0.13
+  },
+  {
+   "text": " ",
+   "start": 1.9,
+   "end": 2.24,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "interaction",
+   "start": 2.24,
+   "end": 2.86,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 2.86,
+   "end": 2.92,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "മെച്ചപ്പെടും,",
+   "start": 2.92,
+   "end": 3.4,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.4,
+   "end": 3.7,
+   "type": "spacing",
+   "logprob": -0.08
+  },
+  {
+   "text": "അവർ",
+   "start": 3.7,
+   "end": 3.86,
+   "type": "word",
+   "logprob": -0.08
+  },
+  {
+   "text": " ",
+   "start": 3.86,
+   "end": 3.96,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "കൂടുതൽ",
+   "start": 3.98,
+   "end": 4.54,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 4.54,
+   "end": 4.62,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "പഠിക്കും,",
+   "start": 4.62,
+   "end": 4.96,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 4.96,
+   "end": 5.56,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "നിങ്ങളുടെ",
+   "start": 5.56,
+   "end": 5.98,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 5.98,
+   "end": 6.04,
+   "type": "spacing",
+   "logprob": -0.4
+  },
+  {
+   "text": "channel",
+   "start": 6.04,
+   "end": 6.44,
+   "type": "word",
+   "logprob": -0.4
+  },
+  {
+   "text": " ",
+   "start": 6.44,
+   "end": 6.6,
+   "type": "spacing",
+   "logprob": -0.36
+  },
+  {
+   "text": "വളരും.",
+   "start": 6.6,
+   "end": 6.86,
+   "type": "word",
+   "logprob": -0.12
+  }
+ ],
+ "transcription_id": "q0YQS1T01TbLfB6lCe85",
+ "audio_duration_secs": 6.88
+}

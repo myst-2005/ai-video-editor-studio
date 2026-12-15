@@ -1,0 +1,151 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Segoe UI,62,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H96000000&,-1,0,0,0,100,100,0,0,1,3.2,2,2,120,120,64,1
+Style: Title,Segoe UI Black,150,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H80000000&,-1,0,0,0,100,100,1,0,1,0,6,1,110,110,150,1
+Style: Kicker,Segoe UI,44,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H80000000&,-1,0,0,0,100,100,6,0,1,0,3,1,114,110,120,1
+Style: TagSmall,Segoe UI,34,&H00FFFFFF&,&H00FFFFFF&,&H00F98205&,&H00000000&,-1,0,0,0,100,100,4,0,3,12,0,7,80,80,64,1
+Style: TagBig,Segoe UI,66,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H90000000&,-1,0,0,0,100,100,0,0,1,0,4,7,84,80,118,1
+Style: Lower,Segoe UI,44,&H001A191A&,&H001A191A&,&H00FFFFFF&,&H00000000&,-1,0,0,0,100,100,0,0,3,16,0,1,84,80,150,1
+Style: Label,Segoe UI,54,&H001A191A&,&H001A191A&,&H00FFFFFF&,&H00000000&,-1,0,0,0,100,100,0,0,3,14,0,7,0,0,0,1
+Style: End,Segoe UI Black,110,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H90000000&,-1,0,0,0,100,100,0,0,1,0,5,4,140,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.00,0:00:01.93,Cap,,0,0,0,,Okay, this is so crazy!
+Dialogue: 5,0:00:02.05,0:00:04.93,Cap,,0,0,0,,It's in ice and water.
+Dialogue: 5,0:00:08.17,0:00:09.12,Cap,,0,0,0,,We just took the ticket.
+Dialogue: 5,0:00:09.93,0:00:10.87,Cap,,0,0,0,,This is a projector.
+Dialogue: 5,0:00:10.87,0:00:15.87,Cap,,0,0,0,,Data-driven governance at its peak.
+Dialogue: 5,0:00:15.87,0:00:17.97,Cap,,0,0,0,,Guys, this could be a very, very wild take.
+Dialogue: 5,0:00:21.47,0:00:23.50,Cap,,0,0,0,,Hello guys, welcome back to the final
+Dialogue: 5,0:00:23.35,0:00:25.32,Cap,,0,0,0,,day of GITEX. Today we came to North
+Dialogue: 5,0:00:25.17,0:00:26.80,Cap,,0,0,0,,Hall to cover the main thing.
+Dialogue: 5,0:00:27.09,0:00:29.98,Cap,,0,0,0,,We didn't cover North Hall yesterday,
+Dialogue: 5,0:00:29.83,0:00:31.93,Cap,,0,0,0,,because it's very, very big.
+Dialogue: 5,0:00:36.13,0:00:37.53,Cap,,0,0,0,,So guys, we're at the air taxi.
+Dialogue: 5,0:00:37.65,0:00:42.09,Cap,,0,0,0,,We get to try it in VR, which is not a
+Dialogue: 5,0:00:41.94,0:00:43.10,Cap,,0,0,0,,big deal.
+Dialogue: 5,0:00:43.19,0:00:44.39,Cap,,0,0,0,,We just took the ticket, and it's ready.
+Dialogue: 5,0:00:44.24,0:00:45.66,Cap,,0,0,0,,If you look, you can see the name and everything.
+Dialogue: 5,0:00:54.30,0:00:55.35,Cap,,0,0,0,,This is the special thing about this
+Dialogue: 5,0:00:55.20,0:00:56.15,Cap,,0,0,0,,display. Look at the background.
+Dialogue: 5,0:00:56.27,0:00:59.55,Cap,,0,0,0,,Guys, it's a screen you can see right
+Dialogue: 5,0:00:59.40,0:01:01.32,Cap,,0,0,0,,through. Transparent.
+Dialogue: 5,0:01:01.33,0:01:02.73,Cap,,0,0,0,,This is a transparent monitor.
+Dialogue: 5,0:01:02.88,0:01:06.24,Cap,,0,0,0,,You can see the background, and at the
+Dialogue: 5,0:01:06.09,0:01:08.63,Cap,,0,0,0,,same time it's a touch screen.
+Dialogue: 5,0:01:12.03,0:01:15.82,Cap,,0,0,0,,So guys, literally, from the finance
+Dialogue: 5,0:01:15.67,0:01:17.74,Cap,,0,0,0,,sector to health...
+Dialogue: 5,0:01:17.85,0:01:20.87,Cap,,0,0,0,,they bring AI into everything.
+Dialogue: 5,0:01:20.87,0:01:24.54,Cap,,0,0,0,,That's one of the really good things
+Dialogue: 5,0:01:24.39,0:01:25.57,Cap,,0,0,0,,about Dubai.
+Dialogue: 5,0:01:29.17,0:01:34.61,Cap,,0,0,0,,The reason Dubai can do things like this
+Dialogue: 5,0:01:34.46,0:01:38.57,Cap,,0,0,0,,is because they're data-driven.
+Dialogue: 5,0:01:38.61,0:01:40.47,Cap,,0,0,0,,Dubai is basically data-driven.
+Dialogue: 5,0:01:40.49,0:01:44.26,Cap,,0,0,0,,They have really good data governance,
+Dialogue: 5,0:01:44.11,0:01:46.97,Cap,,0,0,0,,and the data is all connected.
+Dialogue: 5,0:01:46.97,0:01:49.67,Cap,,0,0,0,,So they can easily move whatever
+Dialogue: 5,0:01:49.52,0:01:52.70,Cap,,0,0,0,,platform they build, because they have
+Dialogue: 5,0:01:52.55,0:01:53.27,Cap,,0,0,0,,the data.
+Dialogue: 5,0:01:53.27,0:01:55.68,Cap,,0,0,0,,That's one of the cool things about
+Dialogue: 5,0:01:55.53,0:01:58.27,Cap,,0,0,0,,Dubai: data-driven governance at its peak.
+Dialogue: 5,0:01:58.27,0:02:02.14,Cap,,0,0,0,,Guys, this is a UAE auction, and the
+Dialogue: 5,0:02:01.99,0:02:05.34,Cap,,0,0,0,,interesting thing: I think it's
+Dialogue: 5,0:02:05.19,0:02:07.67,Cap,,0,0,0,,completely AI-generated.
+Dialogue: 5,0:02:07.79,0:02:11.77,Cap,,0,0,0,,So I think the UAE has started vibe coding.
+Dialogue: 5,0:02:11.77,0:02:12.77,Cap,,0,0,0,,Even now, lots of people tell me most
+Dialogue: 5,0:02:12.62,0:02:13.70,Cap,,0,0,0,,companies still haven't accepted vibe coding.
+Dialogue: 5,0:02:13.79,0:02:15.63,Cap,,0,0,0,,Here in Dubai, it's gone full stack.
+Dialogue: 5,0:02:15.48,0:02:17.07,Cap,,0,0,0,,You can tell when you see the UI.
+Dialogue: 5,0:02:17.13,0:02:20.65,Cap,,0,0,0,,It looks like they didn't hand-build the
+Dialogue: 5,0:02:20.50,0:02:23.53,Cap,,0,0,0,,UI. It's made without standard code.
+Dialogue: 5,0:02:23.61,0:02:25.47,Cap,,0,0,0,,So yeah, start using AI, guys.
+Dialogue: 5,0:02:28.57,0:02:30.67,Cap,,0,0,0,,Guys, this could be a very, very wild take.
+Dialogue: 5,0:02:30.73,0:02:36.33,Cap,,0,0,0,,But the way Dubai is using AI, there's a
+Dialogue: 5,0:02:36.18,0:02:41.79,Cap,,0,0,0,,high chance they're using API models for
+Dialogue: 5,0:02:41.64,0:02:43.17,Cap,,0,0,0,,everything.
+Dialogue: 5,0:02:43.30,0:02:48.12,Cap,,0,0,0,,If AI prices go up, it could affect
+Dialogue: 5,0:02:47.97,0:02:51.17,Cap,,0,0,0,,Dubai's infrastructure.
+Dialogue: 5,0:02:51.24,0:02:52.72,Cap,,0,0,0,,It's a possibility.
+Dialogue: 5,0:02:52.57,0:02:55.38,Cap,,0,0,0,,God forbid, nothing like that happens,
+Dialogue: 5,0:02:55.23,0:02:57.60,Cap,,0,0,0,,because they're using AI so much.
+Dialogue: 5,0:02:57.69,0:03:00.88,Cap,,0,0,0,,Unless they move to their own models, I
+Dialogue: 5,0:03:00.73,0:03:04.00,Cap,,0,0,0,,think it's a big risk for them, at least.
+Dialogue: 5,0:03:04.00,0:03:06.96,Cap,,0,0,0,,Guys, there's a phone here.
+Dialogue: 5,0:03:06.81,0:03:09.10,Cap,,0,0,0,,It's in ice and water.
+Dialogue: 5,0:03:09.16,0:03:11.10,Cap,,0,0,0,,It's been in the water for 100 minutes.
+Dialogue: 5,0:03:11.10,0:03:15.90,Cap,,0,0,0,,This one's in ice, and this one's in rocks.
+Dialogue: 5,0:03:15.90,0:03:16.83,Cap,,0,0,0,,This is a projector.
+Dialogue: 5,0:03:16.97,0:03:20.04,Cap,,0,0,0,,I don't know if you can see it, but this
+Dialogue: 5,0:03:19.89,0:03:21.13,Cap,,0,0,0,,is the projector.
+Dialogue: 5,0:03:21.21,0:03:22.43,Cap,,0,0,0,,It's very tough.
+Dialogue: 5,0:03:22.49,0:03:24.56,Cap,,0,0,0,,Multi-display.
+Dialogue: 5,0:03:25.32,0:03:27.63,Cap,,0,0,0,,Super duper.
+Dialogue: 5,0:03:29.83,0:03:31.77,Cap,,0,0,0,,Okay, this is so crazy!
+Dialogue: 5,0:03:36.69,0:03:38.75,Cap,,0,0,0,,It's a very grey area.
+Dialogue: 5,0:03:38.60,0:03:40.57,Cap,,0,0,0,,Very, very grey area.
+Dialogue: 5,0:03:40.42,0:03:42.87,Cap,,0,0,0,,But I always urge people...
+Dialogue: 5,0:03:44.99,0:03:47.90,Cap,,0,0,0,,You can open your eyes.
+Dialogue: 5,0:03:47.75,0:03:50.67,Cap,,0,0,0,,You can touch the snow.
+Dialogue: 5,0:03:50.88,0:03:53.39,Cap,,0,0,0,,We got a nice cookie.
+Dialogue: 5,0:03:53.24,0:03:56.27,Cap,,0,0,0,,It was actually very crazy.
+Dialogue: 5,0:03:56.42,0:04:00.30,Cap,,0,0,0,,There was a lot of sound and light
+Dialogue: 5,0:04:00.15,0:04:01.80,Cap,,0,0,0,,therapy inside.
+Dialogue: 5,0:04:01.90,0:04:04.12,Cap,,0,0,0,,You get to talk to the future.
+Dialogue: 5,0:04:03.97,0:04:05.37,Cap,,0,0,0,,It's really crazy.
+Dialogue: 5,0:04:05.22,0:04:06.93,Cap,,0,0,0,,And also very emotional.
+Dialogue: 5,0:04:09.47,0:04:12.85,Cap,,0,0,0,,You get a cookie, and inside there are
+Dialogue: 5,0:04:12.70,0:04:14.81,Cap,,0,0,0,,lots of things written.
+Dialogue: 5,0:04:14.66,0:04:18.21,Cap,,0,0,0,,About me, my future, patience, kindness,
+Dialogue: 5,0:04:18.06,0:04:19.60,Cap,,0,0,0,,all those things.
+Dialogue: 5,0:04:19.60,0:04:21.69,Cap,,0,0,0,,Okay guys, almost everything is covered.
+Dialogue: 5,0:04:22.00,0:04:26.91,Cap,,0,0,0,,But I might have missed some stalls.
+Dialogue: 5,0:04:26.76,0:04:30.20,Cap,,0,0,0,,It's very, very, very big.
+Dialogue: 5,0:04:30.34,0:04:32.39,Cap,,0,0,0,,So yeah, GITEX is ending.
+Dialogue: 5,0:04:32.24,0:04:33.60,Cap,,0,0,0,,It's really great.
+Dialogue: 5,0:04:33.74,0:04:35.90,Cap,,0,0,0,,I feel it's very saturated.
+Dialogue: 5,0:04:35.75,0:04:38.52,Cap,,0,0,0,,In a lot of stalls, especially SaaS
+Dialogue: 5,0:04:38.37,0:04:40.70,Cap,,0,0,0,,products, they're all the same.
+Dialogue: 5,0:04:40.76,0:04:44.33,Cap,,0,0,0,,CRM: I've seen maybe 5–10.
+Dialogue: 5,0:04:44.18,0:04:47.23,Cap,,0,0,0,,Lead generation: 5–10.
+Dialogue: 5,0:04:47.08,0:04:48.50,Cap,,0,0,0,,HRM: 5–10.
+Dialogue: 5,0:04:48.58,0:04:50.30,Cap,,0,0,0,,The other insight:
+Dialogue: 5,0:04:50.39,0:04:55.19,Cap,,0,0,0,,most of the Indian startups here are
+Dialogue: 5,0:04:55.04,0:04:58.40,Cap,,0,0,0,,selling software products.
+Dialogue: 5,0:04:58.58,0:05:02.17,Cap,,0,0,0,,There are lots of hardware products from
+Dialogue: 5,0:05:02.02,0:05:04.87,Cap,,0,0,0,,Japan, Korea and other countries.
+Dialogue: 5,0:05:04.94,0:05:08.37,Cap,,0,0,0,,I think that's actually really good.
+Dialogue: 5,0:05:08.22,0:05:11.57,Cap,,0,0,0,,That's why the software is so good.
+Dialogue: 5,0:05:11.42,0:05:13.85,Cap,,0,0,0,,Hardware isn't like that.
+Dialogue: 5,0:05:16.13,0:05:18.73,Cap,,0,0,0,,GITEX is done. Expo City is behind me.
+Dialogue: 8,0:00:21.62,0:00:24.42,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}DAY 3
+Dialogue: 8,0:00:21.74,0:00:24.42,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}The final day
+Dialogue: 8,0:00:32.08,0:00:34.88,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}COOL THING #1
+Dialogue: 8,0:00:32.20,0:00:34.88,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}The air taxi
+Dialogue: 8,0:00:54.45,0:00:57.25,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}COOL THING #2
+Dialogue: 8,0:00:54.57,0:00:57.25,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}See-through screens
+Dialogue: 8,0:01:12.18,0:01:14.98,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}DUBAI
+Dialogue: 8,0:01:12.30,0:01:14.98,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}AI in everything
+Dialogue: 8,0:01:58.42,0:02:01.22,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}VIBE CODING
+Dialogue: 8,0:01:58.54,0:02:01.22,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}Built with AI?
+Dialogue: 8,0:02:28.72,0:02:31.52,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}MY TAKE
+Dialogue: 8,0:02:28.84,0:02:31.52,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}A wild one
+Dialogue: 8,0:03:04.15,0:03:06.95,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}COOL THING #3
+Dialogue: 8,0:03:04.27,0:03:06.95,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}Rugged tech
+Dialogue: 8,0:03:27.78,0:03:30.58,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}COOL THING #4
+Dialogue: 8,0:03:27.90,0:03:30.58,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}The speed test
+Dialogue: 8,0:03:36.72,0:03:39.52,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}MAIN STAGE
+Dialogue: 8,0:03:36.84,0:03:39.52,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}The Global Reset 2027
+Dialogue: 8,0:03:45.02,0:03:47.82,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}THE COOKIE ROOM
+Dialogue: 8,0:03:45.14,0:03:47.82,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}Talk to your future
+Dialogue: 8,0:04:19.75,0:04:22.55,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}WRAP-UP
+Dialogue: 8,0:04:19.87,0:04:22.55,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}GITEX ends
+Dialogue: 9,0:05:23.03,0:05:32.73,End,,0,0,0,,{\fad(300,0)\pos(140,470)}Thanks for watching!
+Dialogue: 9,0:05:23.43,0:05:32.73,Kicker,,0,0,0,,{\fad(300,0)\an4\pos(146,590)\c&H00F98205&}WATCH DAY 2 {\c&HFFFFFF&}·  SUBSCRIBE

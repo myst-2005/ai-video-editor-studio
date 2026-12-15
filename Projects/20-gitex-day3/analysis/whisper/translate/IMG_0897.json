@@ -1,0 +1,118 @@
+{
+"clip": "IMG_0897",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 12.66,
+"text": "This is the luggage for the flight to Dubai, like astronaut Dubai, like knowledge, finance, logistics, yeah.",
+"avg_logprob": -0.79,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "This",
+"start": 0.0,
+"end": 0.2,
+"p": 0.24
+},
+{
+"text": "is",
+"start": 0.2,
+"end": 0.22,
+"p": 0.85
+},
+{
+"text": "the",
+"start": 0.22,
+"end": 0.42,
+"p": 0.36
+},
+{
+"text": "luggage",
+"start": 0.42,
+"end": 0.94,
+"p": 0.73
+},
+{
+"text": "for",
+"start": 0.94,
+"end": 1.28,
+"p": 0.1
+},
+{
+"text": "the",
+"start": 1.28,
+"end": 1.54,
+"p": 0.19
+},
+{
+"text": "flight",
+"start": 1.54,
+"end": 1.74,
+"p": 0.57
+},
+{
+"text": "to",
+"start": 1.74,
+"end": 3.18,
+"p": 0.18
+},
+{
+"text": "Dubai,",
+"start": 3.18,
+"end": 4.08,
+"p": 0.97
+},
+{
+"text": "like",
+"start": 4.24,
+"end": 5.5,
+"p": 0.27
+},
+{
+"text": "astronaut",
+"start": 5.5,
+"end": 6.04,
+"p": 0.47
+},
+{
+"text": "Dubai,",
+"start": 6.04,
+"end": 6.88,
+"p": 0.48
+},
+{
+"text": "like",
+"start": 7.18,
+"end": 7.72,
+"p": 0.7
+},
+{
+"text": "knowledge,",
+"start": 7.72,
+"end": 8.26,
+"p": 0.87
+},
+{
+"text": "finance,",
+"start": 8.72,
+"end": 9.44,
+"p": 0.89
+},
+{
+"text": "logistics,",
+"start": 9.56,
+"end": 11.2,
+"p": 0.93
+},
+{
+"text": "yeah.",
+"start": 11.68,
+"end": 12.66,
+"p": 0.69
+}
+]
+}
+]
+}

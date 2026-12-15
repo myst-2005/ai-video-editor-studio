@@ -1,0 +1,114 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "Spark by Edge എല്ലാ online class real participation",
+ "words": [
+  {
+   "text": "Spark",
+   "start": 0.06,
+   "end": 0.52,
+   "type": "word",
+   "logprob": -0.369293749332428
+  },
+  {
+   "text": " ",
+   "start": 0.52,
+   "end": 0.76,
+   "type": "spacing",
+   "logprob": -0.015869978815317154
+  },
+  {
+   "text": "by",
+   "start": 0.76,
+   "end": 0.9,
+   "type": "word",
+   "logprob": -0.015869978815317154
+  },
+  {
+   "text": " ",
+   "start": 0.9,
+   "end": 0.94,
+   "type": "spacing",
+   "logprob": -0.05992651358246803
+  },
+  {
+   "text": "Edge",
+   "start": 0.94,
+   "end": 1.22,
+   "type": "word",
+   "logprob": -0.05992651358246803
+  },
+  {
+   "text": " ",
+   "start": 1.22,
+   "end": 2.14,
+   "type": "spacing",
+   "logprob": -0.0809415802359581
+  },
+  {
+   "text": "എല്ലാ",
+   "start": 2.18,
+   "end": 2.48,
+   "type": "word",
+   "logprob": -0.0809415802359581
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.56,
+   "type": "spacing",
+   "logprob": -0.23275771737098694
+  },
+  {
+   "text": "online",
+   "start": 2.56,
+   "end": 2.9,
+   "type": "word",
+   "logprob": -0.23275771737098694
+  },
+  {
+   "text": " ",
+   "start": 2.9,
+   "end": 2.96,
+   "type": "spacing",
+   "logprob": -0.701168954372406
+  },
+  {
+   "text": "class",
+   "start": 2.96,
+   "end": 3.24,
+   "type": "word",
+   "logprob": -0.701168954372406
+  },
+  {
+   "text": " ",
+   "start": 3.24,
+   "end": 3.3,
+   "type": "spacing",
+   "logprob": -0.32662490010261536
+  },
+  {
+   "text": "real",
+   "start": 3.7,
+   "end": 3.9,
+   "type": "word",
+   "logprob": -0.32662490010261536
+  },
+  {
+   "text": " ",
+   "start": 3.9,
+   "end": 4.0,
+   "type": "spacing",
+   "logprob": -0.0022257810924202204
+  },
+  {
+   "text": "participation",
+   "start": 4.0,
+   "end": 4.7,
+   "type": "word",
+   "logprob": -0.0022257810924202204
+  }
+ ],
+ "transcription_id": "n3Zbh7PLjZMmTwJjZu8x",
+ "audio_duration_secs": 4.72
+}

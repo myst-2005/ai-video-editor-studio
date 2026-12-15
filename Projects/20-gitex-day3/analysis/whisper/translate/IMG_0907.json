@@ -1,0 +1,766 @@
+{
+"clip": "IMG_0907",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 14.77,
+"text": "Guys, this could be a very very very wild take. But I think, you know what I think, AI is using Dubai like this, there could be high possibilities that they are using IAN model for everything.",
+"avg_logprob": -0.42,
+"no_speech_prob": 0.13,
+"words": [
+{
+"text": "Guys,",
+"start": 0.0,
+"end": 0.04,
+"p": 0.03
+},
+{
+"text": "this",
+"start": 0.14,
+"end": 0.38,
+"p": 0.86
+},
+{
+"text": "could",
+"start": 0.38,
+"end": 0.54,
+"p": 0.92
+},
+{
+"text": "be",
+"start": 0.54,
+"end": 0.74,
+"p": 0.98
+},
+{
+"text": "a",
+"start": 0.74,
+"end": 0.84,
+"p": 0.64
+},
+{
+"text": "very",
+"start": 0.84,
+"end": 1.06,
+"p": 0.91
+},
+{
+"text": "very",
+"start": 1.06,
+"end": 1.38,
+"p": 0.71
+},
+{
+"text": "very",
+"start": 1.38,
+"end": 1.6,
+"p": 0.53
+},
+{
+"text": "wild",
+"start": 1.6,
+"end": 1.88,
+"p": 0.92
+},
+{
+"text": "take.",
+"start": 1.88,
+"end": 2.16,
+"p": 0.87
+},
+{
+"text": "But",
+"start": 2.36,
+"end": 2.82,
+"p": 0.87
+},
+{
+"text": "I",
+"start": 2.82,
+"end": 2.98,
+"p": 0.7
+},
+{
+"text": "think,",
+"start": 2.98,
+"end": 3.34,
+"p": 1.0
+},
+{
+"text": "you",
+"start": 3.42,
+"end": 4.32,
+"p": 0.67
+},
+{
+"text": "know",
+"start": 4.45,
+"end": 4.65,
+"p": 0.99
+},
+{
+"text": "what",
+"start": 4.65,
+"end": 5.01,
+"p": 0.94
+},
+{
+"text": "I",
+"start": 5.01,
+"end": 5.17,
+"p": 0.95
+},
+{
+"text": "think,",
+"start": 5.17,
+"end": 5.47,
+"p": 0.99
+},
+{
+"text": "AI",
+"start": 5.55,
+"end": 6.25,
+"p": 0.28
+},
+{
+"text": "is",
+"start": 6.25,
+"end": 6.39,
+"p": 0.5
+},
+{
+"text": "using",
+"start": 6.39,
+"end": 6.67,
+"p": 0.83
+},
+{
+"text": "Dubai",
+"start": 6.67,
+"end": 7.13,
+"p": 0.79
+},
+{
+"text": "like",
+"start": 7.13,
+"end": 7.59,
+"p": 0.4
+},
+{
+"text": "this,",
+"start": 7.59,
+"end": 7.59,
+"p": 0.97
+},
+{
+"text": "there",
+"start": 7.99,
+"end": 9.07,
+"p": 0.2
+},
+{
+"text": "could",
+"start": 9.23,
+"end": 9.61,
+"p": 0.88
+},
+{
+"text": "be",
+"start": 9.61,
+"end": 10.53,
+"p": 0.98
+},
+{
+"text": "high",
+"start": 10.53,
+"end": 10.75,
+"p": 0.82
+},
+{
+"text": "possibilities",
+"start": 10.75,
+"end": 11.45,
+"p": 0.86
+},
+{
+"text": "that",
+"start": 11.45,
+"end": 12.45,
+"p": 0.81
+},
+{
+"text": "they",
+"start": 12.45,
+"end": 12.69,
+"p": 0.97
+},
+{
+"text": "are",
+"start": 12.69,
+"end": 12.81,
+"p": 0.84
+},
+{
+"text": "using",
+"start": 12.81,
+"end": 13.17,
+"p": 1.0
+},
+{
+"text": "IAN",
+"start": 13.17,
+"end": 13.85,
+"p": 0.6
+},
+{
+"text": "model",
+"start": 13.85,
+"end": 14.09,
+"p": 0.83
+},
+{
+"text": "for",
+"start": 14.09,
+"end": 14.37,
+"p": 0.99
+},
+{
+"text": "everything.",
+"start": 14.37,
+"end": 14.77,
+"p": 0.99
+}
+]
+},
+{
+"start": 16.33,
+"end": 20.51,
+"text": "So what I am saying is, this could be a really hard topic.",
+"avg_logprob": -0.41,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "So",
+"start": 16.33,
+"end": 16.89,
+"p": 0.06
+},
+{
+"text": "what",
+"start": 16.89,
+"end": 17.03,
+"p": 0.44
+},
+{
+"text": "I",
+"start": 17.03,
+"end": 17.19,
+"p": 0.77
+},
+{
+"text": "am",
+"start": 17.19,
+"end": 17.23,
+"p": 0.53
+},
+{
+"text": "saying",
+"start": 17.23,
+"end": 17.45,
+"p": 0.98
+},
+{
+"text": "is,",
+"start": 17.45,
+"end": 17.63,
+"p": 0.98
+},
+{
+"text": "this",
+"start": 17.75,
+"end": 18.41,
+"p": 0.73
+},
+{
+"text": "could",
+"start": 18.41,
+"end": 18.63,
+"p": 0.94
+},
+{
+"text": "be",
+"start": 18.63,
+"end": 18.79,
+"p": 0.98
+},
+{
+"text": "a",
+"start": 18.79,
+"end": 18.87,
+"p": 0.75
+},
+{
+"text": "really",
+"start": 18.87,
+"end": 19.11,
+"p": 0.4
+},
+{
+"text": "hard",
+"start": 19.11,
+"end": 19.79,
+"p": 0.71
+},
+{
+"text": "topic.",
+"start": 19.79,
+"end": 20.51,
+"p": 0.98
+}
+]
+},
+{
+"start": 21.93,
+"end": 29.67,
+"text": "If the prices of AI are increasing, it could affect the infrastructure of Dubai.",
+"avg_logprob": -0.41,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "If",
+"start": 21.93,
+"end": 22.49,
+"p": 0.42
+},
+{
+"text": "the",
+"start": 22.49,
+"end": 22.57,
+"p": 0.47
+},
+{
+"text": "prices",
+"start": 22.57,
+"end": 23.05,
+"p": 0.35
+},
+{
+"text": "of",
+"start": 23.05,
+"end": 23.49,
+"p": 0.83
+},
+{
+"text": "AI",
+"start": 23.49,
+"end": 23.49,
+"p": 0.83
+},
+{
+"text": "are",
+"start": 23.49,
+"end": 23.49,
+"p": 0.3
+},
+{
+"text": "increasing,",
+"start": 23.49,
+"end": 23.67,
+"p": 0.57
+},
+{
+"text": "it",
+"start": 24.93,
+"end": 24.99,
+"p": 0.15
+},
+{
+"text": "could",
+"start": 24.99,
+"end": 26.11,
+"p": 0.46
+},
+{
+"text": "affect",
+"start": 26.11,
+"end": 26.35,
+"p": 0.42
+},
+{
+"text": "the",
+"start": 26.35,
+"end": 27.33,
+"p": 0.52
+},
+{
+"text": "infrastructure",
+"start": 27.33,
+"end": 28.85,
+"p": 0.7
+},
+{
+"text": "of",
+"start": 28.85,
+"end": 29.67,
+"p": 0.62
+},
+{
+"text": "Dubai.",
+"start": 29.67,
+"end": 29.67,
+"p": 0.96
+}
+]
+},
+{
+"start": 31.29,
+"end": 34.69,
+"text": "Because they are using AI in wanted and unwanted things.",
+"avg_logprob": -0.41,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "Because",
+"start": 31.29,
+"end": 31.85,
+"p": 0.73
+},
+{
+"text": "they",
+"start": 31.85,
+"end": 32.11,
+"p": 0.91
+},
+{
+"text": "are",
+"start": 32.11,
+"end": 32.25,
+"p": 0.89
+},
+{
+"text": "using",
+"start": 32.25,
+"end": 32.65,
+"p": 0.99
+},
+{
+"text": "AI",
+"start": 32.65,
+"end": 32.99,
+"p": 0.96
+},
+{
+"text": "in",
+"start": 32.99,
+"end": 33.21,
+"p": 0.42
+},
+{
+"text": "wanted",
+"start": 33.21,
+"end": 33.65,
+"p": 0.36
+},
+{
+"text": "and",
+"start": 33.65,
+"end": 33.81,
+"p": 0.95
+},
+{
+"text": "unwanted",
+"start": 33.81,
+"end": 34.09,
+"p": 0.95
+},
+{
+"text": "things.",
+"start": 34.09,
+"end": 34.69,
+"p": 0.95
+}
+]
+},
+{
+"start": 35.57,
+"end": 36.65,
+"text": "It's a possibility.",
+"avg_logprob": -0.41,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "It's",
+"start": 35.57,
+"end": 36.13,
+"p": 0.67
+},
+{
+"text": "a",
+"start": 36.13,
+"end": 36.17,
+"p": 0.98
+},
+{
+"text": "possibility.",
+"start": 36.17,
+"end": 36.65,
+"p": 0.99
+}
+]
+},
+{
+"start": 37.77,
+"end": 41.87,
+"text": "God forbid, nothing like that happens because they are using AI too much.",
+"avg_logprob": -0.41,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "God",
+"start": 37.77,
+"end": 38.33,
+"p": 0.48
+},
+{
+"text": "forbid,",
+"start": 38.33,
+"end": 38.69,
+"p": 0.97
+},
+{
+"text": "nothing",
+"start": 38.85,
+"end": 39.51,
+"p": 0.8
+},
+{
+"text": "like",
+"start": 39.51,
+"end": 39.75,
+"p": 0.96
+},
+{
+"text": "that",
+"start": 39.75,
+"end": 39.85,
+"p": 0.84
+},
+{
+"text": "happens",
+"start": 39.85,
+"end": 40.11,
+"p": 0.54
+},
+{
+"text": "because",
+"start": 40.11,
+"end": 40.51,
+"p": 0.71
+},
+{
+"text": "they",
+"start": 40.51,
+"end": 40.75,
+"p": 0.96
+},
+{
+"text": "are",
+"start": 40.75,
+"end": 40.83,
+"p": 0.85
+},
+{
+"text": "using",
+"start": 40.83,
+"end": 41.07,
+"p": 1.0
+},
+{
+"text": "AI",
+"start": 41.07,
+"end": 41.41,
+"p": 0.85
+},
+{
+"text": "too",
+"start": 41.41,
+"end": 41.59,
+"p": 0.97
+},
+{
+"text": "much.",
+"start": 41.59,
+"end": 41.87,
+"p": 1.0
+}
+]
+},
+{
+"start": 42.79,
+"end": 49.03,
+"text": "Unless they are transferring to self models, I think it's going to be a big issue for them or a big risk for them at least.",
+"avg_logprob": -0.38,
+"no_speech_prob": 0.23,
+"words": [
+{
+"text": "Unless",
+"start": 42.79,
+"end": 43.11,
+"p": 0.45
+},
+{
+"text": "they",
+"start": 43.11,
+"end": 43.31,
+"p": 0.94
+},
+{
+"text": "are",
+"start": 43.31,
+"end": 43.39,
+"p": 0.36
+},
+{
+"text": "transferring",
+"start": 43.39,
+"end": 43.81,
+"p": 0.58
+},
+{
+"text": "to",
+"start": 43.81,
+"end": 44.09,
+"p": 0.87
+},
+{
+"text": "self",
+"start": 44.09,
+"end": 44.71,
+"p": 0.72
+},
+{
+"text": "models,",
+"start": 44.71,
+"end": 45.07,
+"p": 0.84
+},
+{
+"text": "I",
+"start": 45.31,
+"end": 45.53,
+"p": 0.61
+},
+{
+"text": "think",
+"start": 45.53,
+"end": 45.69,
+"p": 0.98
+},
+{
+"text": "it's",
+"start": 45.69,
+"end": 45.83,
+"p": 0.71
+},
+{
+"text": "going",
+"start": 45.83,
+"end": 45.95,
+"p": 0.72
+},
+{
+"text": "to",
+"start": 45.95,
+"end": 46.05,
+"p": 1.0
+},
+{
+"text": "be",
+"start": 46.05,
+"end": 46.11,
+"p": 0.99
+},
+{
+"text": "a",
+"start": 46.11,
+"end": 46.23,
+"p": 0.94
+},
+{
+"text": "big",
+"start": 46.23,
+"end": 46.37,
+"p": 0.99
+},
+{
+"text": "issue",
+"start": 46.37,
+"end": 46.61,
+"p": 0.69
+},
+{
+"text": "for",
+"start": 46.61,
+"end": 46.81,
+"p": 0.94
+},
+{
+"text": "them",
+"start": 46.81,
+"end": 46.95,
+"p": 0.99
+},
+{
+"text": "or",
+"start": 46.95,
+"end": 47.89,
+"p": 0.34
+},
+{
+"text": "a",
+"start": 47.99,
+"end": 48.07,
+"p": 0.55
+},
+{
+"text": "big",
+"start": 48.07,
+"end": 48.19,
+"p": 0.99
+},
+{
+"text": "risk",
+"start": 48.19,
+"end": 48.41,
+"p": 1.0
+},
+{
+"text": "for",
+"start": 48.41,
+"end": 48.61,
+"p": 0.99
+},
+{
+"text": "them",
+"start": 48.61,
+"end": 48.77,
+"p": 1.0
+},
+{
+"text": "at",
+"start": 48.77,
+"end": 48.87,
+"p": 0.87
+},
+{
+"text": "least.",
+"start": 48.87,
+"end": 49.03,
+"p": 0.83
+}
+]
+}
+]
+}

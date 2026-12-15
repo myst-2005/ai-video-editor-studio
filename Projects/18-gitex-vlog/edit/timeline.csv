@@ -1,0 +1,73 @@
+n,section,clip,src,src_in,src_out,rec_in,rec_out,dur,audio,flip,portrait,caption,picture
+1,Trailer,25,footage_30fps/Nazilvlog_25_video.mp4,0.133,2.1,0.0,1.967,1.967,sync,False,False,"""A robot is playing table tennis here!""",Unitree court from the balcony
+2,Trailer,09,footage_30fps/Nazilvlog_09_video.mp4,1.0,2.0,1.967,2.967,1.0,nat,False,False,-,Concept car interior
+3,Trailer,16,footage_30fps/Nazilvlog_16_video.mp4,18.5,21.967,2.967,6.433,3.467,sync,True,False,"""So, so, so shocking.""",Selfie
+4,Trailer,31,footage_30fps/Nazilvlog_31_video.mp4,2.033,4.833,6.433,9.233,2.8,sync,False,False,"""It makes your bed for you.""",UniX AI home robot
+5,Trailer,0848,footage_30fps/IMG_0848.mp4,0.0,1.0,9.233,10.233,1.0,nat,False,False,-,F1 sim
+6,Trailer,45,footage_30fps/Nazilvlog_45_video.mp4,1.0,2.2,10.233,11.433,1.2,nat,False,False,-,Humanoid robot
+7,Trailer,19,footage_30fps/Nazilvlog_19_video.mp4,29.2,30.667,11.433,12.9,1.467,sync,True,False,"""That's an air taxi.""",Air taxi behind you
+8,Trailer,37,footage_30fps/Nazilvlog_37_video.mp4,0.0,1.533,12.9,14.433,1.533,nat,False,False,-,Main stage
+9,Trailer,16,footage_30fps/Nazilvlog_16_video.mp4,5.6,6.4,14.433,15.233,0.8,sync,True,False,"""No words.""",Selfie
+10,Trailer,08,footage_30fps/Nazilvlog_08_video.mp4,0.3,1.5,15.233,16.433,1.2,nat,False,False,-,Hall crowd
+11,Trailer,19,footage_30fps/Nazilvlog_19_video.mp4,7.3,10.0,16.433,19.133,2.7,sync,True,False,"""The future is really, really, really great.""",Selfie at sunset
+12,Trailer,P39,photos/Nazilvlog_39_photo.JPG,0.0,3.5,19.133,22.633,3.5,music hit,True,False,TITLE: GITEX GLOBAL 2026 · Dubai vlog,"Photo 39 (you at the GITEX sign), slow push-in"
+13,Getting there,03,footage_30fps/Nazilvlog_03_video.mp4,0.133,5.333,22.633,27.833,5.2,sync,True,False,"""Hi guys, welcome back to my vlog. Today we're going to GITEX.""","Selfie on the metro escalator, flip"
+14,Getting there,14,footage_30fps/Nazilvlog_14_video.mp4,0.0,3.0,27.833,30.833,3.0,music,False,False,-,Metro carriage
+15,Getting there,43,footage_30fps/Nazilvlog_43_video.mp4,0.0,4.5,30.833,35.333,4.5,music,False,False,-,GITEX + North Star tents from the train window
+16,Getting there,47,footage_30fps/Nazilvlog_47_video.mp4,4.933,9.933,35.333,40.333,5.0,sync,False,False,"""What I'm seeing is the dome, our Expo. And we're gonna reach there.""","Window view, trees + skyline"
+17,Getting there,46,footage_30fps/Nazilvlog_46_video.mp4,0.133,2.767,40.333,42.967,2.633,sync,True,False,"""Step one is just getting there. It's a task.""","Selfie on escalator, flip"
+18,Getting there,22,footage_30fps/Nazilvlog_22_video.mp4,0.0,3.067,42.967,46.033,3.067,music,False,False,-,Walkway crowd
+19,Getting there,11,footage_30fps/Nazilvlog_11_video.mp4,0.0,2.167,46.033,48.2,2.167,music,False,False,-,"Outside the halls, mascot sign"
+20,Getting there,P05,photos/Nazilvlog_05_photo.JPG,0.0,2.0,48.2,50.2,2.0,music,True,False,-,"Photo 05 selfie at the GITEX sign, flip"
+21,What is GITEX,51,footage_30fps/Nazilvlog_51_video.mp4,0.0,4.233,50.2,54.433,4.233,sync,True,False,"""So guys, we're inside GITEX. For anyone who doesn't know what GITEX is,""","Selfie outside the tents, flip"
+22,What is GITEX,51,footage_30fps/Nazilvlog_51_video.mp4,4.867,7.433,54.433,57.0,2.567,sync,True,False,"""to put it simply, it is""",B-roll on top: 08 hall crowd
+23,What is GITEX,51,footage_30fps/Nazilvlog_51_video.mp4,11.467,19.3,57.0,64.833,7.833,sync,True,False,"""the most anticipated tech event of the entire world. One of the biggest events for tech and AI.""",Lower third 'GITEX Global · Dubai'; booth B-roll covers the extreme close-up
+24,What is GITEX,51,footage_30fps/Nazilvlog_51_video.mp4,23.067,25.933,64.833,67.7,2.867,sync,True,False,"""I can't show you everything, it would be a whole cinema.""",Selfie
+25,What is GITEX,51,footage_30fps/Nazilvlog_51_video.mp4,28.267,31.0,67.7,70.433,2.733,sync,True,False,"""I'll show you some cool things I find very interesting.""",Selfie
+26,What is GITEX,04,footage_30fps/Nazilvlog_04_video.mp4,0.0,8.933,70.433,79.367,8.933,sync,True,False,"""I don't know why, but GITEX used to be about lots of interesting technologies. Right now it's all AI.""",Selfie in hall. B-roll on 'all AI': booth 'AI-First Future'
+27,#1 Paper tablet,13,footage_30fps/Nazilvlog_13_video.mp4,0.2,5.0,79.367,84.167,4.8,sync,False,True,"""This pad... it feels like paper.""",Portrait clip: blurred fill; chapter tag 'COOL THING #1'
+28,#1 Paper tablet,13,footage_30fps/Nazilvlog_13_video.mp4,10.933,13.933,84.167,87.167,3.0,sync,False,True,"""It's actually very thin.""",Pen writing
+29,#1 Paper tablet,P38,photos/Nazilvlog_38_photo.JPG,0.0,2.0,87.167,89.167,2.0,music,False,False,Lower third: AINOTE Air 2,"Photo 38, product label visible"
+30,#2 Translator earbuds,23,footage_30fps/Nazilvlog_23_video.mp4,0.133,5.533,89.167,94.567,5.4,sync,False,True,"""Guys, this is an interesting product. You get two of them..."" ⚠️","Portrait: earbuds + phone, blurred fill; tag 'COOL THING #2'"
+31,#2 Translator earbuds,23,footage_30fps/Nazilvlog_23_video.mp4,11.0,21.467,94.567,105.033,10.467,sync,False,True,"""Say you want to talk with someone: you take one, give the other to a friend who speaks another language, and you just have a conversation.""",Hand demo
+32,#2 Translator earbuds,26,footage_30fps/Nazilvlog_26_video.mp4,0.0,3.133,105.033,108.167,3.133,sync,True,False,"""...and you both talk in the same language.""","Selfie, flip"
+33,#2 Translator earbuds,26,footage_30fps/Nazilvlog_26_video.mp4,3.8,6.733,108.167,111.1,2.933,sync,True,False,"""And we also have a friend here.""",Robot behind you
+34,#2 Translator earbuds,26,footage_30fps/Nazilvlog_26_video.mp4,6.733,8.1,111.1,112.467,1.367,sync,True,False,"""Yeah, he's very rude, I guess.""","Freeze-frame (from 5.4 s): robot centre-left, label '← the robot' beside its head (covers the passer-by)"
+35,#3 Robots,31,footage_30fps/Nazilvlog_31_video.mp4,0.0,4.933,112.467,117.4,4.933,sync,False,False,"""Guys, this is interesting. It makes your bed for you.""",UniX AI home robot; tag 'COOL THING #3'
+36,#3 Robots,31,footage_30fps/Nazilvlog_31_video.mp4,10.9,23.3,117.4,129.8,12.4,sync,False,False,"""Not just the bed: basic household and hotel services. Laundry, making coffee, grabbing snacks...""",Robot arm + demo screen
+37,#3 Robots,31,footage_30fps/Nazilvlog_31_video.mp4,24.9,25.7,129.8,130.6,0.8,sync,False,False,"""...everything.""",-
+38,#3 Robots,45,footage_30fps/Nazilvlog_45_video.mp4,0.0,5.3,130.6,135.9,5.3,sync,False,False,"""Guys, next one: this robot. AI powered.""",Humanoid at the Riello stand
+39,#3 Robots,32,footage_30fps/Nazilvlog_32_video.mp4,1.2,5.1,135.9,139.8,3.9,sync,False,False,"""Literally, look, the robot is playing table tennis.""",Unitree court wide
+40,#3 Robots,25,footage_30fps/Nazilvlog_25_video.mp4,6.8,8.0,139.8,141.0,1.2,sync,False,False,"""Even humans can't do that."" ⚠️",Rally close
+41,#3 Robots,25,footage_30fps/Nazilvlog_25_video.mp4,27.3,30.1,141.0,143.8,2.8,sync,False,False,"""See all the robots? It's a scene.""",Robot rows
+42,#3 Robots,16,footage_30fps/Nazilvlog_16_video.mp4,0.0,1.333,143.8,145.133,1.333,sync,True,False,"""So guys...""","Selfie, flip"
+43,#3 Robots,16,footage_30fps/Nazilvlog_16_video.mp4,5.6,6.4,145.133,145.933,0.8,sync,True,False,"""No words.""",Selfie
+44,#3 Robots,16,footage_30fps/Nazilvlog_16_video.mp4,10.867,16.367,145.933,151.433,5.5,sync,True,False,"""I couldn't finish even one pavilion properly..."" ⚠️",Selfie
+45,#3 Robots,16,footage_30fps/Nazilvlog_16_video.mp4,15.633,22.1,151.433,157.9,6.467,sync,True,False,"""...and that hall is literally, literally, literally so, so, so shocking.""",Selfie
+46,#4 Dubai Government,49,footage_30fps/Nazilvlog_49_video.mp4,0.067,7.1,157.9,164.933,7.033,sync,False,False,"""In Dubai, if you want to sue someone, you just type: 'I need to sue a client.' Done."" + small label: Demo: AI assistant that registers a court case ⚠️",Justice AI assistant screen; tag 'COOL THING #4'
+47,#4 Dubai Government,49,footage_30fps/Nazilvlog_49_video.mp4,8.2,14.6,164.933,171.333,6.4,sync,False,False,"""Not just that: UAE Pass, Dubai Build, Dubai Transport... loads of Dubai's own products here."" ⚠️",UAE digital ID + Dubai Gov stands
+48,CRMs & AI agents,10,footage_30fps/Nazilvlog_10_video.mp4,8.933,13.033,171.333,175.433,4.1,sync,True,False,"""Okay guys, South Hall's done. Now we're going North.""","Walking selfie at DEC entrance, flip, whoosh"
+49,CRMs & AI agents,30,footage_30fps/Nazilvlog_30_video.mp4,0.067,5.7,175.433,181.067,5.633,sync,False,False,"""So guys, there are tons of CRMs here. If you're building a CRM...""",Creatio + booths
+50,CRMs & AI agents,19,footage_30fps/Nazilvlog_19_video.mp4,10.667,18.7,181.067,189.1,8.033,sync,True,False,"""...if CRM is your product, you have a lot of competition.""","Selfie outdoors, flip"
+51,CRMs & AI agents,33,footage_30fps/Nazilvlog_33_video.mp4,0.267,9.933,189.1,198.767,9.667,sync,True,False,"""Loads of CRMs, loads of AI voice agents and AI agents, that's most of it...""","Walking selfie, flip"
+52,CRMs & AI agents,33,footage_30fps/Nazilvlog_33_video.mp4,10.933,13.1,198.767,200.933,2.167,sync,True,False,"""...and what isn't, is mostly hardware."" ⚠️",-
+53,CRMs & AI agents,24,footage_30fps/Nazilvlog_24_video.mp4,0.333,4.733,200.933,205.333,4.4,sync,False,False,"""JetBrains is here, Lenovo is here. JetBrains makes coding IDEs, if you don't know.""",JetBrains stand
+54,CRMs & AI agents,20,footage_30fps/Nazilvlog_20_video.mp4,8.4,10.3,205.333,207.233,1.9,sync,False,False,"""All IT companies.""",Booth rows
+55,Main stage & AI creatives,37,footage_30fps/Nazilvlog_37_video.mp4,0.0,2.433,207.233,209.667,2.433,stage sound,False,False,Speaker on stage (subtitled),"Keynote close, GITEX Global 2026 backdrop"
+56,Main stage & AI creatives,27,footage_30fps/Nazilvlog_27_video.mp4,0.0,4.9,209.667,214.567,4.9,stage sound,False,False,"""Eye tracking, with your gesture, with your voice...""",Keynote wide
+57,Main stage & AI creatives,29,footage_30fps/Nazilvlog_29_video.mp4,0.0,5.733,214.567,220.3,5.733,sync,True,False,"""To people still criticising AI creatives, I have one thing to say: look at this."" ⚠️","Selfie, flip"
+58,Main stage & AI creatives,09,footage_30fps/Nazilvlog_09_video.mp4,0.5,7.4,220.3,227.2,6.9,music,False,False,-,"Concept car interior, purple light"
+59,Main stage & AI creatives,0848,footage_30fps/IMG_0848.mp4,0.0,1.367,227.2,228.567,1.367,nat,False,False,-,F1 sim rig
+60,Main stage & AI creatives,42,footage_30fps/Nazilvlog_42_video.mp4,0.0,2.467,228.567,231.033,2.467,nat,False,False,-,HP / Getac stand
+61,Wrap-up,48,footage_30fps/Nazilvlog_48_video.mp4,0.0,11.467,231.033,242.5,11.467,sync,True,False,"""One fun thing about GITEX: you can't cover it in one day. You need two or three days at least to really see it all.""","Selfie in hall, flip"
+62,Wrap-up,36,footage_30fps/Nazilvlog_36_video.mp4,0.067,3.6,242.5,246.033,3.533,sync,False,True,"""Guys, you can see the crowd here.""","Rotate 90°, blurred fill"
+63,Wrap-up,35,footage_30fps/Nazilvlog_35_video.mp4,0.0,4.9,246.033,250.933,4.9,sync,False,True,"""Okay guys, I got an interesting fan!""","Portrait, goodie fan"
+64,Wrap-up,19,footage_30fps/Nazilvlog_19_video.mp4,0.4,10.0,250.933,260.533,9.6,sync,True,False,"""So guys, GITEX Day 2 is ending. And the future is really, really, really great.""","Selfie at sunset, flip"
+65,Wrap-up,19,footage_30fps/Nazilvlog_19_video.mp4,21.9,23.3,260.533,261.933,1.4,sync,True,False,"""I got too many goodies.""",-
+66,Wrap-up,19,footage_30fps/Nazilvlog_19_video.mp4,29.2,37.6,261.933,270.333,8.4,sync,True,False,"""That's an air taxi. You've seen normal taxis, this is the flying version. It's big.""",Air taxi behind you
+67,Wrap-up,19,footage_30fps/Nazilvlog_19_video.mp4,45.8,50.133,270.333,274.667,4.333,sync,True,False,"""Hopefully see you guys soon. I'm very tired. Need to go.""",-
+68,Wrap-up,21,footage_30fps/Nazilvlog_21_video.mp4,0.0,3.4,274.667,278.067,3.4,music,False,False,-,Burj Khalifa skyline
+69,Wrap-up,34,footage_30fps/Nazilvlog_34_video.mp4,0.0,4.233,278.067,282.3,4.233,sync,True,False,"""Hi guys, finally we're at the metro station.""","Selfie, flip"
+70,Wrap-up,28,footage_30fps/Nazilvlog_28_video.mp4,0.7,6.3,282.3,287.9,5.6,sync,True,False,"""Okay guys, our trip has come to the end. And yeah.""","Cutaway: your metro-seat video from later in the clip over your line (your hand covers the lens here), back to you on 'And yeah'"
+71,Wrap-up,28,footage_30fps/Nazilvlog_28_video.mp4,15.6,17.6,287.9,289.9,2.0,music,True,False,-,"Metro seat, looking at camera (was the 2-photo montage)"
+72,End screen,12,footage_30fps/Nazilvlog_12_video.mp4,0.0,3.567,289.9,299.867,9.967,music,False,False,End screen: Subscribe + 2 video slots (YouTube needs 5-20 s),"Burj through glass, blurred + darkened; holds as freeze to 10 s"

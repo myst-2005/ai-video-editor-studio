@@ -1,0 +1,19 @@
+{"step":"legacy timed sample","data":{"type":"timed","count":5,"timer":"20","question":"What does 'AI' stand for?"}}
+{"step":"speed wrong retry","data":{"a":"Not quite. Pick another answer.","timer":false,"teacherTimer":false,"focus":{"id":"","tag":"BUTTON"}}}
+{"step":"speed competing answers","data":{"actionDispatchMs":63,"frames":[{"index":2,"choice":0,"at":1796678179384},{"index":1,"choice":0,"at":1796678179384}],"points":["+1000 points","+0 points"],"a":"First correct answer!","b":"Round closed","aRank":"1 of 1 correct so far","bRank":"0 of 1 correct so far"}}
+{"step":"speed leaderboard","data":"1\nQA-A\n1000\n2\nQA-B\n0"}
+{"step":"timed ready","data":"3"}
+{"step":"late join during timed question","data":{"timer":"10","mobile":{"viewport":320,"document":320},"styles":[["QA-B","rgb(32, 28, 49)","rgb(246, 237, 217)","14px"],["Question 1 of 2","rgb(251, 248, 237)","rgb(42, 51, 82)","14px"],["10\ns","rgb(251, 248, 237)","rgb(42, 51, 82)","14px"],["QA Timed 1?","rgb(251, 248, 237)","rgba(0, 0, 0, 0)","22px"],["Choose an answer to submit it.","rgb(204, 212, 239)","rgba(0, 0, 0, 0)","14px"],["A\nCorrect","rgb(32, 28, 49)","rgb(134, 171, 255)","19px"],["B\nIncorrect","rgb(32, 28, 49)","rgb(103, 220, 170)","19px"]],"outline":{"active":"Submit answer B: Incorrect","outlineColor":"rgb(35, 79, 201)","outlineWidth":"3px","adjacent":"rgb(22, 26, 48)","focusVisible":true}}}
+{"step":"student reconnect unanswered","data":{"q":"QA Timed 1?","t":"9"}}
+{"step":"timed response confirmed","data":"✓ Answer sent\nA\nCorrect\n\nWaiting for the reveal."}
+{"step":"timed expiry with scores","data":{"a":"✓\nCorrect!\n+975 points\n\nYou picked\nA\nCorrect\n\nYour score\n975\n1 of 1 correct so far","b":"×\nNot quite\n+0 points\n\nYou picked\nB\nIncorrect\n\nCorrect answer: Correct.\n\nYour score\n0\n0 of 1 correct so far","host":"Question 1 of 2 · 2/2 answered"}}
+{"step":"timed leaderboard","data":"1\nQA-A\n975\n2\nQA-B\n0"}
+{"step":"teacher refresh timed","data":{"q":"QA Timed 2?","time":"10"}}
+{"step":"pause","data":{"before":"10","after":"10","label":"Resume timer"}}
+{"step":"extended while paused","data":"25"}
+{"step":"teacher refresh reveal","data":"Question 2 of 2 · 0/2 answered"}
+{"step":"student reload after final","data":{"screen":["space","sJoin"],"focus":{"id":"name","tag":"INPUT"}}}
+{"step":"reaction","data":{"student":"👏 Applause sent!","teacher":"Clap"}}
+{"step":"remove dialog","data":{"focus":{"id":"confirmKeep","tag":"BUTTON"},"title":"Remove player?"}}
+{"step":"teacher removed student","data":{"message":"The teacher removed you from this game.","count":"1"}}
+{"step":"keyboard editor focus after marking","data":{"focus":{"id":"","tag":"BODY"},"mobile":{"viewport":320,"document":320},"correct":"true"}}

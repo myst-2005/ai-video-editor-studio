@@ -1,0 +1,100 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "അവസാനം സ്പീഡ് റൗണ്ട് ആദ്യത്തെ ശരിയുത്തരത്തിന് ആയിരം പോയിൻറ്സ്",
+ "words": [
+  {
+   "text": "അവസാനം",
+   "start": 0.16,
+   "end": 0.72,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.72,
+   "end": 0.82,
+   "type": "spacing",
+   "logprob": -0.36
+  },
+  {
+   "text": "സ്പീഡ്",
+   "start": 0.82,
+   "end": 1.16,
+   "type": "word",
+   "logprob": -0.12
+  },
+  {
+   "text": " ",
+   "start": 1.16,
+   "end": 1.22,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "റൗണ്ട്",
+   "start": 1.22,
+   "end": 1.64,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 1.64,
+   "end": 2.22,
+   "type": "spacing",
+   "logprob": -0.04
+  },
+  {
+   "text": "ആദ്യത്തെ",
+   "start": 2.22,
+   "end": 2.62,
+   "type": "word",
+   "logprob": -0.02
+  },
+  {
+   "text": " ",
+   "start": 2.62,
+   "end": 2.68,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "ശരിയുത്തരത്തിന്",
+   "start": 2.68,
+   "end": 3.44,
+   "type": "word",
+   "logprob": -0.07
+  },
+  {
+   "text": " ",
+   "start": 3.44,
+   "end": 3.7,
+   "type": "spacing",
+   "logprob": -0.13
+  },
+  {
+   "text": "ആയിരം",
+   "start": 3.7,
+   "end": 4.04,
+   "type": "word",
+   "logprob": -0.08
+  },
+  {
+   "text": " ",
+   "start": 4.04,
+   "end": 4.12,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "പോയിൻറ്സ്",
+   "start": 4.12,
+   "end": 4.46,
+   "type": "word",
+   "logprob": -0.1
+  }
+ ],
+ "transcription_id": "lkBMPM5yzNhNF0n95bYD",
+ "audio_duration_secs": 4.48
+}

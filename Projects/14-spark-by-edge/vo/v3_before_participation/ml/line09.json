@@ -1,0 +1,100 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "പതിനൊന്ന് പേർക്ക് ഒരേ തെറ്റ് ഇപ്പോൾ തന്നെ തിരുത്താം.",
+ "words": [
+  {
+   "text": "പതിനൊന്ന്",
+   "start": 0.08,
+   "end": 0.52,
+   "type": "word",
+   "logprob": -0.20003721960044155
+  },
+  {
+   "text": " ",
+   "start": 0.52,
+   "end": 0.58,
+   "type": "spacing",
+   "logprob": -0.004126011859625578
+  },
+  {
+   "text": "പേർക്ക്",
+   "start": 0.58,
+   "end": 0.94,
+   "type": "word",
+   "logprob": -0.006342828406819275
+  },
+  {
+   "text": " ",
+   "start": 0.94,
+   "end": 1.08,
+   "type": "spacing",
+   "logprob": -0.0015968440566211939
+  },
+  {
+   "text": "ഒരേ",
+   "start": 1.08,
+   "end": 1.32,
+   "type": "word",
+   "logprob": -0.0012824802349011104
+  },
+  {
+   "text": " ",
+   "start": 1.32,
+   "end": 1.4,
+   "type": "spacing",
+   "logprob": -0.0038923469837754965
+  },
+  {
+   "text": "തെറ്റ്",
+   "start": 1.4,
+   "end": 1.68,
+   "type": "word",
+   "logprob": -0.012144586614643535
+  },
+  {
+   "text": " ",
+   "start": 1.68,
+   "end": 2.4,
+   "type": "spacing",
+   "logprob": -0.16164301335811615
+  },
+  {
+   "text": "ഇപ്പോൾ",
+   "start": 2.4,
+   "end": 2.72,
+   "type": "word",
+   "logprob": -0.16164301335811615
+  },
+  {
+   "text": " ",
+   "start": 2.72,
+   "end": 2.78,
+   "type": "spacing",
+   "logprob": -0.04176519066095352
+  },
+  {
+   "text": "തന്നെ",
+   "start": 2.78,
+   "end": 2.98,
+   "type": "word",
+   "logprob": -0.04176519066095352
+  },
+  {
+   "text": " ",
+   "start": 2.98,
+   "end": 3.02,
+   "type": "spacing",
+   "logprob": -0.00051115796668455
+  },
+  {
+   "text": "തിരുത്താം.",
+   "start": 3.02,
+   "end": 3.4,
+   "type": "word",
+   "logprob": -0.007121683028526604
+  }
+ ],
+ "transcription_id": "6ziBAaosz2bcQU1VRYL9",
+ "audio_duration_secs": 3.44
+}

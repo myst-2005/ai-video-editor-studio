@@ -1,0 +1,14 @@
+import { chromium } from "file:///C:/Users/muham/.claude/skills/launch-video/engine/node_modules/playwright-core/index.mjs";
+const OUT = process.argv[2];
+const browser = await chromium.launch({ executablePath: "C:/Program Files/Google/Chrome/Application/chrome.exe", headless: true });
+const ctx = await browser.newContext({ viewport: { width: 430, height: 932 }, deviceScaleFactor: 2 });
+const page = await ctx.newPage();
+await page.goto("https://spark.myst.international", { waitUntil: "networkidle", timeout: 60000 });
+const links = await page.$$eval("a,button", els => els.map(e => (e.tagName + " | " + (e.innerText||"").trim().slice(0,40) + " | " + (e.getAttribute("href")||""))));
+console.log(links.join("\n"));
+await page.click("text=Host a quiz");
+await page.waitForTimeout(5000);
+console.log("URL after host:", page.url());
+console.log((await page.innerText("body")).slice(0, 2500));
+await page.screenshot({ path: OUT + "/host1.png", fullPage: true });
+await browser.close();

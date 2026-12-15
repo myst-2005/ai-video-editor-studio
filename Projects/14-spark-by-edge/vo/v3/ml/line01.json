@@ -1,0 +1,86 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "നിങ്ങളുടെ online ക്ലാസ്സിൽ students ശരിക്കും കേൾക്കുന്നുണ്ടോ?",
+ "words": [
+  {
+   "text": "നിങ്ങളുടെ",
+   "start": 0.14,
+   "end": 0.54,
+   "type": "word",
+   "logprob": -0.011016746879451804
+  },
+  {
+   "text": " ",
+   "start": 0.54,
+   "end": 0.64,
+   "type": "spacing",
+   "logprob": -0.2086518257856369
+  },
+  {
+   "text": "online",
+   "start": 0.64,
+   "end": 1.06,
+   "type": "word",
+   "logprob": -0.2086518257856369
+  },
+  {
+   "text": " ",
+   "start": 1.06,
+   "end": 1.12,
+   "type": "spacing",
+   "logprob": -0.530371367931366
+  },
+  {
+   "text": "ക്ലാസ്സിൽ",
+   "start": 1.12,
+   "end": 1.58,
+   "type": "word",
+   "logprob": -0.39855021766076487
+  },
+  {
+   "text": " ",
+   "start": 1.58,
+   "end": 1.94,
+   "type": "spacing",
+   "logprob": -0.036381300538778305
+  },
+  {
+   "text": "students",
+   "start": 1.94,
+   "end": 2.48,
+   "type": "word",
+   "logprob": -0.036381300538778305
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.6,
+   "type": "spacing",
+   "logprob": -0.00016830935783218592
+  },
+  {
+   "text": "ശരിക്കും",
+   "start": 2.6,
+   "end": 3.02,
+   "type": "word",
+   "logprob": -0.00028604548970179167
+  },
+  {
+   "text": " ",
+   "start": 3.02,
+   "end": 3.12,
+   "type": "spacing",
+   "logprob": -0.004155097529292107
+  },
+  {
+   "text": "കേൾക്കുന്നുണ്ടോ?",
+   "start": 3.12,
+   "end": 3.88,
+   "type": "word",
+   "logprob": -0.0023824798881832976
+  }
+ ],
+ "transcription_id": "qF7M7fEFBBBfuf23jP4h",
+ "audio_duration_secs": 4.0
+}

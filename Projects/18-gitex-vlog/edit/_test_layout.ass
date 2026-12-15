@@ -1,0 +1,129 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+LayoutResX: 1920
+LayoutResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Segoe UI,54,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H96000000&,-1,0,0,0,100,100,0,0,1,3.2,2,2,120,120,64,1
+Style: Title,Segoe UI Black,128,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H80000000&,-1,0,0,0,100,100,1,0,1,0,6,1,110,110,150,1
+Style: Kicker,Segoe UI,40,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H80000000&,-1,0,0,0,100,100,6,0,1,0,3,1,114,110,120,1
+Style: TagSmall,Segoe UI,30,&H00FFFFFF&,&H00FFFFFF&,&H00F98205&,&H00000000&,-1,0,0,0,100,100,4,0,3,12,0,7,80,80,64,1
+Style: TagBig,Segoe UI,58,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H90000000&,-1,0,0,0,100,100,0,0,1,0,4,7,84,80,112,1
+Style: Lower,Segoe UI,40,&H001A191A&,&H001A191A&,&H00FFFFFF&,&H00000000&,-1,0,0,0,100,100,0,0,3,16,0,1,84,80,150,1
+Style: Label,Segoe UI,44,&H001A191A&,&H001A191A&,&H00FFFFFF&,&H00000000&,-1,0,0,0,100,100,0,0,3,14,0,7,0,0,0,1
+Style: End,Segoe UI Black,96,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H90000000&,-1,0,0,0,100,100,0,0,1,0,5,4,140,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.05,0:00:01.84,Cap,,0,0,0,,A robot is playing table tennis here!
+Dialogue: 5,0:00:03.09,0:00:06.43,Cap,,0,0,0,,So, so, so shocking.
+Dialogue: 5,0:00:06.46,0:00:09.23,Cap,,0,0,0,,It makes your bed for you.
+Dialogue: 5,0:00:11.54,0:00:12.90,Cap,,0,0,0,,That's an air taxi.
+Dialogue: 5,0:00:14.55,0:00:15.23,Cap,,0,0,0,,No words.
+Dialogue: 5,0:00:16.52,0:00:19.13,Cap,,0,0,0,,The future is really, really, really great.
+Dialogue: 5,0:00:22.67,0:00:26.11,Cap,,0,0,0,,Hi guys, welcome back to my vlog. Today
+Dialogue: 5,0:00:25.96,0:00:27.83,Cap,,0,0,0,,we're going to GITEX.
+Dialogue: 5,0:00:35.36,0:00:38.56,Cap,,0,0,0,,What I'm seeing is the dome, our Expo. And
+Dialogue: 5,0:00:38.41,0:00:40.31,Cap,,0,0,0,,we're gonna reach there.
+Dialogue: 5,0:00:40.37,0:00:42.97,Cap,,0,0,0,,Step one is just getting there. It's a task.
+Dialogue: 5,0:00:50.20,0:00:52.89,Cap,,0,0,0,,So guys, we're inside GITEX. For anyone who
+Dialogue: 5,0:00:52.74,0:00:54.43,Cap,,0,0,0,,doesn't know what GITEX is,
+Dialogue: 5,0:00:54.49,0:00:57.00,Cap,,0,0,0,,to put it simply, it is
+Dialogue: 5,0:00:57.00,0:01:00.31,Cap,,0,0,0,,the most anticipated tech event of the
+Dialogue: 5,0:01:00.16,0:01:03.89,Cap,,0,0,0,,entire world. One of the biggest events for
+Dialogue: 5,0:01:03.74,0:01:04.83,Cap,,0,0,0,,tech and AI.
+Dialogue: 5,0:01:04.83,0:01:07.17,Cap,,0,0,0,,I can't show you everything, it would be a
+Dialogue: 5,0:01:07.02,0:01:07.70,Cap,,0,0,0,,whole cinema.
+Dialogue: 5,0:01:07.77,0:01:09.90,Cap,,0,0,0,,I'll show you some cool things I find very
+Dialogue: 5,0:01:09.75,0:01:10.43,Cap,,0,0,0,,interesting.
+Dialogue: 5,0:01:10.43,0:01:14.51,Cap,,0,0,0,,I don't know why, but GITEX used to be about
+Dialogue: 5,0:01:14.36,0:01:18.35,Cap,,0,0,0,,lots of interesting technologies. Right now
+Dialogue: 5,0:01:18.20,0:01:19.37,Cap,,0,0,0,,it's all AI.
+Dialogue: 5,0:01:19.48,0:01:24.07,Cap,,0,0,0,,This pad... it feels like paper.
+Dialogue: 5,0:01:24.34,0:01:27.01,Cap,,0,0,0,,It's actually very thin.
+Dialogue: 5,0:01:29.22,0:01:33.02,Cap,,0,0,0,,Guys, this is an interesting product. You
+Dialogue: 5,0:01:32.87,0:01:34.57,Cap,,0,0,0,,get two of them...
+Dialogue: 5,0:01:34.66,0:01:38.09,Cap,,0,0,0,,Say you want to talk with someone: you take
+Dialogue: 5,0:01:37.94,0:01:41.29,Cap,,0,0,0,,one, give the other to a friend who speaks
+Dialogue: 5,0:01:41.14,0:01:45.03,Cap,,0,0,0,,another language, and you just have a conversation.
+Dialogue: 5,0:01:45.03,0:01:48.17,Cap,,0,0,0,,...and you both talk in the same language.
+Dialogue: 5,0:01:48.25,0:01:49.72,Cap,,0,0,0,,And we also have a friend here.
+Dialogue: 5,0:01:51.16,0:01:52.47,Cap,,0,0,0,,Yeah, he's very rude, I guess.
+Dialogue: 5,0:01:52.47,0:01:56.70,Cap,,0,0,0,,Guys, this is interesting. It makes your bed
+Dialogue: 5,0:01:56.55,0:01:57.40,Cap,,0,0,0,,for you.
+Dialogue: 5,0:01:57.52,0:02:03.18,Cap,,0,0,0,,Not just the bed: basic household and hotel
+Dialogue: 5,0:02:03.03,0:02:09.80,Cap,,0,0,0,,services. Laundry, making coffee, grabbing snacks...
+Dialogue: 5,0:02:09.92,0:02:10.60,Cap,,0,0,0,,...everything.
+Dialogue: 5,0:02:10.60,0:02:15.84,Cap,,0,0,0,,Guys, next one: this robot. AI powered.
+Dialogue: 5,0:02:15.97,0:02:19.70,Cap,,0,0,0,,Literally, look, the robot is playing table tennis.
+Dialogue: 5,0:02:19.92,0:02:21.00,Cap,,0,0,0,,Even humans can't do that.
+Dialogue: 5,0:02:21.08,0:02:23.80,Cap,,0,0,0,,See all the robots? It's a scene.
+Dialogue: 5,0:02:23.82,0:02:25.13,Cap,,0,0,0,,So guys...
+Dialogue: 5,0:02:25.25,0:02:25.93,Cap,,0,0,0,,No words.
+Dialogue: 5,0:02:26.01,0:02:31.43,Cap,,0,0,0,,I couldn't finish even one pavilion properly...
+Dialogue: 5,0:02:31.44,0:02:35.25,Cap,,0,0,0,,...and that hall is literally, literally,
+Dialogue: 5,0:02:35.10,0:02:37.90,Cap,,0,0,0,,literally so, so, so shocking.
+Dialogue: 5,0:02:37.94,0:02:41.47,Cap,,0,0,0,,In Dubai, if you want to sue someone, you
+Dialogue: 5,0:02:41.32,0:02:44.93,Cap,,0,0,0,,just type: 'I need to sue a client.' Done.
+Dialogue: 5,0:02:45.06,0:02:48.13,Cap,,0,0,0,,Not just that: UAE Pass, Dubai Build, Dubai
+Dialogue: 5,0:02:47.98,0:02:51.33,Cap,,0,0,0,,Transport... loads of Dubai's own products here.
+Dialogue: 5,0:02:51.42,0:02:54.55,Cap,,0,0,0,,Okay guys, South Hall's done. Now we're
+Dialogue: 5,0:02:54.40,0:02:55.43,Cap,,0,0,0,,going North.
+Dialogue: 5,0:02:55.47,0:02:59.04,Cap,,0,0,0,,So guys, there are tons of CRMs here. If
+Dialogue: 5,0:02:58.89,0:03:01.07,Cap,,0,0,0,,you're building a CRM...
+Dialogue: 5,0:03:01.07,0:03:07.46,Cap,,0,0,0,,...if CRM is your product, you have a lot of
+Dialogue: 5,0:03:07.31,0:03:09.10,Cap,,0,0,0,,competition.
+Dialogue: 5,0:03:09.11,0:03:14.84,Cap,,0,0,0,,Loads of CRMs, loads of AI voice agents and
+Dialogue: 5,0:03:14.69,0:03:18.77,Cap,,0,0,0,,AI agents, that's most of it...
+Dialogue: 5,0:03:18.81,0:03:20.93,Cap,,0,0,0,,...and what isn't, is mostly hardware.
+Dialogue: 5,0:03:21.01,0:03:23.47,Cap,,0,0,0,,JetBrains is here, Lenovo is here. JetBrains
+Dialogue: 5,0:03:23.32,0:03:25.33,Cap,,0,0,0,,makes coding IDEs, if you don't know.
+Dialogue: 5,0:03:25.44,0:03:27.23,Cap,,0,0,0,,All IT companies.
+Dialogue: 5,0:03:29.71,0:03:34.57,Cap,,0,0,0,,Eye tracking, with your gesture, with your voice...
+Dialogue: 5,0:03:34.58,0:03:37.78,Cap,,0,0,0,,To people still criticising AI creatives, I
+Dialogue: 5,0:03:37.63,0:03:40.30,Cap,,0,0,0,,have one thing to say: look at this.
+Dialogue: 5,0:03:51.05,0:03:55.46,Cap,,0,0,0,,One fun thing about GITEX: you can't cover
+Dialogue: 5,0:03:55.31,0:03:59.91,Cap,,0,0,0,,it in one day. You need two or three days at
+Dialogue: 5,0:03:59.76,0:04:02.50,Cap,,0,0,0,,least to really see it all.
+Dialogue: 5,0:04:02.50,0:04:06.03,Cap,,0,0,0,,Guys, you can see the crowd here.
+Dialogue: 5,0:04:06.03,0:04:10.93,Cap,,0,0,0,,Okay guys, I got an interesting fan!
+Dialogue: 5,0:04:11.04,0:04:15.89,Cap,,0,0,0,,So guys, GITEX Day 2 is ending. And the
+Dialogue: 5,0:04:15.74,0:04:20.53,Cap,,0,0,0,,future is really, really, really great.
+Dialogue: 5,0:04:20.64,0:04:21.93,Cap,,0,0,0,,I got too many goodies.
+Dialogue: 5,0:04:22.04,0:04:25.99,Cap,,0,0,0,,That's an air taxi. You've seen normal
+Dialogue: 5,0:04:25.84,0:04:30.33,Cap,,0,0,0,,taxis, this is the flying version. It's big.
+Dialogue: 5,0:04:30.42,0:04:33.97,Cap,,0,0,0,,Hopefully see you guys soon. I'm very tired.
+Dialogue: 5,0:04:33.82,0:04:34.67,Cap,,0,0,0,,Need to go.
+Dialogue: 5,0:04:38.07,0:04:42.30,Cap,,0,0,0,,Hi guys, finally we're at the metro station.
+Dialogue: 5,0:04:42.42,0:04:47.90,Cap,,0,0,0,,Okay guys, our trip has come to the end. And yeah.
+Dialogue: 8,0:00:22.78,0:00:25.58,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}THE JOURNEY
+Dialogue: 8,0:00:22.90,0:00:25.58,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}Getting there
+Dialogue: 8,0:00:50.35,0:00:53.15,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}INSIDE
+Dialogue: 8,0:00:50.47,0:00:53.15,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}What is GITEX?
+Dialogue: 8,0:01:19.52,0:01:22.32,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}COOL THING #1
+Dialogue: 8,0:01:19.64,0:01:22.32,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}AI paper tablet
+Dialogue: 8,0:01:29.32,0:01:32.12,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}COOL THING #2
+Dialogue: 8,0:01:29.44,0:01:32.12,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}Translator earbuds
+Dialogue: 8,0:01:52.62,0:01:55.42,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}COOL THING #3
+Dialogue: 8,0:01:52.74,0:01:55.42,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}Robots everywhere
+Dialogue: 8,0:02:38.05,0:02:40.85,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}COOL THING #4
+Dialogue: 8,0:02:38.17,0:02:40.85,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}Dubai Government
+Dialogue: 8,0:02:51.48,0:02:54.28,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}THE SOFTWARE FLOOR
+Dialogue: 8,0:02:51.60,0:02:54.28,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}CRMs & AI agents
+Dialogue: 8,0:03:27.38,0:03:30.18,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}MAIN STAGE
+Dialogue: 8,0:03:27.50,0:03:30.18,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}Keynotes & AI creatives
+Dialogue: 8,0:03:51.18,0:03:53.98,TagSmall,,0,0,0,,{\fad(180,250)\move(80,64,92,64,0,300)}WRAP-UP
+Dialogue: 8,0:03:51.30,0:03:53.98,TagBig,,0,0,0,,{\fad(220,250)\blur0.6}Day 2 ends
+Dialogue: 9,0:00:19.18,0:00:22.58,Kicker,,0,0,0,,{\fad(250,200)\pos(114,790)}MY VLOG  ·  DUBAI
+Dialogue: 9,0:00:19.28,0:00:22.58,Title,,0,0,0,,{\fad(200,200)\pos(110,930)\t(0,400,\fscx100\fscy100)\fscx92\fscy92}GITEX GLOBAL {\c&H00F98205&}2026
+Dialogue: 7,0:00:57.30,0:01:00.60,Lower,,0,0,0,,{\fad(200,250)}GITEX Global 2026  ·  Dubai
+Dialogue: 7,0:01:27.32,0:01:29.17,Lower,,0,0,0,,{\fad(150,150)}AINOTE Air 2
+Dialogue: 7,0:01:51.20,0:01:52.47,Label,,0,0,0,,{\fad(120,0)\pos(739,291)}← the robot
+Dialogue: 7,0:02:38.30,0:02:44.73,Lower,,0,0,0,,{\fad(200,200)\an9\pos(1836,84)}Demo: AI assistant that registers a court case
+Dialogue: 9,0:04:50.20,0:04:59.87,End,,0,0,0,,{\fad(300,0)\pos(140,470)}Thanks for watching
+Dialogue: 9,0:04:50.60,0:04:59.87,Kicker,,0,0,0,,{\fad(300,0)\an4\pos(146,590)\c&H00F98205&}SUBSCRIBE {\c&HFFFFFF&}for Day 3

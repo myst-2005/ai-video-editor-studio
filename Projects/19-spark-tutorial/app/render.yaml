@@ -1,0 +1,29 @@
+# Render Blueprint: the live game server, AI, quiz API and teacher accounts.
+# Deploy: https://render.com/deploy?repo=https://github.com/myst-2005/x-live-quiz
+services:
+  - type: web
+    name: x-live-quiz
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: APP_NAME
+        value: Spark
+      - key: SESSION_SECRET # keeps teachers signed in across restarts
+        generateValue: true
+      - key: FRONTEND_ORIGIN # the Vercel website address, e.g. https://x-live-quiz.vercel.app
+        sync: false
+      - key: DATABASE_URL # Neon Postgres. Required: Render's free disk is wiped on every restart
+        sync: false
+      - key: GOOGLE_CLIENT_ID # optional: "Continue with Google"
+        sync: false
+      - key: GROQ_API_KEY # optional: preferred AI provider
+        sync: false
+      - key: DASHSCOPE_API_KEY # optional: AI-written quizzes
+        sync: false

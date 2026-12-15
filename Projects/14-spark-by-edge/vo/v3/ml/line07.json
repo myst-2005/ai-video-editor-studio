@@ -1,0 +1,128 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ഓരോ student phone നിന്ന് join ചെയ്യും. account ഒന്നും വേണ്ട.",
+ "words": [
+  {
+   "text": "ഓരോ",
+   "start": 0.1,
+   "end": 0.32,
+   "type": "word",
+   "logprob": -0.004928011680021882
+  },
+  {
+   "text": " ",
+   "start": 0.32,
+   "end": 0.38,
+   "type": "spacing",
+   "logprob": -0.5334391593933105
+  },
+  {
+   "text": "student",
+   "start": 0.42,
+   "end": 0.88,
+   "type": "word",
+   "logprob": -0.5334391593933105
+  },
+  {
+   "text": " ",
+   "start": 0.88,
+   "end": 0.94,
+   "type": "spacing",
+   "logprob": -0.34962692856788635
+  },
+  {
+   "text": "phone",
+   "start": 0.94,
+   "end": 1.14,
+   "type": "word",
+   "logprob": -0.34962692856788635
+  },
+  {
+   "text": " ",
+   "start": 1.14,
+   "end": 1.18,
+   "type": "spacing",
+   "logprob": -0.10201089084148407
+  },
+  {
+   "text": "നിന്ന്",
+   "start": 1.18,
+   "end": 1.46,
+   "type": "word",
+   "logprob": -0.10201089084148407
+  },
+  {
+   "text": " ",
+   "start": 1.46,
+   "end": 1.54,
+   "type": "spacing",
+   "logprob": -0.017444277182221413
+  },
+  {
+   "text": "join",
+   "start": 1.54,
+   "end": 1.76,
+   "type": "word",
+   "logprob": -0.017444277182221413
+  },
+  {
+   "text": " ",
+   "start": 1.76,
+   "end": 1.82,
+   "type": "spacing",
+   "logprob": -0.008907227776944637
+  },
+  {
+   "text": "ചെയ്യും.",
+   "start": 1.84,
+   "end": 2.04,
+   "type": "word",
+   "logprob": -0.05596416536718607
+  },
+  {
+   "text": " ",
+   "start": 2.04,
+   "end": 2.34,
+   "type": "spacing",
+   "logprob": -0.18380871415138245
+  },
+  {
+   "text": "account",
+   "start": 2.36,
+   "end": 2.68,
+   "type": "word",
+   "logprob": -0.18380871415138245
+  },
+  {
+   "text": " ",
+   "start": 2.68,
+   "end": 2.72,
+   "type": "spacing",
+   "logprob": -0.006366092711687088
+  },
+  {
+   "text": "ഒന്നും",
+   "start": 2.72,
+   "end": 2.9,
+   "type": "word",
+   "logprob": -0.006366092711687088
+  },
+  {
+   "text": " ",
+   "start": 2.9,
+   "end": 2.96,
+   "type": "spacing",
+   "logprob": -0.018548723310232162
+  },
+  {
+   "text": "വേണ്ട.",
+   "start": 2.96,
+   "end": 3.16,
+   "type": "word",
+   "logprob": -0.015618382351628194
+  }
+ ],
+ "transcription_id": "XBZoUMhf1bVAgMiKsPZX",
+ "audio_duration_secs": 3.2
+}

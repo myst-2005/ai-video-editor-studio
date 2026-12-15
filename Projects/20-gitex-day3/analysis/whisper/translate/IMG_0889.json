@@ -1,0 +1,100 @@
+{
+"clip": "IMG_0889",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 6.72,
+"text": "Vlog in Malayalam and English unemployable language. Vlog in Malayalam and English unemployable language.",
+"avg_logprob": -0.77,
+"no_speech_prob": 0.0,
+"words": [
+{
+"text": "Vlog",
+"start": 0.0,
+"end": 0.18,
+"p": 0.0
+},
+{
+"text": "in",
+"start": 0.18,
+"end": 0.32,
+"p": 0.01
+},
+{
+"text": "Malayalam",
+"start": 0.32,
+"end": 1.24,
+"p": 0.44
+},
+{
+"text": "and",
+"start": 1.24,
+"end": 1.24,
+"p": 0.01
+},
+{
+"text": "English",
+"start": 1.24,
+"end": 1.24,
+"p": 0.01
+},
+{
+"text": "unemployable",
+"start": 1.24,
+"end": 2.26,
+"p": 0.34
+},
+{
+"text": "language.",
+"start": 2.26,
+"end": 2.56,
+"p": 0.14
+},
+{
+"text": "Vlog",
+"start": 2.56,
+"end": 2.78,
+"p": 0.0
+},
+{
+"text": "in",
+"start": 2.78,
+"end": 3.66,
+"p": 0.83
+},
+{
+"text": "Malayalam",
+"start": 3.66,
+"end": 4.42,
+"p": 0.87
+},
+{
+"text": "and",
+"start": 4.42,
+"end": 4.62,
+"p": 0.75
+},
+{
+"text": "English",
+"start": 4.62,
+"end": 6.44,
+"p": 1.0
+},
+{
+"text": "unemployable",
+"start": 6.44,
+"end": 6.72,
+"p": 0.77
+},
+{
+"text": "language.",
+"start": 6.72,
+"end": 6.72,
+"p": 1.0
+}
+]
+}
+]
+}

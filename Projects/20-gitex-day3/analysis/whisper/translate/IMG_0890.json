@@ -1,0 +1,46 @@
+{
+"clip": "IMG_0890",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 2.58,
+"text": "Vlog in Malayalam and Englishoice",
+"avg_logprob": -0.92,
+"no_speech_prob": 0.0,
+"words": [
+{
+"text": "Vlog",
+"start": 0.0,
+"end": 0.26,
+"p": 0.0
+},
+{
+"text": "in",
+"start": 0.26,
+"end": 0.36,
+"p": 0.01
+},
+{
+"text": "Malayalam",
+"start": 0.36,
+"end": 1.54,
+"p": 0.46
+},
+{
+"text": "and",
+"start": 1.54,
+"end": 1.9,
+"p": 0.01
+},
+{
+"text": "Englishoice",
+"start": 1.9,
+"end": 2.58,
+"p": 0.01
+}
+]
+}
+]
+}

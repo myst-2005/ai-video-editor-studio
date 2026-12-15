@@ -1,0 +1,86 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "അവർ ക്ലാസ്സിലുണ്ടോ അതോ ഫോണിലാണോ? നിങ്ങൾക്ക് അറിയില്ല.",
+ "words": [
+  {
+   "text": "അവർ",
+   "start": 0.08,
+   "end": 0.3,
+   "type": "word",
+   "logprob": -0.42451878792295855
+  },
+  {
+   "text": " ",
+   "start": 0.3,
+   "end": 0.34,
+   "type": "spacing",
+   "logprob": -0.5301564335823059
+  },
+  {
+   "text": "ക്ലാസ്സിലുണ്ടോ",
+   "start": 0.34,
+   "end": 1.08,
+   "type": "word",
+   "logprob": -0.31100994854516884
+  },
+  {
+   "text": " ",
+   "start": 1.08,
+   "end": 1.32,
+   "type": "spacing",
+   "logprob": -0.0186588317155838
+  },
+  {
+   "text": "അതോ",
+   "start": 1.34,
+   "end": 1.5,
+   "type": "word",
+   "logprob": -0.013328130900238952
+  },
+  {
+   "text": " ",
+   "start": 1.5,
+   "end": 1.62,
+   "type": "spacing",
+   "logprob": -0.07338747382164001
+  },
+  {
+   "text": "ഫോണിലാണോ?",
+   "start": 1.62,
+   "end": 2.26,
+   "type": "word",
+   "logprob": -0.027607601032488875
+  },
+  {
+   "text": " ",
+   "start": 2.26,
+   "end": 2.26,
+   "type": "spacing",
+   "logprob": -0.5704433917999268
+  },
+  {
+   "text": "നിങ്ങൾക്ക്",
+   "start": 3.28,
+   "end": 3.62,
+   "type": "word",
+   "logprob": -0.5704433917999268
+  },
+  {
+   "text": " ",
+   "start": 3.62,
+   "end": 3.68,
+   "type": "spacing",
+   "logprob": -0.000783732277341187
+  },
+  {
+   "text": "അറിയില്ല.",
+   "start": 3.68,
+   "end": 4.04,
+   "type": "word",
+   "logprob": -0.0038663604710665015
+  }
+ ],
+ "transcription_id": "cibraamthgLo2jv1aBLJ",
+ "audio_duration_secs": 4.4
+}

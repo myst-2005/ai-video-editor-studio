@@ -1,0 +1,994 @@
+[
+ {
+  "n": 1,
+  "rec_in": 0.0,
+  "dur": 1.97,
+  "clip": "25",
+  "section": "Trailer",
+  "audio": "sync",
+  "face": 0.07,
+  "c": [
+   0.05999999865889549,
+   0.8899999856948853
+  ],
+  "caption": "\"A robot is playing table tennis here!\""
+ },
+ {
+  "n": 2,
+  "rec_in": 1.97,
+  "dur": 1.0,
+  "clip": "09",
+  "section": "Trailer",
+  "audio": "nat",
+  "face": 0.0,
+  "c": null,
+  "caption": "-"
+ },
+ {
+  "n": 3,
+  "rec_in": 2.97,
+  "dur": 3.47,
+  "clip": "16",
+  "section": "Trailer",
+  "audio": "sync",
+  "face": 0.86,
+  "c": [
+   0.28999999165534973,
+   0.36000001430511475
+  ],
+  "caption": "\"So, so, so shocking.\""
+ },
+ {
+  "n": 4,
+  "rec_in": 6.43,
+  "dur": 2.8,
+  "clip": "31",
+  "section": "Trailer",
+  "audio": "sync",
+  "face": 0.07,
+  "c": [
+   0.03999999910593033,
+   0.28999999165534973
+  ],
+  "caption": "\"It makes your bed for you.\""
+ },
+ {
+  "n": 5,
+  "rec_in": 9.23,
+  "dur": 1.0,
+  "clip": "0848",
+  "section": "Trailer",
+  "audio": "nat",
+  "face": 0.1,
+  "c": [
+   0.9100000262260437,
+   0.47999998927116394
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 6,
+  "rec_in": 10.23,
+  "dur": 1.2,
+  "clip": "45",
+  "section": "Trailer",
+  "audio": "nat",
+  "face": 0.06,
+  "c": [
+   0.10999999940395355,
+   0.20999999344348907
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 7,
+  "rec_in": 11.43,
+  "dur": 1.47,
+  "clip": "19",
+  "section": "Trailer",
+  "audio": "sync",
+  "face": 0.56,
+  "c": [
+   0.6800000071525574,
+   0.3199999928474426
+  ],
+  "caption": "\"That's an air taxi.\""
+ },
+ {
+  "n": 8,
+  "rec_in": 12.9,
+  "dur": 1.53,
+  "clip": "37",
+  "section": "Trailer",
+  "audio": "nat",
+  "face": 0.09,
+  "c": [
+   0.4099999964237213,
+   0.3400000035762787
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 9,
+  "rec_in": 14.43,
+  "dur": 0.8,
+  "clip": "16",
+  "section": "Trailer",
+  "audio": "sync",
+  "face": 0.6,
+  "c": [
+   0.27000001072883606,
+   0.4000000059604645
+  ],
+  "caption": "\"No words.\""
+ },
+ {
+  "n": 10,
+  "rec_in": 15.23,
+  "dur": 1.2,
+  "clip": "08",
+  "section": "Trailer",
+  "audio": "nat",
+  "face": 0.06,
+  "c": [
+   0.33000001311302185,
+   0.6600000262260437
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 11,
+  "rec_in": 16.43,
+  "dur": 2.7,
+  "clip": "19",
+  "section": "Trailer",
+  "audio": "sync",
+  "face": 0.53,
+  "c": [
+   0.6399999856948853,
+   0.4300000071525574
+  ],
+  "caption": "\"The future is really, really, really great.\""
+ },
+ {
+  "n": 12,
+  "rec_in": 19.13,
+  "dur": 3.5,
+  "clip": "P39",
+  "section": "Trailer",
+  "audio": "music hit",
+  "face": 0.42,
+  "c": [
+   0.6700000166893005,
+   0.5699999928474426
+  ],
+  "caption": "TITLE: GITEX GLOBAL 2026 · Dubai vlog"
+ },
+ {
+  "n": 13,
+  "rec_in": 22.63,
+  "dur": 5.2,
+  "clip": "03",
+  "section": "Getting there",
+  "audio": "sync",
+  "face": 0.6,
+  "c": [
+   0.6100000143051147,
+   0.41999998688697815
+  ],
+  "caption": "\"Hi guys, welcome back to my vlog. Today we're going to GITEX.\""
+ },
+ {
+  "n": 14,
+  "rec_in": 27.83,
+  "dur": 3.0,
+  "clip": "14",
+  "section": "Getting there",
+  "audio": "music",
+  "face": 0.04,
+  "c": [
+   0.75,
+   0.4399999976158142
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 15,
+  "rec_in": 30.83,
+  "dur": 4.5,
+  "clip": "43",
+  "section": "Getting there",
+  "audio": "music",
+  "face": 0.0,
+  "c": null,
+  "caption": "-"
+ },
+ {
+  "n": 16,
+  "rec_in": 35.33,
+  "dur": 5.0,
+  "clip": "47",
+  "section": "Getting there",
+  "audio": "sync",
+  "face": 0.0,
+  "c": null,
+  "caption": "\"What I'm seeing is the dome, our Expo. And we're gonna reach there.\""
+ },
+ {
+  "n": 17,
+  "rec_in": 40.33,
+  "dur": 2.63,
+  "clip": "46",
+  "section": "Getting there",
+  "audio": "sync",
+  "face": 0.59,
+  "c": [
+   0.6100000143051147,
+   0.4000000059604645
+  ],
+  "caption": "\"Step one is just getting there. It's a task.\""
+ },
+ {
+  "n": 18,
+  "rec_in": 42.97,
+  "dur": 3.07,
+  "clip": "22",
+  "section": "Getting there",
+  "audio": "music",
+  "face": 0.04,
+  "c": [
+   0.25999999046325684,
+   0.49000000953674316
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 19,
+  "rec_in": 46.03,
+  "dur": 2.17,
+  "clip": "11",
+  "section": "Getting there",
+  "audio": "music",
+  "face": 0.12,
+  "c": [
+   0.11999999731779099,
+   0.550000011920929
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 20,
+  "rec_in": 48.2,
+  "dur": 2.0,
+  "clip": "P05",
+  "section": "Getting there",
+  "audio": "music",
+  "face": 0.43,
+  "c": [
+   0.7300000190734863,
+   0.5899999737739563
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 21,
+  "rec_in": 50.2,
+  "dur": 4.23,
+  "clip": "51",
+  "section": "What is GITEX",
+  "audio": "sync",
+  "face": 0.79,
+  "c": [
+   0.6399999856948853,
+   0.44999998807907104
+  ],
+  "caption": "\"So guys, we're inside GITEX. For anyone who doesn't know what GITEX is,\""
+ },
+ {
+  "n": 22,
+  "rec_in": 54.43,
+  "dur": 2.57,
+  "clip": "51",
+  "section": "What is GITEX",
+  "audio": "sync",
+  "face": 0.68,
+  "c": [
+   0.5799999833106995,
+   0.5299999713897705
+  ],
+  "caption": "\"to put it simply, it is\""
+ },
+ {
+  "n": 23,
+  "rec_in": 57.0,
+  "dur": 7.83,
+  "clip": "51",
+  "section": "What is GITEX",
+  "audio": "sync",
+  "face": 0.1,
+  "c": [
+   0.5299999713897705,
+   0.6100000143051147
+  ],
+  "caption": "\"the most anticipated tech event of the entire world. One of the biggest events for tech a"
+ },
+ {
+  "n": 24,
+  "rec_in": 64.83,
+  "dur": 2.87,
+  "clip": "51",
+  "section": "What is GITEX",
+  "audio": "sync",
+  "face": 0.86,
+  "c": [
+   0.6600000262260437,
+   0.41999998688697815
+  ],
+  "caption": "\"I can't show you everything, it would be a whole cinema.\""
+ },
+ {
+  "n": 25,
+  "rec_in": 67.7,
+  "dur": 2.73,
+  "clip": "51",
+  "section": "What is GITEX",
+  "audio": "sync",
+  "face": 0.87,
+  "c": [
+   0.6200000047683716,
+   0.3700000047683716
+  ],
+  "caption": "\"I'll show you some cool things I find very interesting.\""
+ },
+ {
+  "n": 26,
+  "rec_in": 70.43,
+  "dur": 8.93,
+  "clip": "04",
+  "section": "What is GITEX",
+  "audio": "sync",
+  "face": 0.64,
+  "c": [
+   0.6100000143051147,
+   0.5199999809265137
+  ],
+  "caption": "\"I don't know why, but GITEX used to be about lots of interesting technologies. Right now "
+ },
+ {
+  "n": 27,
+  "rec_in": 79.37,
+  "dur": 4.8,
+  "clip": "13",
+  "section": "#1 Paper tablet",
+  "audio": "sync",
+  "face": 0.0,
+  "c": null,
+  "caption": "\"This pad... it feels like paper.\""
+ },
+ {
+  "n": 28,
+  "rec_in": 84.17,
+  "dur": 3.0,
+  "clip": "13",
+  "section": "#1 Paper tablet",
+  "audio": "sync",
+  "face": 0.0,
+  "c": null,
+  "caption": "\"It's actually very thin.\""
+ },
+ {
+  "n": 29,
+  "rec_in": 87.17,
+  "dur": 2.0,
+  "clip": "P38",
+  "section": "#1 Paper tablet",
+  "audio": "music",
+  "face": 0.0,
+  "c": null,
+  "caption": "Lower third: AINOTE Air 2"
+ },
+ {
+  "n": 30,
+  "rec_in": 89.17,
+  "dur": 5.4,
+  "clip": "23",
+  "section": "#2 Translator earbuds",
+  "audio": "sync",
+  "face": 0.0,
+  "c": [
+   0.550000011920929,
+   0.2199999988079071
+  ],
+  "caption": "\"Guys, this is an interesting product. You get two of them...\" ⚠️"
+ },
+ {
+  "n": 31,
+  "rec_in": 94.57,
+  "dur": 10.47,
+  "clip": "23",
+  "section": "#2 Translator earbuds",
+  "audio": "sync",
+  "face": 0.0,
+  "c": null,
+  "caption": "\"Say you want to talk with someone: you take one, give the other to a friend who speaks an"
+ },
+ {
+  "n": 32,
+  "rec_in": 105.03,
+  "dur": 3.13,
+  "clip": "26",
+  "section": "#2 Translator earbuds",
+  "audio": "sync",
+  "face": 0.69,
+  "c": [
+   0.6399999856948853,
+   0.3499999940395355
+  ],
+  "caption": "\"...and you both talk in the same language.\""
+ },
+ {
+  "n": 33,
+  "rec_in": 108.17,
+  "dur": 2.93,
+  "clip": "26",
+  "section": "#2 Translator earbuds",
+  "audio": "sync",
+  "face": 0.63,
+  "c": [
+   0.6700000166893005,
+   0.3400000035762787
+  ],
+  "caption": "\"And we also have a friend here.\""
+ },
+ {
+  "n": 34,
+  "rec_in": 111.1,
+  "dur": 1.37,
+  "clip": "26",
+  "section": "#2 Translator earbuds",
+  "audio": "sync",
+  "face": 0.59,
+  "c": [
+   0.7099999785423279,
+   0.3199999928474426
+  ],
+  "caption": "\"Yeah, he's very rude, I guess.\""
+ },
+ {
+  "n": 35,
+  "rec_in": 112.47,
+  "dur": 4.93,
+  "clip": "31",
+  "section": "#3 Robots",
+  "audio": "sync",
+  "face": 0.07,
+  "c": [
+   0.03999999910593033,
+   0.30000001192092896
+  ],
+  "caption": "\"Guys, this is interesting. It makes your bed for you.\""
+ },
+ {
+  "n": 36,
+  "rec_in": 117.4,
+  "dur": 12.4,
+  "clip": "31",
+  "section": "#3 Robots",
+  "audio": "sync",
+  "face": 0.05,
+  "c": [
+   0.75,
+   0.30000001192092896
+  ],
+  "caption": "\"Not just the bed: basic household and hotel services. Laundry, making coffee, grabbing sn"
+ },
+ {
+  "n": 37,
+  "rec_in": 129.8,
+  "dur": 0.8,
+  "clip": "31",
+  "section": "#3 Robots",
+  "audio": "sync",
+  "face": 0.02,
+  "c": [
+   0.1599999964237213,
+   0.5199999809265137
+  ],
+  "caption": "\"...everything.\""
+ },
+ {
+  "n": 38,
+  "rec_in": 130.6,
+  "dur": 5.3,
+  "clip": "45",
+  "section": "#3 Robots",
+  "audio": "sync",
+  "face": 0.06,
+  "c": [
+   0.14000000059604645,
+   0.20000000298023224
+  ],
+  "caption": "\"Guys, next one: this robot. AI powered.\""
+ },
+ {
+  "n": 39,
+  "rec_in": 135.9,
+  "dur": 3.9,
+  "clip": "32",
+  "section": "#3 Robots",
+  "audio": "sync",
+  "face": 0.08,
+  "c": [
+   0.36000001430511475,
+   0.8899999856948853
+  ],
+  "caption": "\"Literally, look, the robot is playing table tennis.\""
+ },
+ {
+  "n": 40,
+  "rec_in": 139.8,
+  "dur": 1.2,
+  "clip": "25",
+  "section": "#3 Robots",
+  "audio": "sync",
+  "face": 0.08,
+  "c": [
+   0.6899999976158142,
+   0.8799999952316284
+  ],
+  "caption": "\"Even humans can't do that.\" ⚠️"
+ },
+ {
+  "n": 41,
+  "rec_in": 141.0,
+  "dur": 2.8,
+  "clip": "25",
+  "section": "#3 Robots",
+  "audio": "sync",
+  "face": 0.05,
+  "c": [
+   0.949999988079071,
+   0.5199999809265137
+  ],
+  "caption": "\"See all the robots? It's a scene.\""
+ },
+ {
+  "n": 42,
+  "rec_in": 143.8,
+  "dur": 1.33,
+  "clip": "16",
+  "section": "#3 Robots",
+  "audio": "sync",
+  "face": 0.55,
+  "c": [
+   0.33000001311302185,
+   0.3400000035762787
+  ],
+  "caption": "\"So guys...\""
+ },
+ {
+  "n": 43,
+  "rec_in": 145.13,
+  "dur": 0.8,
+  "clip": "16",
+  "section": "#3 Robots",
+  "audio": "sync",
+  "face": 0.6,
+  "c": [
+   0.27000001072883606,
+   0.4000000059604645
+  ],
+  "caption": "\"No words.\""
+ },
+ {
+  "n": 44,
+  "rec_in": 145.93,
+  "dur": 5.5,
+  "clip": "16",
+  "section": "#3 Robots",
+  "audio": "sync",
+  "face": 0.77,
+  "c": [
+   0.27000001072883606,
+   0.41999998688697815
+  ],
+  "caption": "\"I couldn't finish even one pavilion properly...\" ⚠️"
+ },
+ {
+  "n": 45,
+  "rec_in": 151.43,
+  "dur": 6.47,
+  "clip": "16",
+  "section": "#3 Robots",
+  "audio": "sync",
+  "face": 0.84,
+  "c": [
+   0.3100000023841858,
+   0.3499999940395355
+  ],
+  "caption": "\"...and that hall is literally, literally, literally so, so, so shocking.\""
+ },
+ {
+  "n": 46,
+  "rec_in": 157.9,
+  "dur": 7.03,
+  "clip": "49",
+  "section": "#4 Dubai Government",
+  "audio": "sync",
+  "face": 0.0,
+  "c": null,
+  "caption": "\"In Dubai, if you want to sue someone, you just type: 'I need to sue a client.' Done.\" + s"
+ },
+ {
+  "n": 47,
+  "rec_in": 164.93,
+  "dur": 6.4,
+  "clip": "49",
+  "section": "#4 Dubai Government",
+  "audio": "sync",
+  "face": 0.08,
+  "c": [
+   0.46000000834465027,
+   0.6000000238418579
+  ],
+  "caption": "\"Not just that: UAE Pass, Dubai Build, Dubai Transport... loads of Dubai's own products he"
+ },
+ {
+  "n": 48,
+  "rec_in": 171.33,
+  "dur": 4.1,
+  "clip": "10",
+  "section": "CRMs & AI agents",
+  "audio": "sync",
+  "face": 0.64,
+  "c": [
+   0.3100000023841858,
+   0.4399999976158142
+  ],
+  "caption": "\"Okay guys, South Hall's done. Now we're going North.\""
+ },
+ {
+  "n": 49,
+  "rec_in": 175.43,
+  "dur": 5.63,
+  "clip": "30",
+  "section": "CRMs & AI agents",
+  "audio": "sync",
+  "face": 0.11,
+  "c": [
+   0.550000011920929,
+   0.36000001430511475
+  ],
+  "caption": "\"So guys, there are tons of CRMs here. If you're building a CRM...\""
+ },
+ {
+  "n": 50,
+  "rec_in": 181.07,
+  "dur": 8.03,
+  "clip": "19",
+  "section": "CRMs & AI agents",
+  "audio": "sync",
+  "face": 0.65,
+  "c": [
+   0.6700000166893005,
+   0.3499999940395355
+  ],
+  "caption": "\"...if CRM is your product, you have a lot of competition.\""
+ },
+ {
+  "n": 51,
+  "rec_in": 189.1,
+  "dur": 9.67,
+  "clip": "33",
+  "section": "CRMs & AI agents",
+  "audio": "sync",
+  "face": 0.86,
+  "c": [
+   0.6000000238418579,
+   0.5199999809265137
+  ],
+  "caption": "\"Loads of CRMs, loads of AI voice agents and AI agents, that's most of it...\""
+ },
+ {
+  "n": 52,
+  "rec_in": 198.77,
+  "dur": 2.17,
+  "clip": "33",
+  "section": "CRMs & AI agents",
+  "audio": "sync",
+  "face": 0.68,
+  "c": [
+   0.6399999856948853,
+   0.36000001430511475
+  ],
+  "caption": "\"...and what isn't, is mostly hardware.\" ⚠️"
+ },
+ {
+  "n": 53,
+  "rec_in": 200.93,
+  "dur": 4.4,
+  "clip": "24",
+  "section": "CRMs & AI agents",
+  "audio": "sync",
+  "face": 0.14,
+  "c": [
+   0.5099999904632568,
+   0.27000001072883606
+  ],
+  "caption": "\"JetBrains is here, Lenovo is here. JetBrains makes coding IDEs, if you don't know.\""
+ },
+ {
+  "n": 54,
+  "rec_in": 205.33,
+  "dur": 1.9,
+  "clip": "20",
+  "section": "CRMs & AI agents",
+  "audio": "sync",
+  "face": 0.13,
+  "c": [
+   0.699999988079071,
+   0.5699999928474426
+  ],
+  "caption": "\"All IT companies.\""
+ },
+ {
+  "n": 55,
+  "rec_in": 207.23,
+  "dur": 2.43,
+  "clip": "37",
+  "section": "Main stage & AI creatives",
+  "audio": "stage sound",
+  "face": 0.08,
+  "c": [
+   0.44999998807907104,
+   0.3499999940395355
+  ],
+  "caption": "Speaker on stage (subtitled)"
+ },
+ {
+  "n": 56,
+  "rec_in": 209.67,
+  "dur": 4.9,
+  "clip": "27",
+  "section": "Main stage & AI creatives",
+  "audio": "stage sound",
+  "face": 0.05,
+  "c": [
+   0.5400000214576721,
+   0.3799999952316284
+  ],
+  "caption": "\"Eye tracking, with your gesture, with your voice...\""
+ },
+ {
+  "n": 57,
+  "rec_in": 214.57,
+  "dur": 5.73,
+  "clip": "29",
+  "section": "Main stage & AI creatives",
+  "audio": "sync",
+  "face": 0.84,
+  "c": [
+   0.5299999713897705,
+   0.4099999964237213
+  ],
+  "caption": "\"To people still criticising AI creatives, I have one thing to say: look at this.\" ⚠️"
+ },
+ {
+  "n": 58,
+  "rec_in": 220.3,
+  "dur": 6.9,
+  "clip": "09",
+  "section": "Main stage & AI creatives",
+  "audio": "music",
+  "face": 0.0,
+  "c": [
+   0.9399999976158142,
+   0.4300000071525574
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 59,
+  "rec_in": 227.2,
+  "dur": 1.37,
+  "clip": "0848",
+  "section": "Main stage & AI creatives",
+  "audio": "nat",
+  "face": 0.1,
+  "c": [
+   0.8799999952316284,
+   0.4699999988079071
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 60,
+  "rec_in": 228.57,
+  "dur": 2.47,
+  "clip": "42",
+  "section": "Main stage & AI creatives",
+  "audio": "nat",
+  "face": 0.1,
+  "c": [
+   0.7099999785423279,
+   0.5899999737739563
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 61,
+  "rec_in": 231.03,
+  "dur": 11.47,
+  "clip": "48",
+  "section": "Wrap-up",
+  "audio": "sync",
+  "face": 0.74,
+  "c": [
+   0.6100000143051147,
+   0.36000001430511475
+  ],
+  "caption": "\"One fun thing about GITEX: you can't cover it in one day. You need two or three days at l"
+ },
+ {
+  "n": 62,
+  "rec_in": 242.5,
+  "dur": 3.53,
+  "clip": "36",
+  "section": "Wrap-up",
+  "audio": "sync",
+  "face": 0.1,
+  "c": [
+   0.1599999964237213,
+   0.5
+  ],
+  "caption": "\"Guys, you can see the crowd here.\""
+ },
+ {
+  "n": 63,
+  "rec_in": 246.03,
+  "dur": 4.9,
+  "clip": "35",
+  "section": "Wrap-up",
+  "audio": "sync",
+  "face": 0.0,
+  "c": [
+   0.5099999904632568,
+   0.6499999761581421
+  ],
+  "caption": "\"Okay guys, I got an interesting fan!\""
+ },
+ {
+  "n": 64,
+  "rec_in": 250.93,
+  "dur": 9.6,
+  "clip": "19",
+  "section": "Wrap-up",
+  "audio": "sync",
+  "face": 0.56,
+  "c": [
+   0.6200000047683716,
+   0.44999998807907104
+  ],
+  "caption": "\"So guys, GITEX Day 2 is ending. And the future is really, really, really great.\""
+ },
+ {
+  "n": 65,
+  "rec_in": 260.53,
+  "dur": 1.4,
+  "clip": "19",
+  "section": "Wrap-up",
+  "audio": "sync",
+  "face": 0.72,
+  "c": [
+   0.6499999761581421,
+   0.38999998569488525
+  ],
+  "caption": "\"I got too many goodies.\""
+ },
+ {
+  "n": 66,
+  "rec_in": 261.93,
+  "dur": 8.4,
+  "clip": "19",
+  "section": "Wrap-up",
+  "audio": "sync",
+  "face": 0.59,
+  "c": [
+   0.6000000238418579,
+   0.3499999940395355
+  ],
+  "caption": "\"That's an air taxi. You've seen normal taxis, this is the flying version. It's big.\""
+ },
+ {
+  "n": 67,
+  "rec_in": 270.33,
+  "dur": 4.33,
+  "clip": "19",
+  "section": "Wrap-up",
+  "audio": "sync",
+  "face": 0.56,
+  "c": [
+   0.6499999761581421,
+   0.33000001311302185
+  ],
+  "caption": "\"Hopefully see you guys soon. I'm very tired. Need to go.\""
+ },
+ {
+  "n": 68,
+  "rec_in": 274.67,
+  "dur": 3.4,
+  "clip": "21",
+  "section": "Wrap-up",
+  "audio": "music",
+  "face": 0.0,
+  "c": null,
+  "caption": "-"
+ },
+ {
+  "n": 69,
+  "rec_in": 278.07,
+  "dur": 4.23,
+  "clip": "34",
+  "section": "Wrap-up",
+  "audio": "sync",
+  "face": 0.78,
+  "c": [
+   0.699999988079071,
+   0.46000000834465027
+  ],
+  "caption": "\"Hi guys, finally we're at the metro station.\""
+ },
+ {
+  "n": 70,
+  "rec_in": 282.3,
+  "dur": 5.6,
+  "clip": "28",
+  "section": "Wrap-up",
+  "audio": "sync",
+  "face": 0.61,
+  "c": [
+   0.47999998927116394,
+   0.550000011920929
+  ],
+  "caption": "\"Okay guys, our trip has come to the end. And yeah.\""
+ },
+ {
+  "n": 71,
+  "rec_in": 287.9,
+  "dur": 0.8,
+  "clip": "P50",
+  "section": "Wrap-up",
+  "audio": "music",
+  "face": 0.5,
+  "c": [
+   0.5,
+   0.4300000071525574
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 72,
+  "rec_in": 288.7,
+  "dur": 1.2,
+  "clip": "P40",
+  "section": "Wrap-up",
+  "audio": "music",
+  "face": 0.54,
+  "c": [
+   0.36000001430511475,
+   0.3400000035762787
+  ],
+  "caption": "-"
+ },
+ {
+  "n": 73,
+  "rec_in": 289.9,
+  "dur": 9.97,
+  "clip": "12",
+  "section": "End screen",
+  "audio": "music",
+  "face": 0.0,
+  "c": null,
+  "caption": "End screen: Subscribe + 2 video slots (YouTube needs 5-20 s)"
+ }
+]

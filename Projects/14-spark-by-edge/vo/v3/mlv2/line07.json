@@ -1,0 +1,254 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ക്ലാസിൻറെ നടുവിൽ ഒരു quick live quiz. Pin share ചെയ്താൽ മതി. Students ഫോണിൽ നിന്ന് answer ചെയ്യും. Account ഒന്നും വേണ്ട.",
+ "words": [
+  {
+   "text": "ക്ലാസിൻറെ",
+   "start": 0.1,
+   "end": 0.52,
+   "type": "word",
+   "logprob": -0.3668136050303777
+  },
+  {
+   "text": " ",
+   "start": 0.52,
+   "end": 0.56,
+   "type": "spacing",
+   "logprob": -0.004991451278328896
+  },
+  {
+   "text": "നടുവിൽ",
+   "start": 0.58,
+   "end": 0.86,
+   "type": "word",
+   "logprob": -0.0020665094877282777
+  },
+  {
+   "text": " ",
+   "start": 0.86,
+   "end": 1.0,
+   "type": "spacing",
+   "logprob": -0.00032479254878126085
+  },
+  {
+   "text": "ഒരു",
+   "start": 1.0,
+   "end": 1.16,
+   "type": "word",
+   "logprob": -0.00032479254878126085
+  },
+  {
+   "text": " ",
+   "start": 1.16,
+   "end": 1.28,
+   "type": "spacing",
+   "logprob": -0.08568479865789413
+  },
+  {
+   "text": "quick",
+   "start": 1.28,
+   "end": 1.52,
+   "type": "word",
+   "logprob": -0.08568479865789413
+  },
+  {
+   "text": " ",
+   "start": 1.52,
+   "end": 1.64,
+   "type": "spacing",
+   "logprob": -0.0025819556321948767
+  },
+  {
+   "text": "live",
+   "start": 1.64,
+   "end": 1.84,
+   "type": "word",
+   "logprob": -0.0025819556321948767
+  },
+  {
+   "text": " ",
+   "start": 1.84,
+   "end": 1.94,
+   "type": "spacing",
+   "logprob": -0.01173804234713316
+  },
+  {
+   "text": "quiz.",
+   "start": 1.94,
+   "end": 2.22,
+   "type": "word",
+   "logprob": -0.18235934600234033
+  },
+  {
+   "text": " ",
+   "start": 2.22,
+   "end": 2.5,
+   "type": "spacing",
+   "logprob": -0.2201450914144516
+  },
+  {
+   "text": "Pin",
+   "start": 2.5,
+   "end": 2.66,
+   "type": "word",
+   "logprob": -0.2201450914144516
+  },
+  {
+   "text": " ",
+   "start": 2.66,
+   "end": 2.74,
+   "type": "spacing",
+   "logprob": -0.006691666319966316
+  },
+  {
+   "text": "share",
+   "start": 2.74,
+   "end": 2.96,
+   "type": "word",
+   "logprob": -0.006691666319966316
+  },
+  {
+   "text": " ",
+   "start": 2.96,
+   "end": 3.02,
+   "type": "spacing",
+   "logprob": -0.008777606301009655
+  },
+  {
+   "text": "ചെയ്താൽ",
+   "start": 3.02,
+   "end": 3.26,
+   "type": "word",
+   "logprob": -0.006023542024195194
+  },
+  {
+   "text": " ",
+   "start": 3.26,
+   "end": 3.3,
+   "type": "spacing",
+   "logprob": -0.002230301033705473
+  },
+  {
+   "text": "മതി.",
+   "start": 3.3,
+   "end": 3.46,
+   "type": "word",
+   "logprob": -0.0027592784026637673
+  },
+  {
+   "text": " ",
+   "start": 3.46,
+   "end": 3.76,
+   "type": "spacing",
+   "logprob": -0.03615482524037361
+  },
+  {
+   "text": "Students",
+   "start": 3.76,
+   "end": 4.14,
+   "type": "word",
+   "logprob": -0.03615482524037361
+  },
+  {
+   "text": " ",
+   "start": 4.14,
+   "end": 4.18,
+   "type": "spacing",
+   "logprob": -0.4363445043563843
+  },
+  {
+   "text": "ഫോണിൽ",
+   "start": 4.2,
+   "end": 4.44,
+   "type": "word",
+   "logprob": -0.17571447566151618
+  },
+  {
+   "text": " ",
+   "start": 4.44,
+   "end": 4.48,
+   "type": "spacing",
+   "logprob": -0.06322958320379257
+  },
+  {
+   "text": "നിന്ന്",
+   "start": 4.48,
+   "end": 4.64,
+   "type": "word",
+   "logprob": -0.06322958320379257
+  },
+  {
+   "text": " ",
+   "start": 4.64,
+   "end": 4.7,
+   "type": "spacing",
+   "logprob": -0.010103393346071243
+  },
+  {
+   "text": "answer",
+   "start": 4.7,
+   "end": 4.94,
+   "type": "word",
+   "logprob": -0.010103393346071243
+  },
+  {
+   "text": " ",
+   "start": 4.94,
+   "end": 5.02,
+   "type": "spacing",
+   "logprob": -0.002293339231982827
+  },
+  {
+   "text": "ചെയ്യും.",
+   "start": 5.02,
+   "end": 5.2,
+   "type": "word",
+   "logprob": -0.004495626359130256
+  },
+  {
+   "text": " ",
+   "start": 5.2,
+   "end": 5.4,
+   "type": "spacing",
+   "logprob": -0.009375236928462982
+  },
+  {
+   "text": "Account",
+   "start": 5.4,
+   "end": 5.68,
+   "type": "word",
+   "logprob": -0.009375236928462982
+  },
+  {
+   "text": " ",
+   "start": 5.68,
+   "end": 5.72,
+   "type": "spacing",
+   "logprob": -0.008050493896007538
+  },
+  {
+   "text": "ഒന്നും",
+   "start": 5.74,
+   "end": 5.88,
+   "type": "word",
+   "logprob": -0.008050493896007538
+  },
+  {
+   "text": " ",
+   "start": 5.88,
+   "end": 5.92,
+   "type": "spacing",
+   "logprob": -0.012217800132930279
+  },
+  {
+   "text": "വേണ്ട.",
+   "start": 5.92,
+   "end": 6.14,
+   "type": "word",
+   "logprob": -0.010205995820191069
+  }
+ ],
+ "transcription_id": "BWxBWtEyrVP6BYIbm7Pe",
+ "audio_duration_secs": 6.32
+}

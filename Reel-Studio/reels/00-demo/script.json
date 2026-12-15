@@ -1,0 +1,45 @@
+{
+  "id": "00-demo",
+  "title": "Pipeline test reel",
+  "language": "en",
+  "scenes": [
+    {
+      "label": "Hook",
+      "visual": {"type": "title", "kicker": "MYST Edge", "text": "This reel was made by *AI*", "sub": "No camera. No editing app."},
+      "lines": [
+        {"text": "This reel was made by *AI*."},
+        {"text": "ക്യാമറ ഇല്ല. എഡിറ്റർ ഇല്ല.", "say": "No camera. No editor."}
+      ]
+    },
+    {
+      "label": "The pipeline",
+      "visual": {"type": "checklist", "title": "The pipeline", "numbered": true, "items": ["Research + *fact-check*", "Script", "Voice-over", "Animation in code", "Render"]},
+      "lines": [
+        {"text": "Claude researches and checks every *fact*."},
+        {"text": "It writes the script, then the voice is generated."},
+        {"text": "The animation is written as *code*."},
+        {"text": "And the video renders by itself."}
+      ]
+    },
+    {
+      "label": "Length",
+      "visual": {"type": "counter", "value": 60, "suffix": " sec", "label": "per reel", "icon": "Timer"},
+      "lines": [{"text": "Each reel is about *60* seconds.", "say": "Each reel is about sixty seconds."}]
+    },
+    {
+      "label": "Done",
+      "visual": {"type": "phone", "app": "Reel Studio", "title": "Render complete", "body": "00-demo.mp4 saved to Export", "icon": "Clapperboard"},
+      "lines": [{"text": "When it's done, the file is waiting in your folder."}]
+    },
+    {
+      "label": "The rule",
+      "visual": {"type": "stamp", "text": "You are the editor", "tone": "brand", "icon": "ShieldCheck"},
+      "lines": [{"text": "But *you* still check every fact and every frame."}]
+    },
+    {
+      "label": "Follow",
+      "visual": {"type": "cta", "text": "Follow *MYST Edge*", "sub": "for more AI workflows"},
+      "lines": [{"text": "Follow *MYST Edge* for more."}]
+    }
+  ]
+}

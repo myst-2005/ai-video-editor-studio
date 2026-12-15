@@ -1,0 +1,198 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "Government of Kerala VHSCയുമായുള്ള ഈ collaboration-ൽ എൻ സ്കൂളിന്റെ technology partner ആയതിൽ അഭിമാനം. MIST Edge.",
+ "words": [
+  {
+   "text": "Government",
+   "start": 0.12,
+   "end": 0.44,
+   "type": "word",
+   "logprob": -0.30544739961624146
+  },
+  {
+   "text": " ",
+   "start": 0.44,
+   "end": 0.48,
+   "type": "spacing",
+   "logprob": -0.03323361277580261
+  },
+  {
+   "text": "of",
+   "start": 0.48,
+   "end": 0.56,
+   "type": "word",
+   "logprob": -0.03323361277580261
+  },
+  {
+   "text": " ",
+   "start": 0.56,
+   "end": 0.62,
+   "type": "spacing",
+   "logprob": -0.016859186813235283
+  },
+  {
+   "text": "Kerala",
+   "start": 0.62,
+   "end": 0.92,
+   "type": "word",
+   "logprob": -0.016859186813235283
+  },
+  {
+   "text": " ",
+   "start": 0.92,
+   "end": 1.0,
+   "type": "spacing",
+   "logprob": -0.43807268142700195
+  },
+  {
+   "text": "VHSCയുമായുള്ള",
+   "start": 1.02,
+   "end": 2.14,
+   "type": "word",
+   "logprob": -0.17299297066906896
+  },
+  {
+   "text": " ",
+   "start": 2.14,
+   "end": 2.22,
+   "type": "spacing",
+   "logprob": -0.0004320403386373073
+  },
+  {
+   "text": "ഈ",
+   "start": 2.24,
+   "end": 2.32,
+   "type": "word",
+   "logprob": -0.0004320403386373073
+  },
+  {
+   "text": " ",
+   "start": 2.32,
+   "end": 2.4,
+   "type": "spacing",
+   "logprob": -0.007924309000372887
+  },
+  {
+   "text": "collaboration-ൽ",
+   "start": 2.4,
+   "end": 3.1,
+   "type": "word",
+   "logprob": -0.01513963018854459
+  },
+  {
+   "text": " ",
+   "start": 3.1,
+   "end": 3.18,
+   "type": "spacing",
+   "logprob": -0.07752032577991486
+  },
+  {
+   "text": "എൻ",
+   "start": 3.18,
+   "end": 3.3,
+   "type": "word",
+   "logprob": -0.07752032577991486
+  },
+  {
+   "text": " ",
+   "start": 3.3,
+   "end": 3.34,
+   "type": "spacing",
+   "logprob": -0.2850116193294525
+  },
+  {
+   "text": "സ്കൂളിന്റെ",
+   "start": 3.36,
+   "end": 3.72,
+   "type": "word",
+   "logprob": -0.35861931117251516
+  },
+  {
+   "text": " ",
+   "start": 3.72,
+   "end": 3.76,
+   "type": "spacing",
+   "logprob": -0.10482794791460037
+  },
+  {
+   "text": "technology",
+   "start": 3.76,
+   "end": 4.22,
+   "type": "word",
+   "logprob": -0.10482794791460037
+  },
+  {
+   "text": " ",
+   "start": 4.22,
+   "end": 4.3,
+   "type": "spacing",
+   "logprob": -0.004664967302232981
+  },
+  {
+   "text": "partner",
+   "start": 4.3,
+   "end": 4.6,
+   "type": "word",
+   "logprob": -0.004664967302232981
+  },
+  {
+   "text": " ",
+   "start": 4.6,
+   "end": 4.66,
+   "type": "spacing",
+   "logprob": -0.004401282407343388
+  },
+  {
+   "text": "ആയതിൽ",
+   "start": 4.66,
+   "end": 4.86,
+   "type": "word",
+   "logprob": -0.09128703512251377
+  },
+  {
+   "text": " ",
+   "start": 4.86,
+   "end": 4.9,
+   "type": "spacing",
+   "logprob": -0.0032436635810881853
+  },
+  {
+   "text": "അഭിമാനം.",
+   "start": 4.9,
+   "end": 5.3,
+   "type": "word",
+   "logprob": -0.036530574929201975
+  },
+  {
+   "text": " ",
+   "start": 5.3,
+   "end": 5.68,
+   "type": "spacing",
+   "logprob": -0.8406098484992981
+  },
+  {
+   "text": "MIST",
+   "start": 5.68,
+   "end": 5.96,
+   "type": "word",
+   "logprob": -0.3273465894162655
+  },
+  {
+   "text": " ",
+   "start": 5.96,
+   "end": 6.76,
+   "type": "spacing",
+   "logprob": -0.10608749836683273
+  },
+  {
+   "text": "Edge.",
+   "start": 6.76,
+   "end": 7.02,
+   "type": "word",
+   "logprob": -0.09665804877877235
+  }
+ ],
+ "transcription_id": "VbpcIyx4AKF2I1n3K9Je",
+ "audio_duration_secs": 7.12
+}

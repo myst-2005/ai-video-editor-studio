@@ -1,0 +1,114 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "You ask a question, nobody says a thing.",
+ "words": [
+  {
+   "text": "You",
+   "start": 0.16,
+   "end": 0.26,
+   "type": "word",
+   "logprob": -1.4781842764932662e-05
+  },
+  {
+   "text": " ",
+   "start": 0.26,
+   "end": 0.36,
+   "type": "spacing",
+   "logprob": -8.189342770492658e-05
+  },
+  {
+   "text": "ask",
+   "start": 0.36,
+   "end": 0.56,
+   "type": "word",
+   "logprob": -8.189342770492658e-05
+  },
+  {
+   "text": " ",
+   "start": 0.56,
+   "end": 0.6,
+   "type": "spacing",
+   "logprob": -5.125986263010418e-06
+  },
+  {
+   "text": "a",
+   "start": 0.6,
+   "end": 0.66,
+   "type": "word",
+   "logprob": -5.125986263010418e-06
+  },
+  {
+   "text": " ",
+   "start": 0.66,
+   "end": 0.72,
+   "type": "spacing",
+   "logprob": -3.397406908334233e-05
+  },
+  {
+   "text": "question,",
+   "start": 0.72,
+   "end": 1.14,
+   "type": "word",
+   "logprob": -0.017924627809811175
+  },
+  {
+   "text": " ",
+   "start": 1.14,
+   "end": 1.14,
+   "type": "spacing",
+   "logprob": -0.0004704084130935371
+  },
+  {
+   "text": "nobody",
+   "start": 1.94,
+   "end": 2.3,
+   "type": "word",
+   "logprob": -0.0004704084130935371
+  },
+  {
+   "text": " ",
+   "start": 2.3,
+   "end": 2.38,
+   "type": "spacing",
+   "logprob": -1.6927575416048057e-05
+  },
+  {
+   "text": "says",
+   "start": 2.38,
+   "end": 2.56,
+   "type": "word",
+   "logprob": -1.6927575416048057e-05
+  },
+  {
+   "text": " ",
+   "start": 2.56,
+   "end": 2.6,
+   "type": "spacing",
+   "logprob": -1.8715683836489916e-05
+  },
+  {
+   "text": "a",
+   "start": 2.6,
+   "end": 2.66,
+   "type": "word",
+   "logprob": -1.8715683836489916e-05
+  },
+  {
+   "text": " ",
+   "start": 2.66,
+   "end": 2.72,
+   "type": "spacing",
+   "logprob": -7.593343616463244e-05
+  },
+  {
+   "text": "thing.",
+   "start": 2.72,
+   "end": 2.92,
+   "type": "word",
+   "logprob": -7.289380179524112e-05
+  }
+ ],
+ "transcription_id": "wVgJ4Ai5V8vfJVlckOsP",
+ "audio_duration_secs": 2.96
+}

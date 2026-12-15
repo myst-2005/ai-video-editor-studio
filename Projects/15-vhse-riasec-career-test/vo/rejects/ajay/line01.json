@@ -1,0 +1,142 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "Cursor Plus Two കഴിഞ്ഞാൽ ഇനി എന്ത്? ഓരോ student ചോദിക്കുന്ന ചോദ്യം.",
+ "words": [
+  {
+   "text": "Cursor",
+   "start": 0.1,
+   "end": 0.44,
+   "type": "word",
+   "logprob": -0.1699896603822708
+  },
+  {
+   "text": " ",
+   "start": 0.44,
+   "end": 0.5,
+   "type": "spacing",
+   "logprob": -0.14859774708747864
+  },
+  {
+   "text": "Plus",
+   "start": 0.5,
+   "end": 0.68,
+   "type": "word",
+   "logprob": -0.14859774708747864
+  },
+  {
+   "text": " ",
+   "start": 0.68,
+   "end": 0.74,
+   "type": "spacing",
+   "logprob": -0.7233574390411377
+  },
+  {
+   "text": "Two",
+   "start": 0.74,
+   "end": 0.84,
+   "type": "word",
+   "logprob": -0.7233574390411377
+  },
+  {
+   "text": " ",
+   "start": 0.84,
+   "end": 0.88,
+   "type": "spacing",
+   "logprob": -0.0015643513761460781
+  },
+  {
+   "text": "കഴിഞ്ഞാൽ",
+   "start": 0.88,
+   "end": 1.3,
+   "type": "word",
+   "logprob": -0.0016068389522843063
+  },
+  {
+   "text": " ",
+   "start": 1.3,
+   "end": 1.54,
+   "type": "spacing",
+   "logprob": -0.3149556815624237
+  },
+  {
+   "text": "ഇനി",
+   "start": 1.54,
+   "end": 1.72,
+   "type": "word",
+   "logprob": -0.3149556815624237
+  },
+  {
+   "text": " ",
+   "start": 1.72,
+   "end": 1.74,
+   "type": "spacing",
+   "logprob": -0.05665293708443642
+  },
+  {
+   "text": "എന്ത്?",
+   "start": 1.74,
+   "end": 1.98,
+   "type": "word",
+   "logprob": -0.025141431756007176
+  },
+  {
+   "text": " ",
+   "start": 1.98,
+   "end": 1.98,
+   "type": "spacing",
+   "logprob": -0.0068191904574632645
+  },
+  {
+   "text": "ഓരോ",
+   "start": 2.82,
+   "end": 3.06,
+   "type": "word",
+   "logprob": -0.0068191904574632645
+  },
+  {
+   "text": " ",
+   "start": 3.06,
+   "end": 3.14,
+   "type": "spacing",
+   "logprob": -0.7236345410346985
+  },
+  {
+   "text": "student",
+   "start": 3.14,
+   "end": 3.58,
+   "type": "word",
+   "logprob": -0.7236345410346985
+  },
+  {
+   "text": " ",
+   "start": 3.58,
+   "end": 3.64,
+   "type": "spacing",
+   "logprob": -0.11664274334907532
+  },
+  {
+   "text": "ചോദിക്കുന്ന",
+   "start": 3.64,
+   "end": 4.08,
+   "type": "word",
+   "logprob": -0.021853898699522357
+  },
+  {
+   "text": " ",
+   "start": 4.08,
+   "end": 4.14,
+   "type": "spacing",
+   "logprob": -0.00014029949670657516
+  },
+  {
+   "text": "ചോദ്യം.",
+   "start": 4.14,
+   "end": 4.5,
+   "type": "word",
+   "logprob": -0.002505065530255836
+  }
+ ],
+ "transcription_id": "hZyei0zxk1eGbytycPdj",
+ "audio_duration_secs": 4.8
+}

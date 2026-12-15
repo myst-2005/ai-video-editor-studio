@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait"><head><meta charset="UTF-8"><title>AI Illusion Reel</title>
+<script src="assets/vendor/gsap.min.js"></script><style>@font-face{font-family:"InterD";src:url(assets/fonts/inter-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:"InterD";src:url(assets/fonts/inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:"InterD";src:url(assets/fonts/inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:"ISerif";src:url(assets/fonts/instrument-serif-latin-400-italic.woff2);font-style:italic;font-weight:400}
+@font-face{font-family:"SSerif";src:url(assets/fonts/source-serif-4-latin-600-italic.woff2);font-style:italic;font-weight:600}
+html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:transparent}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"InterD",sans-serif;color:#121214}
+.clip{position:absolute;inset:0}
+.title1{position:absolute;top:150px;width:100%;text-align:center;font-weight:700;font-size:72px;letter-spacing:-0.025em;color:#121214}
+.tbox{position:absolute;top:252px;left:50%;margin-left:-330px;width:660px;height:140px;background:#0082FD;border-radius:6px;display:flex;align-items:center;justify-content:center;transform-origin:50% 50%}
+.tbox span{font-family:"SSerif";font-style:italic;font-weight:600;font-size:96px;color:#fff;letter-spacing:-0.01em}
+.card{position:absolute;left:94px;width:892px;box-sizing:border-box;background:#fff;border:3px solid #2C6CC5;border-radius:24px;box-shadow:0 0 24px rgba(5,130,249,.30),0 24px 60px rgba(0,0,0,.10);padding:44px 52px}
+.ch-h{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:46px;letter-spacing:-0.02em;padding-bottom:18px;border-bottom:2px solid #EDEEF1;margin-bottom:22px}
+.muted{color:#8A8F98;font-weight:500;font-size:32px;letter-spacing:0}
+.chart{width:100%;height:400px;display:block}
+.grid line{stroke:#EDEEF1;stroke-width:2}
+.ln{fill:none;stroke-width:10;stroke-linecap:round;stroke-dasharray:1 1;stroke-dashoffset:1}
+.ln.main{stroke:#121214}.ln.ghost{stroke:#0582F9;stroke-width:8}
+.ax{font-size:22px;fill:#9AA0A6;font-family:"InterD";font-weight:500}
+.tag rect{fill:#0582F9}.tag text{fill:#fff;font-size:24px;font-weight:700;text-anchor:middle;font-family:"InterD"}
+.tag.dk rect{fill:#121214}.tag.red rect{fill:#C2410C}.tag.red text{font-size:30px}
+.row{display:flex;align-items:center;gap:26px;padding:22px 0;border-bottom:2px solid #F1F2F4}
+.ic{width:84px;height:84px;border-radius:20px;background:#EEF4FE;color:#0582F9;display:flex;align-items:center;justify-content:center;font-size:40px}
+.rt{flex:1;display:flex;flex-direction:column}.rt b{font-size:40px;letter-spacing:-0.02em}.rt span{font-size:28px;color:#8A8F98;font-weight:500}
+.pill{background:#0582F9;color:#fff;font-weight:800;font-size:24px;letter-spacing:.08em;padding:12px 18px;border-radius:999px}
+.footbar{position:absolute;left:36px;right:36px;bottom:36px;height:104px;background:#0E0F12;border-radius:20px;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:0 36px;font-size:36px}
+.footbar span{font-weight:500}.footbar b{font-size:46px;color:#7DB8FF}
+.bignum{font-weight:800;font-size:230px;letter-spacing:-0.04em;line-height:1;margin-top:70px;text-align:center}
+.bignum small{font-size:110px;color:#0582F9}
+.bar{height:44px;border-radius:22px;background:#EDEEF1;margin:60px 10px 0;overflow:hidden}
+.barf{height:100%;width:100%;background:#0582F9;transform-origin:0 50%;border-radius:22px}
+.months{display:flex;justify-content:space-between;margin:22px 14px 0;font-size:30px;font-weight:700;color:#9AA0A6}
+.note{text-align:center;margin-top:70px;font-size:34px;color:#5F6368;font-weight:500}
+.eyebrow{font-size:28px;letter-spacing:.32em;font-weight:700;color:#0582F9;margin-top:60px}
+.dtitle{font-family:"ISerif";font-style:italic;font-size:150px;line-height:1.0;margin-top:40px;letter-spacing:-0.01em}
+.rule{height:3px;background:#121214;width:120px;margin:60px 0 50px}
+.dtext{font-size:52px;line-height:1.35;font-weight:500;letter-spacing:-0.01em;margin:0}
+.hl{position:relative;display:inline}.hlbg{position:absolute;left:-6px;right:-6px;top:6px;bottom:0;background:#B3D4FC;transform-origin:0 50%;z-index:0;border-radius:6px}
+.hlt{position:relative;z-index:1;color:#0B3D91;font-weight:700}
+.cols{display:flex;height:100%;align-items:center}.col{flex:1;text-align:center}.vsep{width:2px;height:70%;background:#EDEEF1}
+.colh{font-size:46px;font-weight:700;letter-spacing:-0.02em}.mark{font-size:150px;font-weight:800;margin:30px 0}.mark.ok{color:#2E7D32}.mark.no{color:#C2410C}
+.colt{font-size:42px;font-weight:500;color:#3C4043;line-height:1.35}
+.sec{font-size:30px;letter-spacing:.2em;font-weight:800;color:#8A8F98;text-transform:uppercase;margin:16px 0 8px}
+.li{display:flex;align-items:center;gap:24px;font-size:50px;font-weight:700;letter-spacing:-0.02em;padding:14px 0}
+.dot{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;color:#fff}
+.dot.ok{background:#0582F9}.dot.hu{background:#121214;font-size:18px}
+.cap .capline{position:absolute;left:60px;right:60px;text-align:center;font-weight:700;font-size:100px;letter-spacing:-0.02em;line-height:120px;white-space:nowrap}
+.cap.dark .capline{color:#1A191A}
+.cap.light .capline{color:#EEF5FC;text-shadow:0 4px 24px rgba(0,0,0,.45)}
+.w{display:inline-block}
+.w.em{font-family:"ISerif";font-style:italic;font-weight:400;font-size:112px;color:#0582F9;letter-spacing:0}
+.cap.light .w.em{color:#5AAEFF;text-shadow:0 2px 6px rgba(0,0,0,.55),0 4px 24px rgba(0,0,0,.5)}
+.w.acc{color:#0582F9}.cap.light .w.acc{color:#4DA6FF}
+.ctak{position:absolute;top:1300px;width:100%;text-align:center;font-family:"ISerif";font-style:italic;font-size:96px;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.45)}
+.ctaw{position:absolute;top:1395px;width:100%;text-align:center;font-weight:800;font-size:132px;letter-spacing:-0.02em;color:#FEFA62;text-shadow:0 0 28px rgba(254,250,98,.45),0 4px 24px rgba(0,0,0,.35)}
+</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="55.633" data-width="1080" data-height="1920">
+<div id="hook" class="clip" data-start="0" data-duration="8.6333" data-track-index="2">
+ <div id="t1" class="title1">Your AI Productivity Boost</div>
+ <div id="tbox" class="tbox"><span id="tboxt">Is an Illusion</span></div>
+ <div id="chart1" class="card" style="top:450px;height:560px">
+  <div class="ch-h"><span>Team productivity</span><span class="muted">first 6 months</span></div>
+  <svg viewBox="0 0 780 400" class="chart"><g class="grid"><line x1="40" y1="350" x2="760" y2="350"/><line x1="40" y1="250" x2="760" y2="250"/><line x1="40" y1="150" x2="760" y2="150"/><line x1="40" y1="50" x2="760" y2="50"/></g>
+   <path id="c1real" d="M40 330 C160 300 220 240 300 200 S440 190 520 215 S680 270 760 300" pathLength="1" class="ln ghost"/>
+   <path id="c1line" d="M40 330 C160 300 220 200 300 140 S460 70 560 50" pathLength="1" class="ln main"/>
+   <text x="40" y="390" class="ax">Month 0</text><text x="380" y="390" class="ax">Month 3</text><text x="700" y="390" class="ax">Month 6</text>
+   <g id="lbl1" class="tag"><rect x="440" y="70" width="170" height="44" rx="22"/><text x="525" y="99">short term</text></g>
+   <g id="lbl2" class="tag dk"><rect x="600" y="230" width="140" height="44" rx="22"/><text x="670" y="259">reality</text></g>
+  </svg></div></div><div id="stack" class="clip" data-start="13.3333" data-duration="4.9" data-track-index="2"><div id="stackc" class="card" style="top:170px;height:840px"><div class="ch-h"><span>Company AI stack</span><span class="muted">per employee</span></div><div id="r0" class="row"><div class="ic">✦</div><div class="rt"><b>Chat assistant</b><span>Writing & answers</span></div><div class="pill">MAX PLAN</div></div><div id="r1" class="row"><div class="ic">◆</div><div class="rt"><b>Code assistant</b><span>Engineering</span></div><div class="pill">MAX PLAN</div></div><div id="r2" class="row"><div class="ic">▲</div><div class="rt"><b>Image generator</b><span>Design</span></div><div class="pill">MAX PLAN</div></div><div id="r3" class="row"><div class="ic">●</div><div class="rt"><b>Meeting notetaker</b><span>Every call</span></div><div class="pill">MAX PLAN</div></div><div id="sfoot" class="footbar"><span>Every employee</span><b>Unlimited AI</b></div></div></div><div id="rel" class="clip" data-start="18.2333" data-duration="5.433" data-track-index="2"><div id="relc" class="card" style="top:170px;height:840px">
+<div class="ch-h"><span>Reliance on AI</span><span id="mon" class="muted">Month 1</span></div>
+<div class="bignum"><span id="pct">20</span><small>%</small></div>
+<div class="bar"><div id="barf" class="barf"></div></div>
+<div class="months"><span id="m1">M1</span><span id="m2">M2</span><span id="m3">M3</span><span id="m4">M4</span><span id="m5">M5</span><span id="m6">M6</span></div>
+<div class="note">of daily work handed to AI tools</div></div></div><div id="crash" class="clip" data-start="25.5667" data-duration="3.267" data-track-index="2" data-layout-allow-overflow><div id="crashc" class="card" style="top:256px;height:1020px;overflow:visible">
+<div class="ch-h"><span>Team productivity</span><span class="muted">after 6 months</span></div>
+<svg viewBox="0 0 780 760" class="chart" style="overflow:visible;height:820px"><g class="grid"><line x1="40" y1="700" x2="760" y2="700"/><line x1="40" y1="500" x2="760" y2="500"/><line x1="40" y1="300" x2="760" y2="300"/><line x1="40" y1="100" x2="760" y2="100"/></g>
+<path id="c2" d="M40 520 C140 420 220 260 320 200 S440 190 500 300 S600 760 700 960" pathLength="1" class="ln main"/>
+<g id="otc" class="tag red"><rect x="430" y="120" width="250" height="52" rx="26"/><text x="555" y="155">off the chart</text></g></svg></div></div><div id="defn" class="clip" data-start="28.8333" data-duration="4.533" data-track-index="2"><div id="defc" class="card" style="top:256px;height:1020px">
+<div class="eyebrow">RESEARCH TERM</div><div id="dtitle" class="dtitle">Employee<br>de-skilling</div><div class="rule"></div>
+<p class="dtext">When people hand their tasks to AI, <span class="hl"><span id="hlbg" class="hlbg"></span><span class="hlt">the skills they stop using fade.</span></span></p></div></div><div id="sl" class="clip" data-start="33.3667" data-duration="4.9" data-track-index="2"><div id="slc" class="card" style="top:170px;height:840px">
+<div class="cols"><div id="col1" class="col"><div class="colh">Short term</div><div class="mark ok">✓</div><div class="colt">Feels faster</div></div>
+<div class="vsep"></div><div id="col2" class="col"><div class="colh">Long term</div><div class="mark no">✕</div><div class="colt">Skills fade<br>Output drops</div></div></div></div></div><div id="gr" class="clip" data-start="38.2667" data-duration="9.367" data-track-index="2"><div id="grc" class="card" style="top:170px;height:840px">
+<div class="ch-h"><span>AI guardrails</span><span class="muted">decide first</span></div>
+<div class="sec">Use AI for</div><div id="ga0" class="li"><span class="dot ok">✓</span>First drafts</div><div id="ga1" class="li"><span class="dot ok">✓</span>Summaries</div><div id="ga2" class="li"><span class="dot ok">✓</span>Repetitive tasks</div><div class="sec" style="margin-top:34px">Keep it human</div><div id="gb0" class="li"><span class="dot hu">●</span>Decisions</div><div id="gb1" class="li"><span class="dot hu">●</span>Strategy</div><div id="gb2" class="li"><span class="dot hu">●</span>Core skills</div></div></div><div id="cta" class="clip" data-start="52.15" data-duration="3.483" data-track-index="3"><div id="ctak" class="ctak">comment</div><div id="ctaw" class="ctaw">&ldquo;INSIGHT&rdquo;</div></div>
+<div id="cap0" class="clip cap dark" data-start="0.0" data-duration="0.611" data-track-index="9"><div class="capline" style="top:1040px"><span id="c0w0" class="w">When</span> <span id="c0w1" class="w">you</span> <span id="c0w2" class="w">use</span></div></div><div id="cap1" class="clip cap dark" data-start="0.611" data-duration="0.16" data-track-index="9"><div class="capline" style="top:1040px"><span id="c1w0" class="w">AI,</span></div></div><div id="cap2" class="clip cap dark" data-start="0.771" data-duration="0.721" data-track-index="9"><div class="capline" style="top:1040px"><span id="c2w0" class="w">you</span> <span id="c2w1" class="w">think</span> <span id="c2w2" class="w">your</span></div></div><div id="cap3" class="clip cap dark" data-start="1.492" data-duration="0.961" data-track-index="9"><div class="capline" style="top:1040px"><span id="c3w0" class="w">company&#x27;s</span> <span id="c3w1" class="w">productivity</span></div></div><div id="cap4" class="clip cap dark" data-start="2.453" data-duration="0.58" data-track-index="9"><div class="capline" style="top:1040px"><span id="c4w0" class="w">goes</span> <span id="c4w1" class="w">up.</span></div></div><div id="cap5" class="clip cap dark" data-start="3.033" data-duration="1.03" data-track-index="9"><div class="capline" style="top:1040px"><span id="c5w0" class="w">Even</span> <span id="c5w1" class="w">if</span> <span id="c5w2" class="w">it</span></div></div><div id="cap6" class="clip cap dark" data-start="4.063" data-duration="1.438" data-track-index="9"><div class="capline" style="top:1040px"><span id="c6w0" class="w">feels</span> <span id="c6w1" class="w">higher</span> <span id="c6w2" class="w">in</span></div></div><div id="cap7" class="clip cap dark" data-start="5.501" data-duration="1.363" data-track-index="9"><div class="capline" style="top:1040px"><span id="c7w0" class="w">the</span> <span id="c7w1" class="w">short</span> <span id="c7w2" class="w">term,</span></div></div><div id="cap8" class="clip cap dark" data-start="6.864" data-duration="1.769" data-track-index="9"><div class="capline" style="top:1040px"><span id="c8w0" class="w">that&#x27;s</span> <span id="c8w1" class="w">an</span> <span id="c8w2" class="w em">illusion.</span></div></div><div id="cap9" class="clip cap light" data-start="8.633" data-duration="1.426" data-track-index="9"><div class="capline" style="top:1265px"><span id="c9w0" class="w">I</span> <span id="c9w1" class="w">recently</span> <span id="c9w2" class="w">consulted</span></div></div><div id="cap10" class="clip cap light" data-start="10.059" data-duration="1.032" data-track-index="9"><div class="capline" style="top:1265px"><span id="c10w0" class="w">for</span> <span id="c10w1" class="w">a</span> <span id="c10w2" class="w">company.</span></div></div><div id="cap11" class="clip cap light" data-start="11.091" data-duration="0.91" data-track-index="9"><div class="capline" style="top:1265px"><span id="c11w0" class="w">Let</span> <span id="c11w1" class="w">me</span> <span id="c11w2" class="w">tell</span></div></div><div id="cap12" class="clip cap light" data-start="12.001" data-duration="1.332" data-track-index="9"><div class="capline" style="top:1265px"><span id="c12w0" class="w">you</span> <span id="c12w1" class="w">the</span> <span id="c12w2" class="w">problem.</span></div></div><div id="cap13" class="clip cap dark" data-start="13.333" data-duration="1.298" data-track-index="9"><div class="capline" style="top:1040px"><span id="c13w0" class="w">They</span> <span id="c13w1" class="w">gave</span> <span id="c13w2" class="w">every</span></div></div><div id="cap14" class="clip cap dark" data-start="14.631" data-duration="1.676" data-track-index="9"><div class="capline" style="top:1040px"><span id="c14w0" class="w">employee</span> <span id="c14w1" class="w">the</span> <span id="c14w2" class="w acc">maximum</span></div></div><div id="cap15" class="clip cap dark" data-start="16.307" data-duration="1.926" data-track-index="9"><div class="capline" style="top:1040px"><span id="c15w0" class="w">AI</span> <span id="c15w1" class="w">tool</span> <span id="c15w2" class="w">subscriptions.</span></div></div><div id="cap16" class="clip cap dark" data-start="18.233" data-duration="0.841" data-track-index="9"><div class="capline" style="top:1040px"><span id="c16w0" class="w">But</span> <span id="c16w1" class="w">after</span> <span id="c16w2" class="w">a</span></div></div><div id="cap17" class="clip cap dark" data-start="19.074" data-duration="0.755" data-track-index="9"><div class="capline" style="top:1040px"><span id="c17w0" class="w">few</span> <span id="c17w1" class="w">months,</span></div></div><div id="cap18" class="clip cap dark" data-start="19.829" data-duration="1.277" data-track-index="9"><div class="capline" style="top:1040px"><span id="c18w0" class="w">the</span> <span id="c18w1" class="w">employees</span> <span id="c18w2" class="w">were</span></div></div><div id="cap19" class="clip cap dark" data-start="21.106" data-duration="1.336" data-track-index="9"><div class="capline" style="top:1040px"><span id="c19w0" class="w">completely</span> <span id="c19w1" class="w em">dependent</span></div></div><div id="cap20" class="clip cap dark" data-start="22.442" data-duration="1.225" data-track-index="9"><div class="capline" style="top:1040px"><span id="c20w0" class="w">on</span> <span id="c20w1" class="w">these</span> <span id="c20w2" class="w">tools.</span></div></div><div id="cap21" class="clip cap light" data-start="23.667" data-duration="1.22" data-track-index="9"><div class="capline" style="top:1265px"><span id="c21w0" class="w">They</span> <span id="c21w1" class="w em">outsourced</span> <span id="c21w2" class="w">their</span></div></div><div id="cap22" class="clip cap light" data-start="24.887" data-duration="0.68" data-track-index="9"><div class="capline" style="top:1265px"><span id="c22w0" class="w">thinking.</span></div></div><div id="cap23" class="clip cap light" data-start="25.567" data-duration="0.886" data-track-index="9"><div class="capline" style="top:1338px"><span id="c23w0" class="w">And</span> <span id="c23w1" class="w">the</span> <span id="c23w2" class="w">company&#x27;s</span></div></div><div id="cap24" class="clip cap light" data-start="26.453" data-duration="1.146" data-track-index="9"><div class="capline" style="top:1338px"><span id="c24w0" class="w">productivity</span> <span id="c24w1" class="w">went</span> <span id="c24w2" class="w">way</span></div></div><div id="cap25" class="clip cap light" data-start="27.599" data-duration="0.275" data-track-index="9"><div class="capline" style="top:1338px"><span id="c25w0" class="w">down,</span></div></div><div id="cap26" class="clip cap light" data-start="27.874" data-duration="0.959" data-track-index="9"><div class="capline" style="top:1338px"><span id="c26w0" class="w">off</span> <span id="c26w1" class="w">the</span> <span id="c26w2" class="w">chart.</span></div></div><div id="cap27" class="clip cap light" data-start="28.833" data-duration="0.762" data-track-index="9"><div class="capline" style="top:1338px"><span id="c27w0" class="w">Look</span> <span id="c27w1" class="w">at</span> <span id="c27w2" class="w">the</span></div></div><div id="cap28" class="clip cap light" data-start="29.595" data-duration="0.529" data-track-index="9"><div class="capline" style="top:1338px"><span id="c28w0" class="w">research:</span></div></div><div id="cap29" class="clip cap light" data-start="30.124" data-duration="0.739" data-track-index="9"><div class="capline" style="top:1338px"><span id="c29w0" class="w">it&#x27;s</span> <span id="c29w1" class="w">a</span> <span id="c29w2" class="w">real</span></div></div><div id="cap30" class="clip cap light" data-start="30.863" data-duration="0.475" data-track-index="9"><div class="capline" style="top:1338px"><span id="c30w0" class="w">problem.</span></div></div><div id="cap31" class="clip cap light" data-start="31.338" data-duration="1.215" data-track-index="9"><div class="capline" style="top:1338px"><span id="c31w0" class="w">It&#x27;s</span> <span id="c31w1" class="w">called</span> <span id="c31w2" class="w">employee</span></div></div><div id="cap32" class="clip cap light" data-start="32.553" data-duration="0.814" data-track-index="9"><div class="capline" style="top:1338px"><span id="c32w0" class="w em">de-skilling.</span></div></div><div id="cap33" class="clip cap dark" data-start="33.367" data-duration="0.691" data-track-index="9"><div class="capline" style="top:1040px"><span id="c33w0" class="w">You</span> <span id="c33w1" class="w">won&#x27;t</span> <span id="c33w2" class="w">feel</span></div></div><div id="cap34" class="clip cap dark" data-start="34.058" data-duration="0.551" data-track-index="9"><div class="capline" style="top:1040px"><span id="c34w0" class="w">it</span> <span id="c34w1" class="w">in</span> <span id="c34w2" class="w">the</span></div></div><div id="cap35" class="clip cap dark" data-start="34.609" data-duration="0.551" data-track-index="9"><div class="capline" style="top:1040px"><span id="c35w0" class="w">short</span> <span id="c35w1" class="w">term,</span></div></div><div id="cap36" class="clip cap dark" data-start="35.16" data-duration="0.594" data-track-index="9"><div class="capline" style="top:1040px"><span id="c36w0" class="w">but</span> <span id="c36w1" class="w">in</span> <span id="c36w2" class="w">the</span></div></div><div id="cap37" class="clip cap dark" data-start="35.754" data-duration="0.891" data-track-index="9"><div class="capline" style="top:1040px"><span id="c37w0" class="w em">long term</span> <span id="c37w1" class="w">it</span> <span id="c37w2" class="w">hits</span></div></div><div id="cap38" class="clip cap dark" data-start="36.645" data-duration="0.806" data-track-index="9"><div class="capline" style="top:1040px"><span id="c38w0" class="w">your</span> <span id="c38w1" class="w">people</span> <span id="c38w2" class="w">and</span></div></div><div id="cap39" class="clip cap dark" data-start="37.451" data-duration="0.816" data-track-index="9"><div class="capline" style="top:1040px"><span id="c39w0" class="w">your</span> <span id="c39w1" class="w">company.</span></div></div><div id="cap40" class="clip cap dark" data-start="38.267" data-duration="2.621" data-track-index="9"><div class="capline" style="top:1040px"><span id="c40w0" class="w">So</span> <span id="c40w1" class="w">set</span> <span id="c40w2" class="w em">guardrails:</span></div></div><div id="cap41" class="clip cap dark" data-start="40.888" data-duration="1.768" data-track-index="9"><div class="capline" style="top:1040px"><span id="c41w0" class="w">decide</span> <span id="c41w1" class="w">when,</span></div></div><div id="cap42" class="clip cap dark" data-start="42.656" data-duration="2.146" data-track-index="9"><div class="capline" style="top:1040px"><span id="c42w0" class="w">and</span> <span id="c42w1" class="w">for</span> <span id="c42w2" class="w">which</span></div></div><div id="cap43" class="clip cap dark" data-start="44.802" data-duration="0.884" data-track-index="9"><div class="capline" style="top:1040px"><span id="c43w0" class="w">tasks,</span></div></div><div id="cap44" class="clip cap dark" data-start="45.686" data-duration="1.947" data-track-index="9"><div class="capline" style="top:1040px"><span id="c44w0" class="w">you</span> <span id="c44w1" class="w">use</span> <span id="c44w2" class="w">AI.</span></div></div><div id="cap45" class="clip cap light" data-start="47.633" data-duration="0.935" data-track-index="9"><div class="capline" style="top:1265px"><span id="c45w0" class="w">Before</span> <span id="c45w1" class="w">you</span> <span id="c45w2" class="w">adopt</span></div></div><div id="cap46" class="clip cap light" data-start="48.568" data-duration="0.193" data-track-index="9"><div class="capline" style="top:1265px"><span id="c46w0" class="w">AI,</span></div></div><div id="cap47" class="clip cap light" data-start="48.761" data-duration="1.061" data-track-index="9"><div class="capline" style="top:1265px"><span id="c47w0" class="w">really</span> <span id="c47w1" class="w">think</span> <span id="c47w2" class="w">about</span></div></div><div id="cap48" class="clip cap light" data-start="49.822" data-duration="0.964" data-track-index="9"><div class="capline" style="top:1265px"><span id="c48w0" class="w em">where</span> <span id="c48w1" class="w">you</span> <span id="c48w2" class="w">should</span></div></div><div id="cap49" class="clip cap light" data-start="50.786" data-duration="0.614" data-track-index="9"><div class="capline" style="top:1265px"><span id="c49w0" class="w">use</span> <span id="c49w1" class="w">it.</span></div></div><div id="cap50" class="clip cap light" data-start="51.4" data-duration="0.754" data-track-index="9"><div class="capline" style="top:1060px"><span id="c50w0" class="w">If</span> <span id="c50w1" class="w">you</span> <span id="c50w2" class="w">want</span></div></div><div id="cap51" class="clip cap light" data-start="52.154" data-duration="0.784" data-track-index="9"><div class="capline" style="top:1060px"><span id="c51w0" class="w">that</span> <span id="c51w1" class="w">insight,</span></div></div><div id="cap52" class="clip cap light" data-start="52.938" data-duration="0.731" data-track-index="9"><div class="capline" style="top:1060px"><span id="c52w0" class="w">I</span> <span id="c52w1" class="w">can</span> <span id="c52w2" class="w">help</span></div></div><div id="cap53" class="clip cap light" data-start="53.669" data-duration="0.964" data-track-index="9"><div class="capline" style="top:1060px"><span id="c53w0" class="w">you</span> <span id="c53w1" class="w">with</span> <span id="c53w2" class="w">it.</span></div></div>
+</div>
+<script>(function(){const tl=gsap.timeline({paused:true});
+tl.fromTo("#t1",{opacity:0,y:10,filter:"blur(10px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.2,ease:"expo.out"},0.05);
+tl.fromTo("#tbox",{scaleX:0},{scaleX:1,duration:0.2,ease:"expo.out"},0.25);
+tl.fromTo("#tboxt",{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:0.15},0.42);
+tl.fromTo("#chart1",{opacity:0,y:24},{opacity:1,y:0,duration:0.3,ease:"expo.out"},0.7);
+tl.fromTo("#c1line",{strokeDashoffset:1},{strokeDashoffset:0,duration:1.6,ease:"power2.inOut"},1.0);
+tl.fromTo("#lbl1",{opacity:0,y:8},{opacity:1,y:0,duration:0.2},2.4);
+tl.to("#c1line",{opacity:0.35,duration:0.15},7.696);
+tl.set("#c1line",{attr:{"stroke-dasharray":"0.018 0.014"}},7.696);
+tl.fromTo("#c1real",{strokeDashoffset:1,opacity:1},{strokeDashoffset:0,duration:0.8,ease:"power2.out"},6.4639999999999995);
+tl.fromTo("#lbl2",{opacity:0,y:8},{opacity:1,y:0,duration:0.2},7.063999999999999);
+tl.fromTo("#stackc",{opacity:0,y:24},{opacity:1,y:0,duration:0.3,ease:"expo.out"},13.3333);
+tl.fromTo("#r0",{opacity:0,y:10,filter:"blur(6px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.15},13.6833);
+tl.fromTo("#r1",{opacity:0,y:10,filter:"blur(6px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.15},13.9833);
+tl.fromTo("#r2",{opacity:0,y:10,filter:"blur(6px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.15},14.283299999999999);
+tl.fromTo("#r3",{opacity:0,y:10,filter:"blur(6px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.15},14.5833);
+tl.fromTo("#sfoot",{opacity:0},{opacity:1,duration:0.15},15.978000000000002);
+tl.fromTo("#relc",{opacity:0,y:24},{opacity:1,y:0,duration:0.3,ease:"expo.out"},18.2333);
+var pc={v:20}; tl.to(pc,{v:96,duration:3.27,ease:"power1.in",onUpdate:function(){document.getElementById("pct").textContent=Math.round(pc.v);}},18.5333);
+tl.fromTo("#barf",{scaleX:0.2},{scaleX:0.96,duration:3.27,ease:"power1.in"},18.5333);
+var mc={v:1}; tl.to(mc,{v:6,duration:3.27,ease:"none",onUpdate:function(){document.getElementById("mon").textContent="Month "+Math.round(mc.v);}},18.5333);
+tl.fromTo("#m1",{color:"#9AA0A6"},{color:"#0582F9",duration:0.1},18.53);
+tl.fromTo("#m2",{color:"#9AA0A6"},{color:"#0582F9",duration:0.1},19.19);
+tl.fromTo("#m3",{color:"#9AA0A6"},{color:"#0582F9",duration:0.1},19.84);
+tl.fromTo("#m4",{color:"#9AA0A6"},{color:"#0582F9",duration:0.1},20.5);
+tl.fromTo("#m5",{color:"#9AA0A6"},{color:"#0582F9",duration:0.1},21.15);
+tl.fromTo("#m6",{color:"#9AA0A6"},{color:"#0582F9",duration:0.1},21.8);
+tl.fromTo("#crashc",{opacity:0,y:24},{opacity:1,y:0,duration:0.3,ease:"expo.out"},25.5667);
+tl.fromTo("#c2",{strokeDashoffset:1,stroke:"#121214"},{strokeDashoffset:0,duration:2.0,ease:"power2.in"},25.8667);
+tl.to("#c2",{stroke:"#C2410C",duration:0.3},26.8667);
+tl.fromTo("#otc",{opacity:0,y:8},{opacity:1,y:0,duration:0.2},27.874);
+tl.fromTo("#defc",{opacity:0,y:24},{opacity:1,y:0,duration:0.3,ease:"expo.out"},28.8333);
+tl.fromTo("#dtitle",{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:0.25},29.183300000000003);
+tl.fromTo("#hlbg",{scaleX:0},{scaleX:1,duration:0.3,ease:"none"},33.003);
+tl.fromTo("#slc",{opacity:0,y:24},{opacity:1,y:0,duration:0.3,ease:"expo.out"},33.3667);
+tl.fromTo("#col1",{opacity:0,y:12},{opacity:1,y:0,duration:0.2},33.8667);
+tl.fromTo("#col2",{opacity:0,y:12},{opacity:1,y:0,duration:0.2},35.754);
+tl.fromTo("#grc",{opacity:0,y:24},{opacity:1,y:0,duration:0.3,ease:"expo.out"},39.172999999999995);
+tl.fromTo("#ga0",{opacity:0,x:-12},{opacity:1,x:0,duration:0.15},40.57);
+tl.fromTo("#ga1",{opacity:0,x:-12},{opacity:1,x:0,duration:0.15},41.17);
+tl.fromTo("#ga2",{opacity:0,x:-12},{opacity:1,x:0,duration:0.15},41.77);
+tl.fromTo("#gb0",{opacity:0,x:-12},{opacity:1,x:0,duration:0.15},42.97);
+tl.fromTo("#gb1",{opacity:0,x:-12},{opacity:1,x:0,duration:0.15},43.57);
+tl.fromTo("#gb2",{opacity:0,x:-12},{opacity:1,x:0,duration:0.15},44.17);
+tl.fromTo("#ctak",{opacity:0,filter:"blur(10px)"},{opacity:0.9,filter:"blur(0px)",duration:0.15},52.15);
+tl.fromTo("#ctaw",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.15,ease:"expo.out"},52.3);
+tl.fromTo("#c0w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},0.0);
+tl.fromTo("#c0w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},0.21);
+tl.fromTo("#c0w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},0.411);
+tl.fromTo("#c1w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},0.611);
+tl.fromTo("#c2w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},0.771);
+tl.fromTo("#c2w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},0.971);
+tl.fromTo("#c2w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},1.251);
+tl.fromTo("#c3w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},1.492);
+tl.fromTo("#c3w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},1.892);
+tl.fromTo("#c4w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},2.453);
+tl.fromTo("#c4w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},2.693);
+tl.fromTo("#c5w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},3.033);
+tl.fromTo("#c5w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},3.457);
+tl.fromTo("#c5w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},3.76);
+tl.fromTo("#c6w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},4.063);
+tl.fromTo("#c6w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},4.593);
+tl.fromTo("#c6w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},5.198);
+tl.fromTo("#c7w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},5.501);
+tl.fromTo("#c7w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},5.88);
+tl.fromTo("#c7w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},6.41);
+tl.fromTo("#c8w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},6.864);
+tl.fromTo("#c8w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},7.394);
+tl.fromTo("#c8w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},7.696);
+tl.fromTo("#c8w2",{scale:1},{scale:1.06,duration:0.12,ease:"power2.out",yoyo:true,repeat:1},7.715999999999999);
+tl.fromTo("#c9w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},8.633);
+tl.fromTo("#c9w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},8.785);
+tl.fromTo("#c9w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},9.392);
+tl.fromTo("#c10w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},10.059);
+tl.fromTo("#c10w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},10.363);
+tl.fromTo("#c10w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},10.545);
+tl.fromTo("#c11w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},11.091);
+tl.fromTo("#c11w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},11.394);
+tl.fromTo("#c11w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},11.637);
+tl.fromTo("#c12w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},12.001);
+tl.fromTo("#c12w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},12.304);
+tl.fromTo("#c12w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},12.607);
+tl.fromTo("#c13w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},13.333);
+tl.fromTo("#c13w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},13.722);
+tl.fromTo("#c13w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},14.142);
+tl.fromTo("#c14w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},14.631);
+tl.fromTo("#c14w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},15.329);
+tl.fromTo("#c14w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},15.678);
+tl.fromTo("#c15w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},16.307);
+tl.fromTo("#c15w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},16.586);
+tl.fromTo("#c15w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},17.006);
+tl.fromTo("#c16w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},18.233);
+tl.fromTo("#c16w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},18.494);
+tl.fromTo("#c16w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},18.9);
+tl.fromTo("#c17w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},19.074);
+tl.fromTo("#c17w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},19.364);
+tl.fromTo("#c18w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},19.829);
+tl.fromTo("#c18w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},20.119);
+tl.fromTo("#c18w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},20.758);
+tl.fromTo("#c19w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},21.106);
+tl.fromTo("#c19w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},21.803);
+tl.fromTo("#c19w1",{scale:1},{scale:1.06,duration:0.12,ease:"power2.out",yoyo:true,repeat:1},21.823);
+tl.fromTo("#c20w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},22.442);
+tl.fromTo("#c20w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},22.674);
+tl.fromTo("#c20w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},23.08);
+tl.fromTo("#c21w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},23.667);
+tl.fromTo("#c21w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},23.937);
+tl.fromTo("#c21w1",{scale:1},{scale:1.06,duration:0.12,ease:"power2.out",yoyo:true,repeat:1},23.957);
+tl.fromTo("#c21w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},24.537);
+tl.fromTo("#c22w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},24.887);
+tl.fromTo("#c23w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},25.567);
+tl.fromTo("#c23w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},25.766);
+tl.fromTo("#c23w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},25.995);
+tl.fromTo("#c24w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},26.453);
+tl.fromTo("#c24w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},27.095);
+tl.fromTo("#c24w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},27.37);
+tl.fromTo("#c25w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},27.599);
+tl.fromTo("#c26w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},27.874);
+tl.fromTo("#c26w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},28.103);
+tl.fromTo("#c26w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},28.332);
+tl.fromTo("#c27w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},28.833);
+tl.fromTo("#c27w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},29.12);
+tl.fromTo("#c27w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},29.331);
+tl.fromTo("#c28w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},29.595);
+tl.fromTo("#c29w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},30.124);
+tl.fromTo("#c29w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},30.388);
+tl.fromTo("#c29w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},30.546);
+tl.fromTo("#c30w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},30.863);
+tl.fromTo("#c31w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},31.338);
+tl.fromTo("#c31w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},31.602);
+tl.fromTo("#c31w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},32.025);
+tl.fromTo("#c32w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},32.553);
+tl.fromTo("#c32w0",{scale:1},{scale:1.06,duration:0.12,ease:"power2.out",yoyo:true,repeat:1},32.573);
+tl.fromTo("#c33w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},33.367);
+tl.fromTo("#c33w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},33.549);
+tl.fromTo("#c33w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},33.803);
+tl.fromTo("#c34w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},34.058);
+tl.fromTo("#c34w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},34.227);
+tl.fromTo("#c34w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},34.397);
+tl.fromTo("#c35w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},34.609);
+tl.fromTo("#c35w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},34.906);
+tl.fromTo("#c36w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},35.16);
+tl.fromTo("#c36w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},35.372);
+tl.fromTo("#c36w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},35.542);
+tl.fromTo("#c37w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},35.754);
+tl.fromTo("#c37w0",{scale:1},{scale:1.06,duration:0.12,ease:"power2.out",yoyo:true,repeat:1},35.774);
+tl.fromTo("#c37w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},36.221);
+tl.fromTo("#c37w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},36.39);
+tl.fromTo("#c38w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},36.645);
+tl.fromTo("#c38w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},36.899);
+tl.fromTo("#c38w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},37.238);
+tl.fromTo("#c39w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},37.451);
+tl.fromTo("#c39w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},37.705);
+tl.fromTo("#c40w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},38.267);
+tl.fromTo("#c40w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},38.742);
+tl.fromTo("#c40w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},39.373);
+tl.fromTo("#c40w2",{scale:1},{scale:1.06,duration:0.12,ease:"power2.out",yoyo:true,repeat:1},39.393);
+tl.fromTo("#c41w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},40.888);
+tl.fromTo("#c41w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},41.898);
+tl.fromTo("#c42w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},42.656);
+tl.fromTo("#c42w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},43.287);
+tl.fromTo("#c42w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},43.918);
+tl.fromTo("#c43w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},44.802);
+tl.fromTo("#c44w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},45.686);
+tl.fromTo("#c44w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},46.317);
+tl.fromTo("#c44w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},46.948);
+tl.fromTo("#c45w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},47.633);
+tl.fromTo("#c45w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},47.989);
+tl.fromTo("#c45w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},48.23);
+tl.fromTo("#c46w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},48.568);
+tl.fromTo("#c47w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},48.761);
+tl.fromTo("#c47w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},49.146);
+tl.fromTo("#c47w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},49.484);
+tl.fromTo("#c48w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},49.822);
+tl.fromTo("#c48w0",{scale:1},{scale:1.06,duration:0.12,ease:"power2.out",yoyo:true,repeat:1},49.842000000000006);
+tl.fromTo("#c48w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},50.159);
+tl.fromTo("#c48w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},50.4);
+tl.fromTo("#c49w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},50.786);
+tl.fromTo("#c49w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},51.027);
+tl.fromTo("#c50w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},51.4);
+tl.fromTo("#c50w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},51.579);
+tl.fromTo("#c50w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},51.84);
+tl.fromTo("#c51w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},52.154);
+tl.fromTo("#c51w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},52.467);
+tl.fromTo("#c52w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},52.938);
+tl.fromTo("#c52w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},53.095);
+tl.fromTo("#c52w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},53.356);
+tl.fromTo("#c53w0",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},53.669);
+tl.fromTo("#c53w1",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},53.931);
+tl.fromTo("#c53w2",{opacity:0,filter:"blur(12px)",y:8},{opacity:1,filter:"blur(0px)",y:0,duration:0.10,ease:"expo.out"},54.244);
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;})();</script></body></html>

@@ -1,0 +1,142 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "പതിനൊന്ന് പേർക്ക് ഒരേ തിട്ട് Topic fresh ആയിരിക്കുമ്പോൾ തന്നെ explain ചെയ്യാൻ.",
+ "words": [
+  {
+   "text": "പതിനൊന്ന്",
+   "start": 0.14,
+   "end": 0.68,
+   "type": "word",
+   "logprob": -0.2001240876658509
+  },
+  {
+   "text": " ",
+   "start": 0.68,
+   "end": 0.74,
+   "type": "spacing",
+   "logprob": -0.004474508576095104
+  },
+  {
+   "text": "പേർക്ക്",
+   "start": 0.74,
+   "end": 1.18,
+   "type": "word",
+   "logprob": -0.0056204266646610835
+  },
+  {
+   "text": " ",
+   "start": 1.18,
+   "end": 1.52,
+   "type": "spacing",
+   "logprob": -0.001980844885110855
+  },
+  {
+   "text": "ഒരേ",
+   "start": 1.52,
+   "end": 1.78,
+   "type": "word",
+   "logprob": -0.0021869543318947158
+  },
+  {
+   "text": " ",
+   "start": 1.78,
+   "end": 1.86,
+   "type": "spacing",
+   "logprob": -0.2782799005508423
+  },
+  {
+   "text": "തിട്ട്",
+   "start": 1.86,
+   "end": 2.16,
+   "type": "word",
+   "logprob": -0.09945071674883366
+  },
+  {
+   "text": " ",
+   "start": 2.16,
+   "end": 2.16,
+   "type": "spacing",
+   "logprob": -0.8996544480323792
+  },
+  {
+   "text": "Topic",
+   "start": 3.22,
+   "end": 3.56,
+   "type": "word",
+   "logprob": -0.8996544480323792
+  },
+  {
+   "text": " ",
+   "start": 3.56,
+   "end": 3.62,
+   "type": "spacing",
+   "logprob": -0.1837659627199173
+  },
+  {
+   "text": "fresh",
+   "start": 3.62,
+   "end": 3.9,
+   "type": "word",
+   "logprob": -0.1837659627199173
+  },
+  {
+   "text": " ",
+   "start": 3.9,
+   "end": 3.98,
+   "type": "spacing",
+   "logprob": -0.011321703903377056
+  },
+  {
+   "text": "ആയിരിക്കുമ്പോൾ",
+   "start": 3.98,
+   "end": 4.46,
+   "type": "word",
+   "logprob": -0.03178253284256373
+  },
+  {
+   "text": " ",
+   "start": 4.46,
+   "end": 4.52,
+   "type": "spacing",
+   "logprob": -0.029569074511528015
+  },
+  {
+   "text": "തന്നെ",
+   "start": 4.52,
+   "end": 4.78,
+   "type": "word",
+   "logprob": -0.029569074511528015
+  },
+  {
+   "text": " ",
+   "start": 4.78,
+   "end": 4.92,
+   "type": "spacing",
+   "logprob": -0.029710032045841217
+  },
+  {
+   "text": "explain",
+   "start": 4.92,
+   "end": 5.3,
+   "type": "word",
+   "logprob": -0.029710032045841217
+  },
+  {
+   "text": " ",
+   "start": 5.3,
+   "end": 5.36,
+   "type": "spacing",
+   "logprob": -0.403782457113266
+  },
+  {
+   "text": "ചെയ്യാൻ.",
+   "start": 5.36,
+   "end": 5.58,
+   "type": "word",
+   "logprob": -0.3303447840735316
+  }
+ ],
+ "transcription_id": "KbNENoCIhsQYv5LWahYR",
+ "audio_duration_secs": 5.6
+}

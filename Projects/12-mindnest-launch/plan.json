@@ -1,0 +1,48 @@
+{
+  "name": "MindNest_TheBrief_9x16",
+  "format": "9:16",
+  "brand": {"name": "MindNest"},
+  "theme": {"accent": "#688430", "dark": "#10140B", "light": "#FDF6E7", "ink": "#1B2213", "paper": "#F3EEDF"},
+  "music": {"synth": true, "bpm": 104},
+  "vo": {"post": 0.22, "hold": 1.4},
+  "scenes": [
+    {"type": "text", "bg": "dark", "mode": "type", "vo": "The client: Tribeless.",
+     "say": "The client... Tribeless.", "text": "The client:|[Tribeless.]", "size": "l"},
+    {"type": "text", "bg": "dark", "mode": "type", "vo": "The country: Ghana.",
+     "say": "The country... Ghana.", "text": "The country:|[Ghana.]", "size": "l"},
+    {"type": "tags", "bg": "dark", "vo": "The brief: one app for very different kinds of pain.",
+     "say": "The brief... one app, for very different kinds of pain.",
+     "text": "The brief: one app for|very different kinds of [pain.]",
+     "items": ["Trauma", "Postpartum", "Academic pressure", "Farm work", "Displacement", "Reintegration"],
+     "stagger": 0.22, "fontSize": 52, "dur": 3.6},
+    {"type": "text", "bg": "glow", "vo": "Our answer:", "say": "Our answer:", "text": "Our [answer:]", "dur": 1.1},
+    {"type": "logo", "vo": "MindNest.", "say": "Mind Nest.", "join": true, "dur": 2.4},
+
+    {"type": "cards", "bg": "light", "layout": "grid", "cols": 3,
+     "vo": "Six journeys, one app.", "say": "Six journeys. One app.",
+     "text": "Six journeys, [one app.]",
+     "items": [
+       {"src": "assets/screens/home1.png", "label": "Trauma", "at": 0.05},
+       {"src": "assets/screens/home2.png", "label": "Pregnancy", "at": 0.3},
+       {"src": "assets/screens/home3.png", "label": "Students", "at": 0.55},
+       {"src": "assets/screens/home6.png", "label": "Farming", "at": 0.8},
+       {"src": "assets/screens/home4.png", "label": "Reintegration", "at": 1.05},
+       {"src": "assets/screens/home5.png", "label": "General", "at": 1.3}
+     ], "dur": 3.4},
+
+    {"type": "phone", "bg": "light", "src": "assets/screens/book.png", "cam": "rise", "status": false,
+     "vo": "Verified therapists,", "dur": 1.8},
+    {"type": "phone", "bg": "dark", "src": "assets/screens/video.png", "cam": "closeup", "to": [0.0, 0.0, 1.0, 0.62], "fill": 0.85, "status": false,
+     "vo": "by chat, voice or video.", "say": "by chat, voice, or video.", "join": true, "dur": 2.2},
+    {"type": "phone", "bg": "accent", "src": "assets/screens/wellness.png", "cam": "hero", "status": false,
+     "vo": "Self-help for the quiet days.", "dur": 2.2},
+    {"type": "phone", "bg": "light", "src": "assets/screens/community.png", "cam": "hero", "flip": true, "status": false,
+     "vo": "Community for the hard ones.", "dur": 2.2},
+
+    {"type": "text", "bg": "glow", "vo": "Designed and built by", "text": "Designed and built by", "dur": 1.2},
+    {"type": "logo", "brand": {"name": "MYST International", "mark": "assets/myst_mark.png"},
+     "vo": "MYST International.", "say": "Mist International.", "join": true, "dur": 2.4},
+    {"type": "text", "bg": "dark", "vo": "What's your brief?", "text": "What's your [brief?]",
+     "sub": "myst.international", "size": "l", "dur": 2.4}
+  ]
+}

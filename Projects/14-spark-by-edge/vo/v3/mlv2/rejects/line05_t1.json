@@ -1,0 +1,86 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "[ശ്വാസം വിടരുന്നു] അറിയാതെ ഞങ്ങൾ അടുത്ത ടോപ്പിക്കിലേക്ക് പോകുന്നു.",
+ "words": [
+  {
+   "text": "[ശ്വാസം വിടരുന്നു]",
+   "start": 0.08,
+   "end": 0.58,
+   "type": "audio_event",
+   "logprob": -0.3866973030746319
+  },
+  {
+   "text": " ",
+   "start": 0.58,
+   "end": 0.66,
+   "type": "spacing",
+   "logprob": -0.001873882138170302
+  },
+  {
+   "text": "അറിയാതെ",
+   "start": 0.66,
+   "end": 1.1,
+   "type": "word",
+   "logprob": -0.0019571983055876835
+  },
+  {
+   "text": " ",
+   "start": 1.1,
+   "end": 1.38,
+   "type": "spacing",
+   "logprob": -0.35494154691696167
+  },
+  {
+   "text": "ഞങ്ങൾ",
+   "start": 1.4,
+   "end": 1.64,
+   "type": "word",
+   "logprob": -0.35494154691696167
+  },
+  {
+   "text": " ",
+   "start": 1.64,
+   "end": 1.66,
+   "type": "spacing",
+   "logprob": -0.0007630059262737632
+  },
+  {
+   "text": "അടുത്ത",
+   "start": 1.68,
+   "end": 1.94,
+   "type": "word",
+   "logprob": -0.0007630059262737632
+  },
+  {
+   "text": " ",
+   "start": 1.94,
+   "end": 2.02,
+   "type": "spacing",
+   "logprob": -0.6250966191291809
+  },
+  {
+   "text": "ടോപ്പിക്കിലേക്ക്",
+   "start": 2.02,
+   "end": 2.62,
+   "type": "word",
+   "logprob": -0.051698939365451224
+  },
+  {
+   "text": " ",
+   "start": 2.62,
+   "end": 2.7,
+   "type": "spacing",
+   "logprob": -0.07932844012975693
+  },
+  {
+   "text": "പോകുന്നു.",
+   "start": 2.7,
+   "end": 3.04,
+   "type": "word",
+   "logprob": -0.027962872409261763
+  }
+ ],
+ "transcription_id": "h0oX3CpW31ceViUS9vNh",
+ "audio_duration_secs": 3.12
+}

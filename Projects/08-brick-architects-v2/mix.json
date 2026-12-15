@@ -1,0 +1,373 @@
+{
+ "film": 66.0,
+ "vo": "assets/audio/vo_full.wav",
+ "vo_offset": 0,
+ "music": {
+  "file": "assets/music/bed_calm.mp3",
+  "under_db": 19,
+  "env": [
+   [
+    0,
+    4
+   ],
+   [
+    3.3,
+    4
+   ],
+   [
+    3.9,
+    0
+   ],
+   [
+    28.83,
+    0
+   ],
+   [
+    33.27,
+    7
+   ],
+   [
+    37.77,
+    2
+   ],
+   [
+    63.37,
+    2
+   ],
+   [
+    63.769999999999996,
+    8
+   ],
+   [
+    66.0,
+    8
+   ]
+  ]
+ },
+ "cues": [
+  {
+   "file": "assets/sfx/el_pencil.wav",
+   "t": 0.0,
+   "peak": -24,
+   "trim": [
+    0,
+    0.95
+   ],
+   "fade_out": 0.3
+  },
+  {
+   "file": "assets/sfx/el_whoosh_soft.wav",
+   "t": 0.8,
+   "peak": -21
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 1.1,
+   "peak": -21
+  },
+  {
+   "file": "assets/sfx/el_whoosh_soft.wav",
+   "t": 1.75,
+   "peak": -21
+  },
+  {
+   "file": "assets/sfx/el_vr_on.wav",
+   "t": 1.9,
+   "peak": -24
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 2.05,
+   "peak": -21
+  },
+  {
+   "file": "assets/sfx/el_whoosh_soft.wav",
+   "t": 2.95,
+   "peak": -24
+  },
+  {
+   "file": "assets/sfx/el_pop.wav",
+   "t": 3.33,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/el_pop.wav",
+   "t": 5.84,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/el_scratch.wav",
+   "t": 8.02,
+   "peak": -17
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 9.05,
+   "peak": -21
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 10.37,
+   "peak": -21
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 11.41,
+   "peak": -21
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 12.81,
+   "peak": -28
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 12.94,
+   "peak": -28
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 13.07,
+   "peak": -28
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 13.2,
+   "peak": -28
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 13.33,
+   "peak": -28
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 13.46,
+   "peak": -28
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 13.59,
+   "peak": -28
+  },
+  {
+   "file": "assets/sfx/el_whoosh_soft.wav",
+   "t": 14.34,
+   "peak": -24
+  },
+  {
+   "file": "assets/sfx/glass.mp3",
+   "t": 19.71,
+   "peak": -25,
+   "trim": [
+    0,
+    1.6
+   ],
+   "fade_out": 0.6
+  },
+  {
+   "file": "assets/sfx/paper.mp3",
+   "t": 21.94,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/el_typing.wav",
+   "t": 22.32,
+   "peak": -23
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 22.96,
+   "peak": -19
+  },
+  {
+   "file": "assets/sfx/el_pencil.wav",
+   "t": 23.65,
+   "peak": -21,
+   "fade_out": 0.5
+  },
+  {
+   "file": "assets/sfx/paper.mp3",
+   "t": 25.0,
+   "peak": -23
+  },
+  {
+   "file": "assets/sfx/paper.mp3",
+   "t": 26.86,
+   "peak": -23
+  },
+  {
+   "file": "assets/sfx/el_pop.wav",
+   "t": 28.63,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/el_whoosh_soft.wav",
+   "t": 29.84,
+   "peak": -25
+  },
+  {
+   "file": "assets/sfx/riser_impact.mp3",
+   "t": 30.396,
+   "peak": -14
+  },
+  {
+   "file": "assets/sfx/el_vr_on.wav",
+   "t": 32.94,
+   "peak": -19
+  },
+  {
+   "file": "assets/sfx/el_pop.wav",
+   "t": 34.64,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/el_whoosh_soft.wav",
+   "t": 35.88,
+   "peak": -24
+  },
+  {
+   "file": "assets/sfx/el_brick.wav",
+   "t": 39.13,
+   "peak": -13
+  },
+  {
+   "file": "assets/sfx/el_pop.wav",
+   "t": 40.86,
+   "peak": -24
+  },
+  {
+   "file": "assets/sfx/el_pop.wav",
+   "t": 41.38,
+   "peak": -24
+  },
+  {
+   "file": "assets/sfx/el_pop.wav",
+   "t": 41.62,
+   "peak": -24
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 44.68,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/el_pages.wav",
+   "t": 45.5,
+   "peak": -20
+  },
+  {
+   "file": "assets/sfx/glass.mp3",
+   "t": 48.84,
+   "peak": -25,
+   "trim": [
+    0,
+    1.6
+   ],
+   "fade_out": 0.6
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 50.87,
+   "peak": -20
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 51.33,
+   "peak": -20
+  },
+  {
+   "file": "assets/sfx/el_chime.wav",
+   "t": 51.669,
+   "peak": -21
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 51.71,
+   "peak": -20
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 53.34,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 53.76,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 54.22,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/el_pop.wav",
+   "t": 55.78,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 57.74,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 57.83,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 57.92,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 58.01,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 58.1,
+   "peak": -22
+  },
+  {
+   "file": "assets/sfx/el_brick.wav",
+   "t": 58.32,
+   "peak": -19
+  },
+  {
+   "file": "assets/sfx/el_pop.wav",
+   "t": 58.79,
+   "peak": -24
+  },
+  {
+   "file": "assets/sfx/el_pop.wav",
+   "t": 59.53,
+   "peak": -24
+  },
+  {
+   "file": "assets/sfx/el_chime.wav",
+   "t": 60.64,
+   "peak": -25
+  },
+  {
+   "file": "assets/sfx/el_whoosh_soft.wav",
+   "t": 61.2,
+   "peak": -25
+  },
+  {
+   "file": "assets/sfx/glass.mp3",
+   "t": 63.37,
+   "peak": -23,
+   "trim": [
+    0,
+    1.8
+   ],
+   "fade_out": 0.8
+  }
+ ],
+ "out": "assets/audio/soundtrack.wav",
+ "lufs": -14,
+ "tp": -1.0
+}

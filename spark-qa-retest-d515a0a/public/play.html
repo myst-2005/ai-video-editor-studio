@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Join an activity — Spark by Edge</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#fff8e8">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" href="/brand/spark.svg?v=3" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;600;700&family=Anek+Malayalam:wght@400;600;700&family=Noto+Sans+Malayalam&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=multi-prompt">
+</head>
+<body class="student-ui">
+  <div class="space" id="space"><div class="horizon"></div></div>
+  <div class="conn" id="conn" role="status">Reconnecting…</div>
+  <div class="phone" id="app">
+    <header class="row spread">
+      <a class="lockup sm" href="/" aria-label="Spark by Edge, home"><span class="product" aria-label="Spark">S<span class="spark-dot">.</span>P<span class="spark-dot">.</span>A<span class="spark-dot">.</span>R<span class="spark-dot">.</span>K<span class="spark-dot">.</span></span><span class="brand-attribution"><span class="by">by</span><span class="edge-mark"><img src="/brand/edge-wordmark.png" width="699" height="305" alt=""></span></span></a>
+      <div class="row" style="gap:8px"><span class="pill hidden" id="meScore" aria-live="polite"></span><details class="settings-menu">
+    <summary class="btn">Settings</summary>
+    <div class="card settings-panel">
+      <button class="btn" id="sfxBtn" type="button">Turn off sound effects</button>
+      <button class="btn calm-toggle" id="calmBtn" type="button">Turn on calm mode</button>
+    </div>
+  </details></div>
+    </header>
+
+    <!-- JOIN -->
+    <form id="sJoin" class="status-big"><div class="card feature stack" style="width:100%">
+      <h2>Join your class</h2>
+      <div><label class="lbl" for="pin">Game PIN</label><input class="input pin-input" id="pin" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="PIN" autocomplete="off" required></div>
+      <div><label class="lbl" for="name">Name or nickname</label><input class="input" id="name" maxlength="20" placeholder="How the class will see you" autocomplete="nickname" required style="font-size:19px;text-align:center"></div>
+      <div class="error" id="joinErr" role="alert"></div>
+      <button class="btn primary big block">Join game <span aria-hidden="true">→</span></button>
+      <p class="account-policy">Use the name or nickname your teacher asks for. Your name and score may appear in class results. Word-cloud responses may be shared with the class. Keep personal details out of your response. <a href="/privacy">Privacy Notice</a> · <a href="/terms">Terms and Conditions</a></p>
+    </div></form>
+
+    <!-- WAITING -->
+    <div id="sWait" class="status-big hidden" aria-live="polite"><div>
+      <h2 id="waitTitle">You're in!</h2>
+      <p class="muted" id="waitMsg" style="margin-top:8px">Look for your name on the teacher's screen. The game starts soon.</p>
+    </div></div>
+
+    <!-- GET READY -->
+    <div id="sReady" class="status-big hidden"><div>
+      <div class="eyebrow" id="readyNum"></div>
+      <div class="countdown" id="readyCount" aria-live="assertive">3</div>
+      <p class="muted">The question opens when the countdown ends.</p>
+    </div></div>
+
+    <!-- QUESTION -->
+    <div id="sQuestion" class="hidden" style="display:flex;flex-direction:column;gap:12px;flex:1">
+      <div class="row spread"><span class="pill" id="qNum"></span><span class="pill" id="qTimerBadge" role="timer"><b id="qTime"></b>s</span></div>
+      <div class="progress" id="qProgress" aria-hidden="true"><i id="qBar"></i></div>
+      <div id="studentAnnouncement" class="sr-only" role="status"></div>
+      <h2 tabindex="-1" id="qText" style="font-size:22px;text-wrap:balance"></h2>
+      <form id="cloudForm" class="stack hidden">
+        <label class="lbl" for="cloudWord">One word or short phrase</label>
+        <input class="input" id="cloudWord" maxlength="40" required autocomplete="off">
+        <button class="btn primary">Send to word cloud</button>
+      </form>
+      <p id="answerStatus" class="muted small" role="status"></p>
+      <div class="answers" id="answers" role="group" aria-label="Answers"></div>
+    </div>
+
+    <!-- ANSWERED -->
+    <div id="sLocked" class="status-big hidden" aria-live="polite"><div class="stack" style="width:100%">
+      <h2>✓ Answer sent</h2>
+      <div id="lockedPick"></div>
+      <p class="muted">Waiting for the reveal.</p>
+    </div></div>
+
+    <!-- RESULT -->
+    <div id="sResult" class="status-big hidden" aria-live="polite"><div class="stack" style="width:100%">
+      <div class="result-badge" id="rBadge" aria-hidden="true"></div>
+      <h1 id="rHead"></h1>
+      <div><span class="pill" style="font-size:18px" id="rPoints"></span></div>
+      <p id="rStreak" style="font-weight:800;color:var(--gold)"></p>
+      <div id="rPick"></div>
+      <p class="muted" id="rCorrect"></p>
+      <div class="card" style="padding:16px"><div class="eyebrow">Your score</div><div class="score-big iris" id="rScore">0</div><div id="rRank" style="font-weight:700"></div></div>
+    </div></div>
+
+    <section id="sCloud" class="card hidden">
+      <h1 id="studentCloudTitle" tabindex="-1">Class word cloud</h1>
+      <div class="word-cloud" id="studentCloud"></div>
+      <p class="muted">Wait for your teacher to continue.</p>
+    </section>
+
+    <section id="sCloudDone" class="card hidden">
+      <h1 id="studentCloudDoneTitle" tabindex="-1">Word cloud complete</h1>
+      <a class="btn primary" href="/">Return to Spark home</a>
+    </section>
+
+    <!-- FINAL -->
+    <div id="sFinal" class="status-big hidden"><div class="stack" style="width:100%">
+      <div class="result-badge" id="fBadge" aria-hidden="true"></div>
+      <h1 id="fRank"></h1>
+      <p class="muted" id="fScore"></p>
+      <div class="board" id="fPodium"></div>
+      <a class="btn primary block" href="/">Return to Spark home</a>
+    </div></div>
+
+    <div class="reaction-picker hidden" id="emojis">
+      <div class="reaction-feedback" id="reactionFeedback" role="status" aria-atomic="true"></div>
+      <div class="emoji-bar" role="group" aria-label="Send a reaction to the teacher’s screen">
+      <button data-reaction="👏">Send applause</button><button data-reaction="🔥">Send fire reaction</button><button data-reaction="😂">Send laughter</button><button data-reaction="😮">Send surprise</button><button data-reaction="🤯">Send mind-blown reaction</button><button data-reaction="💯">Send 100 reaction</button>
+      </div>
+    </div>
+    <footer class="edge-foot" style="padding:4px 0 0;font-size:10px">Spark by Edge</footer>
+  </div>
+  <script src="/vendor/socket.io.min.js"></script>
+  <script src="/config.js"></script>
+  <script src="/net.js"></script>
+  <script src="/sound.js"></script>
+  <script src="/confetti.js"></script>
+  <script src="/word-cloud.js"></script>
+  <script src="/play.js?v=brand"></script>
+</body>
+</html>

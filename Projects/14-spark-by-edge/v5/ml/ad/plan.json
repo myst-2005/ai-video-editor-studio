@@ -1,0 +1,96 @@
+{
+ "name": "spark-ad-v5-ml",
+ "format": "9:16",
+ "style": "app-ad",
+ "look": "clean",
+ "brand": {
+  "name": "S.P.A.R.K."
+ },
+ "theme": {
+  "accent": "#A1E6CD",
+  "dark": "#102426",
+  "light": "#EBF0EC",
+  "ink": "#102426",
+  "paper": "#EBF0EC",
+  "font": "Instrument Serif",
+  "track": "-0.01em",
+  "weight": 400,
+  "pillRadius": "0.3em"
+ },
+ "music": false,
+ "mix": {
+  "sfx": 0.6
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "A quick|*live quiz.*",
+   "weight": 400,
+   "dur": 1.05
+  },
+  {
+   "type": "phone",
+   "bg": "accent",
+   "src": "assets/app.mp4",
+   "in": 0.2,
+   "speed": 1.273,
+   "cam": "rise",
+   "dur": 2.2,
+   "status": "dark"
+  },
+  {
+   "type": "phone",
+   "bg": "dark",
+   "src": "assets/app.mp4",
+   "in": 3.3,
+   "speed": 1.772,
+   "cam": "hero",
+   "dur": 2.314,
+   "flip": true,
+   "status": "dark"
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "No account|*needed.*",
+   "weight": 400,
+   "dur": 1.653
+  },
+  {
+   "type": "phone",
+   "bg": "light",
+   "src": "assets/app.mp4",
+   "in": 8.3,
+   "speed": 1.12,
+   "cam": "hero",
+   "dur": 3.573,
+   "status": "dark"
+  },
+  {
+   "type": "text",
+   "bg": "accent",
+   "text": "Every answer.|*Live.*",
+   "weight": 400,
+   "dur": 1.0,
+   "color": "#102426"
+  },
+  {
+   "type": "phone",
+   "bg": "dark",
+   "src": "assets/app.mp4",
+   "in": 12.2,
+   "speed": 0.812,
+   "cam": "flyover",
+   "dur": 2.711,
+   "status": "dark"
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "Explain it|*while it's fresh.*",
+   "weight": 400,
+   "dur": 2.348
+  }
+ ]
+}

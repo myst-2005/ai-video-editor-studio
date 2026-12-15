@@ -1,0 +1,26 @@
+{"step":"cloud editor","data":{"summary":"One prompt · no timer","cards":1,"addVisible":false,"upVisible":true,"removeVisible":false,"focus":{"id":"quizTitle","tag":"INPUT"}}}
+{"step":"reopened via editor","data":"Cloud prompt one"}
+{"step":"cloud API and persistence","data":{"putStatus":200,"put":["Cloud prompt one"],"post":["Cloud prompt one"],"get":["Cloud prompt one"],"file":["Cloud prompt one"]}}
+{"step":"reopen after three-prompt PUT","data":1}
+{"step":"joins and invite","data":{"pin":"541225","host":"spark.myst.international","invite":"Join our live quiz \"QA standalone\": https://spark.myst.international/play?pin=541225\r\nOr go to https://spark.myst.international and enter PIN 541225","qrPayload":"https://spark.myst.international/play?pin=541225","joined":"2","mobile":{"viewport":320,"document":320},"mobileStyles":[["QA-B","rgb(32, 28, 49)","rgb(246, 237, 217)","14px"],["You're in, QA-B!","rgb(32, 28, 49)","rgba(0, 0, 0, 0)","22px"],["2 players in the room. You can go back to Meet. Sp","rgb(86, 80, 100)","rgba(0, 0, 0, 0)","16px"],["Send applause","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"],["Send fire reaction","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"],["Send laughter","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"],["Send surprise","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"],["Send mind-blown reaction","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"],["Send 100 reaction","rgb(32, 28, 49)","rgb(246, 237, 217)","15px"]]}}
+{"step":"cloud ready","data":"3"}
+{"step":"whitespace response","data":{"feedback":"Enter a word or short phrase up to 40 characters.","hostCount":"0"}}
+{"step":"before teacher reveal","data":{"count":"2","wordOnSharedQuestion":false,"a":"Added to the word cloud.","b":"Added to the word cloud.","bFocus":{"id":"","tag":"BODY"}}}
+{"step":"teacher refresh in cloud question","data":{"count":"2","label":"Question 1 of 1"}}
+{"step":"student refresh after cloud answer","data":{"locked":"✓ Answer sent\n\nWaiting for the reveal.","pick":""}}
+{"step":"cloud reveal","data":{"t":"Question 1 of 1 · 2/2 answered\nShow leaderboard\nSpace\nCloud prompt one\n<b>QA literal</b> 1\nOrchid 1","b":"Class word cloud\n<b>QA literal</b> 1\nOrchid 1\n\nWait for your teacher to continue.","bMarkupCount":0,"bFocus":{"id":"","tag":"BODY"},"role":null,"live":null,"accessibility":[{"role":"heading","name":"Class word cloud"},{"role":"StaticText","name":"Class word cloud"},{"role":"generic","name":"<b>QA literal</b>, 1 response"},{"role":"generic","name":"Orchid, 1 response"},{"role":"InlineTextBox","name":"Class word cloud"},{"role":"StaticText","name":"<b>QA literal</b> "},{"role":"StaticText","name":"Orchid "},{"role":"InlineTextBox","name":"Orchid "}],"mobile":{"viewport":320,"document":320}}}
+{"step":"cloud leaderboard","data":"1\nQA-A\n0\n2\nQA-B\n0"}
+{"step":"cloud final","data":{"student":"#2\nYou finished #2!\n\n0 points — great playing!\n\n1\nQA-A\n0\n2\nQA-B\n0\nReturn to Spark home","teacher":"QA-B\n0 pts\n2\nQA-A\n0 pts\n1"}}
+{"step":"legacy mixed edit","data":{"mode":"cloud","modeVisible":true,"rounds":2}}
+{"step":"QR decoded join","data":{"qrJoin":"https://spark.myst.international/play?pin=497941","confirmation":"You're in, QA-B!"}}
+{"step":"legacy cloud isolation","data":{"i":1,"teacher":"alpha 2","student":"alpha 2"}}
+{"step":"legacy cloud isolation","data":{"i":2,"teacher":"Beta 1\nGamma 1","student":"Beta 1\nGamma 1"}}
+{"step":"legacy cloud isolation","data":{"i":3,"teacher":"Delta 1\nEpsilon 1","student":"Delta 1\nEpsilon 1"}}
+{"step":"legacy timed sample","data":{"type":"timed","count":5,"timer":"20","question":"What does 'AI' stand for?"}}
+{"step":"speed wrong retry","data":{"a":"Not quite. Pick another answer.","timer":false,"teacherTimer":false,"focus":{"id":"","tag":"BUTTON"}}}
+{"step":"speed competing answers","data":{"actionDispatchMs":36,"frames":[{"index":2,"choice":0,"at":1796678111608},{"index":1,"choice":0,"at":1796678111608}],"points":["+1000 points","+0 points"],"a":"First correct answer!","b":"Round closed","aRank":"1 of 1 correct so far","bRank":"0 of 1 correct so far"}}
+{"step":"speed leaderboard","data":"1\nQA-A\n1000\n2\nQA-B\n0"}
+{"step":"timed ready","data":"3"}
+{"step":"late join during timed question","data":{"timer":"10","focus":{"id":"","tag":"BUTTON"},"mobile":{"viewport":320,"document":320},"styles":[["QA-B","rgb(32, 28, 49)","rgb(246, 237, 217)","14px"],["Question 1 of 2","rgb(251, 248, 237)","rgb(42, 51, 82)","14px"],["10\ns","rgb(251, 248, 237)","rgb(42, 51, 82)","14px"],["QA Timed 1?","rgb(251, 248, 237)","rgba(0, 0, 0, 0)","22px"],["Choose an answer to submit it.","rgb(204, 212, 239)","rgba(0, 0, 0, 0)","14px"],["A\nCorrect","rgb(32, 28, 49)","rgb(134, 171, 255)","19px"],["B\nIncorrect","rgb(32, 28, 49)","rgb(103, 220, 170)","19px"]],"outline":{"outlineColor":"rgb(32, 28, 49)","outlineWidth":"3px","adjacent":"rgb(22, 26, 48)","focusVisible":false}}}
+{"step":"student reconnect unanswered","data":{"q":"QA Timed 1?","t":"9"}}
+{"step":"timed response confirmed","data":"✓ Answer sent\nA\nCorrect\n\nWaiting for the reveal."}

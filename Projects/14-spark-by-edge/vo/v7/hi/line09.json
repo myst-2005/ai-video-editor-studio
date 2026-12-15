@@ -1,0 +1,226 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "Students का engagement बढ़ेगा, interaction बेहतर होगा, वो ज्यादा सीखेंगे और आपका channel भी grow करेगा।",
+ "words": [
+  {
+   "text": "Students",
+   "start": 0.06,
+   "end": 0.44,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.44,
+   "end": 0.5,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "का",
+   "start": 0.5,
+   "end": 0.66,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.66,
+   "end": 0.72,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "engagement",
+   "start": 0.72,
+   "end": 1.26,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.26,
+   "end": 1.3,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "बढ़ेगा,",
+   "start": 1.3,
+   "end": 1.66,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 1.66,
+   "end": 2.02,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "interaction",
+   "start": 2.02,
+   "end": 2.6,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.6,
+   "end": 2.66,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "बेहतर",
+   "start": 2.66,
+   "end": 2.96,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.96,
+   "end": 3.0,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "होगा,",
+   "start": 3.0,
+   "end": 3.24,
+   "type": "word",
+   "logprob": -0.05
+  },
+  {
+   "text": " ",
+   "start": 3.24,
+   "end": 3.66,
+   "type": "spacing",
+   "logprob": -0.28
+  },
+  {
+   "text": "वो",
+   "start": 3.66,
+   "end": 3.78,
+   "type": "word",
+   "logprob": -0.28
+  },
+  {
+   "text": " ",
+   "start": 3.78,
+   "end": 3.92,
+   "type": "spacing",
+   "logprob": -0.62
+  },
+  {
+   "text": "ज्यादा",
+   "start": 3.92,
+   "end": 4.22,
+   "type": "word",
+   "logprob": -0.62
+  },
+  {
+   "text": " ",
+   "start": 4.22,
+   "end": 4.3,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "सीखेंगे",
+   "start": 4.32,
+   "end": 4.8,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 4.8,
+   "end": 5.24,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "और",
+   "start": 5.24,
+   "end": 5.4,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 5.4,
+   "end": 5.46,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "आपका",
+   "start": 5.46,
+   "end": 5.76,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 5.76,
+   "end": 5.8,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "channel",
+   "start": 5.8,
+   "end": 6.1,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 6.1,
+   "end": 6.14,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "भी",
+   "start": 6.14,
+   "end": 6.26,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 6.26,
+   "end": 6.38,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "grow",
+   "start": 6.38,
+   "end": 6.56,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 6.56,
+   "end": 6.64,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "करेगा।",
+   "start": 6.64,
+   "end": 7.02,
+   "type": "word",
+   "logprob": 0.0
+  }
+ ],
+ "transcription_id": "bjBf0eRkiLwXIINw3Ejp",
+ "audio_duration_secs": 7.04
+}

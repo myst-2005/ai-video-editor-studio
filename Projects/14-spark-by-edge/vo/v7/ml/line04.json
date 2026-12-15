@@ -1,0 +1,58 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ഒരു Word Cloud തുടങ്ങാം.",
+ "words": [
+  {
+   "text": "ഒരു",
+   "start": 0.16,
+   "end": 0.32,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.32,
+   "end": 0.38,
+   "type": "spacing",
+   "logprob": -0.19
+  },
+  {
+   "text": "Word",
+   "start": 0.38,
+   "end": 0.68,
+   "type": "word",
+   "logprob": -0.19
+  },
+  {
+   "text": " ",
+   "start": 0.68,
+   "end": 0.74,
+   "type": "spacing",
+   "logprob": -0.76
+  },
+  {
+   "text": "Cloud",
+   "start": 0.76,
+   "end": 1.08,
+   "type": "word",
+   "logprob": -0.76
+  },
+  {
+   "text": " ",
+   "start": 1.08,
+   "end": 1.16,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "തുടങ്ങാം.",
+   "start": 1.16,
+   "end": 1.48,
+   "type": "word",
+   "logprob": -0.05
+  }
+ ],
+ "transcription_id": "P3iDNwnShPVwVW5YnQ1A",
+ "audio_duration_secs": 2.0
+}

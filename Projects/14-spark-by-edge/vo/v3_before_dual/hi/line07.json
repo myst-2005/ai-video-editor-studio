@@ -1,0 +1,156 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "हर student अपने phone से join करेगा। कोई account नहीं चाहिए।",
+ "words": [
+  {
+   "text": "हर",
+   "start": 0.08,
+   "end": 0.22,
+   "type": "word",
+   "logprob": -0.003800314385443926
+  },
+  {
+   "text": " ",
+   "start": 0.22,
+   "end": 0.32,
+   "type": "spacing",
+   "logprob": -0.0003636414185166359
+  },
+  {
+   "text": "student",
+   "start": 0.32,
+   "end": 0.74,
+   "type": "word",
+   "logprob": -0.0003636414185166359
+  },
+  {
+   "text": " ",
+   "start": 0.74,
+   "end": 0.86,
+   "type": "spacing",
+   "logprob": -0.00029130507027730346
+  },
+  {
+   "text": "अपने",
+   "start": 0.86,
+   "end": 1.06,
+   "type": "word",
+   "logprob": -0.00029130507027730346
+  },
+  {
+   "text": " ",
+   "start": 1.06,
+   "end": 1.16,
+   "type": "spacing",
+   "logprob": -0.000219321038457565
+  },
+  {
+   "text": "phone",
+   "start": 1.16,
+   "end": 1.4,
+   "type": "word",
+   "logprob": -0.000219321038457565
+  },
+  {
+   "text": " ",
+   "start": 1.4,
+   "end": 1.46,
+   "type": "spacing",
+   "logprob": -2.455681169521995e-05
+  },
+  {
+   "text": "से",
+   "start": 1.46,
+   "end": 1.56,
+   "type": "word",
+   "logprob": -2.455681169521995e-05
+  },
+  {
+   "text": " ",
+   "start": 1.56,
+   "end": 1.62,
+   "type": "spacing",
+   "logprob": -0.00015198028995655477
+  },
+  {
+   "text": "join",
+   "start": 1.62,
+   "end": 1.8,
+   "type": "word",
+   "logprob": -0.00015198028995655477
+  },
+  {
+   "text": " ",
+   "start": 1.8,
+   "end": 1.86,
+   "type": "spacing",
+   "logprob": -0.0001081169830285944
+  },
+  {
+   "text": "करेगा।",
+   "start": 1.86,
+   "end": 2.74,
+   "type": "word",
+   "logprob": -0.0004660565767456622
+  },
+  {
+   "text": " ",
+   "start": 2.74,
+   "end": 2.78,
+   "type": "spacing",
+   "logprob": -0.00014304091746453196
+  },
+  {
+   "text": "कोई",
+   "start": 2.8,
+   "end": 2.96,
+   "type": "word",
+   "logprob": -0.00014304091746453196
+  },
+  {
+   "text": " ",
+   "start": 2.96,
+   "end": 3.02,
+   "type": "spacing",
+   "logprob": -3.9219088648678735e-05
+  },
+  {
+   "text": "account",
+   "start": 3.02,
+   "end": 3.32,
+   "type": "word",
+   "logprob": -3.9219088648678735e-05
+  },
+  {
+   "text": " ",
+   "start": 3.32,
+   "end": 3.36,
+   "type": "spacing",
+   "logprob": -2.610649426060263e-05
+  },
+  {
+   "text": "नहीं",
+   "start": 3.36,
+   "end": 3.54,
+   "type": "word",
+   "logprob": -2.610649426060263e-05
+  },
+  {
+   "text": " ",
+   "start": 3.54,
+   "end": 3.6,
+   "type": "spacing",
+   "logprob": -8.785339014139026e-05
+  },
+  {
+   "text": "चाहिए।",
+   "start": 3.6,
+   "end": 3.9,
+   "type": "word",
+   "logprob": -0.00024313682176095122
+  }
+ ],
+ "transcription_id": "UNFgOomZUBlMUguvIJ4Q",
+ "audio_duration_secs": 3.92
+}

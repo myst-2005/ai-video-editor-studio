@@ -1,0 +1,58 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ഇതിനാണ് Spark by H.",
+ "words": [
+  {
+   "text": "ഇതിനാണ്",
+   "start": 0.14,
+   "end": 0.58,
+   "type": "word",
+   "logprob": -0.0024174084870277773
+  },
+  {
+   "text": " ",
+   "start": 0.58,
+   "end": 0.7,
+   "type": "spacing",
+   "logprob": -0.04740235581994057
+  },
+  {
+   "text": "Spark",
+   "start": 0.7,
+   "end": 1.14,
+   "type": "word",
+   "logprob": -0.04740235581994057
+  },
+  {
+   "text": " ",
+   "start": 1.14,
+   "end": 1.22,
+   "type": "spacing",
+   "logprob": -0.052628546953201294
+  },
+  {
+   "text": "by",
+   "start": 1.22,
+   "end": 1.38,
+   "type": "word",
+   "logprob": -0.052628546953201294
+  },
+  {
+   "text": " ",
+   "start": 1.38,
+   "end": 1.48,
+   "type": "spacing",
+   "logprob": -0.8221176862716675
+  },
+  {
+   "text": "H.",
+   "start": 1.48,
+   "end": 1.68,
+   "type": "word",
+   "logprob": -0.5438121855258942
+  }
+ ],
+ "transcription_id": "lP9hQofNMceUXFos4eoX",
+ "audio_duration_secs": 1.76
+}

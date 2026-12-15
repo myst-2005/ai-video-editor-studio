@@ -1,0 +1,114 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "Big news, teachers. Spark is now on Claude.",
+ "words": [
+  {
+   "text": "Big",
+   "start": 0.12,
+   "end": 0.34,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.34,
+   "end": 0.4,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "news,",
+   "start": 0.4,
+   "end": 0.68,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.68,
+   "end": 0.76,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "teachers.",
+   "start": 0.76,
+   "end": 1.22,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.22,
+   "end": 1.72,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Spark",
+   "start": 1.78,
+   "end": 2.12,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.12,
+   "end": 2.16,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "is",
+   "start": 2.16,
+   "end": 2.3,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.3,
+   "end": 2.36,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "now",
+   "start": 2.36,
+   "end": 2.54,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.54,
+   "end": 2.62,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "on",
+   "start": 2.62,
+   "end": 2.84,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.84,
+   "end": 2.84,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Claude.",
+   "start": 3.46,
+   "end": 4.04,
+   "type": "word",
+   "logprob": 0.0
+  }
+ ],
+ "transcription_id": "K7bVslrGfUjy19d9bexx",
+ "audio_duration_secs": 4.08
+}

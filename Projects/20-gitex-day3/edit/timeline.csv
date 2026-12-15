@@ -1,0 +1,75 @@
+n,section,clip,src,src_in,src_out,rec_in,rec_out,dur,audio,flip,portrait,caption,picture
+1,Trailer,0909,footage_30fps/IMG_0909.mp4,0.0,1.933,0.0,1.933,1.933,sync,False,False,"""Okay, this is so crazy!""",du LED light floor
+2,Trailer,0914,footage_30fps/IMG_0914.mp4,2.1,5.1,1.933,4.933,3.0,sync,False,False,"""It's in ice and water.""",Rugged phone in a tank of ice
+3,Trailer,0908,footage_30fps/IMG_0908.mp4,0.0,1.4,4.933,6.333,1.4,music,False,False,-,Speed test on screen: 5049 Mbps
+4,Trailer,0900,footage_30fps/IMG_0900.mp4,17.6,19.2,6.333,7.933,1.6,music,False,False,-,Hologram man in a glass tube
+5,Trailer,0891,footage_30fps/IMG_0891.mp4,10.6,12.6,7.933,9.933,2.0,sync,True,False,"""We just took the ticket.""",Joby boarding pass in hand
+6,Trailer,0916,footage_30fps/IMG_0916.mp4,0.0,0.933,9.933,10.867,0.933,sync,False,False,"""This is a projector.""",Phone with a built-in projector
+7,Trailer,0898,footage_30fps/IMG_0898.mp4,31.1,36.1,10.867,15.867,5.0,sync,True,False,"""Data-driven governance at its peak.""",Selfie in the hall
+8,Trailer,0907,footage_30fps/IMG_0907.mp4,0.0,2.1,15.867,17.967,2.1,sync,True,False,"""Guys, this could be a very, very wild take.""",Selfie
+9,Trailer,P0941,photos/IMG_0941.jpg,0.0,3.5,17.967,21.467,3.5,music hit,False,False,TITLE: GITEX GLOBAL 2026 · DAY 3 · The final day,"Photo 0941: Dubai Exhibition Centre sign at sunset, slow push-in"
+10,The final day,0892,footage_30fps/IMG_0892.mp4,0.0,5.6,21.467,27.067,5.6,sync,True,False,"""Hello guys, welcome back to the final day of GITEX. Today we came to North Hall to cover the main thing.""",Selfie walking in. Lower third 'DAY 3 · THE FINAL DAY'
+11,The final day,0892,footage_30fps/IMG_0892.mp4,8.133,13.0,27.067,31.933,4.867,sync,True,False,"""We didn't cover North Hall yesterday, because it's very, very big.""","Selfie, GITEX sign behind"
+12,#1 Air taxi,0889,footage_30fps/IMG_0889.mp4,0.4,4.6,31.933,36.133,4.2,music,False,False,Lower third: Joby · Electric air taxi,"Joby air taxi, people scanning tickets. Tag 'COOL THING #1'"
+13,#1 Air taxi,0891,footage_30fps/IMG_0891.mp4,0.0,1.4,36.133,37.533,1.4,sync,True,False,"""So guys, we're at the air taxi.""",Selfie outside the hall
+14,#1 Air taxi,0891,footage_30fps/IMG_0891.mp4,3.1,8.7,37.533,43.133,5.6,sync,True,False,"""We get to try it in VR, which is not a big deal."" ⚠️",Selfie
+15,#1 Air taxi,0891,footage_30fps/IMG_0891.mp4,9.1,17.7,43.133,51.733,8.6,sync,True,False,"""We just took the ticket, and it's ready. If you look, you can see the name and everything.""",Holds the boarding pass up to the lens
+16,#1 Air taxi,0890,footage_30fps/IMG_0890.mp4,2.4,4.967,51.733,54.3,2.567,music,False,False,-,"Air taxi wide, door open"
+17,#2 See-through screens,0893,footage_30fps/IMG_0893.mp4,0.0,1.9,54.3,56.2,1.9,sync,False,False,"""This is the special thing about this display. Look at the background.""",Screen with the room visible through it. Tag 'COOL THING #2'
+18,#2 See-through screens,0894,footage_30fps/IMG_0894.mp4,1.867,7.0,56.2,61.333,5.133,sync,False,False,"""Guys, it's a screen you can see right through. Transparent."" ⚠️",Hand behind the glass
+19,#2 See-through screens,0895,footage_30fps/IMG_0895.mp4,0.0,1.4,61.333,62.733,1.4,sync,False,False,"""This is a transparent monitor.""",Swiping app mockups
+20,#2 See-through screens,0895,footage_30fps/IMG_0895.mp4,4.2,10.1,62.733,68.633,5.9,sync,False,False,"""You can see the background, and at the same time it's a touch screen.""",Tap on the glass
+21,#2 See-through screens,0900,footage_30fps/IMG_0900.mp4,0.0,3.4,68.633,72.033,3.4,music,False,False,-,Hologram man in a glass tube (your 'not perfect' comment left out)
+22,AI everywhere in Dubai,0896,footage_30fps/IMG_0896.mp4,0.0,5.733,72.033,77.767,5.733,sync,False,False,"""So guys, literally, from the finance sector to health...""",Rotated 90°: booth kiosks 'Every Transaction Matched'
+23,AI everywhere in Dubai,0896,footage_30fps/IMG_0896.mp4,14.8,17.9,77.767,80.867,3.1,sync,False,False,"""they bring AI into everything.""",-
+24,AI everywhere in Dubai,0896,footage_30fps/IMG_0896.mp4,18.0,22.7,80.867,85.567,4.7,sync,False,False,"""That's one of the really good things about Dubai.""",-
+25,AI everywhere in Dubai,0897,footage_30fps/IMG_0897.mp4,4.0,7.6,85.567,89.167,3.6,nat,False,False,-,Walk past the astronaut suit and Dubai screens
+26,AI everywhere in Dubai,0898,footage_30fps/IMG_0898.mp4,0.0,9.4,89.167,98.567,9.4,sync,True,False,"""The reason Dubai can do things like this is because they're data-driven.""",Selfie in the hall
+27,AI everywhere in Dubai,0898,footage_30fps/IMG_0898.mp4,10.3,12.2,98.567,100.467,1.9,sync,True,False,"""Dubai is basically data-driven.""",-
+28,AI everywhere in Dubai,0898,footage_30fps/IMG_0898.mp4,16.3,22.8,100.467,106.967,6.5,sync,True,False,"""They have really good data governance, and the data is all connected.""",B-roll on top: 7X logistics dashboard photo
+29,AI everywhere in Dubai,0898,footage_30fps/IMG_0898.mp4,22.9,29.2,106.967,113.267,6.3,sync,True,False,"""So they can easily move whatever platform they build, because they have the data.""",B-roll on top: tow-dispatch dashboard
+30,AI everywhere in Dubai,0898,footage_30fps/IMG_0898.mp4,31.1,36.1,113.267,118.267,5.0,sync,True,False,"""That's one of the cool things about Dubai: data-driven governance at its peak.""",Back to you. Stamp 'DATA-DRIVEN'
+31,Built with AI,0901,footage_30fps/IMG_0901.mp4,0.0,9.4,118.267,127.667,9.4,sync,False,False,"""Guys, this is a UAE auction, and the interesting thing: I think it's completely AI-generated."" ⚠️","Touch table, 'Proud of UAE' marketplace"
+32,Built with AI,0901,footage_30fps/IMG_0901.mp4,15.0,19.1,127.667,131.767,4.1,sync,False,False,"""So I think the UAE has started vibe coding.""",Hand on the dispatch map
+33,Built with AI,0905,footage_30fps/IMG_0905.mp4,0.0,1.933,131.767,133.7,1.933,sync,True,False,"""Even now, lots of people tell me most companies still haven't accepted vibe coding.""","Selfie, Airbus booth behind"
+34,Built with AI,0905,footage_30fps/IMG_0905.mp4,3.733,7.1,133.7,137.067,3.367,sync,True,False,"""Here in Dubai, it's gone full stack. You can tell when you see the UI."" ⚠️",-
+35,Built with AI,0905,footage_30fps/IMG_0905.mp4,9.733,16.2,137.067,143.533,6.467,sync,True,False,"""It looks like they didn't hand-build the UI. It's made without standard code."" ⚠️",B-roll on top: 'AI Field Agent' table
+36,Built with AI,0905,footage_30fps/IMG_0905.mp4,20.867,22.8,143.533,145.467,1.933,sync,True,False,"""So yeah, start using AI, guys.""",Back to you
+37,Built with AI,0912,footage_30fps/IMG_0912.mp4,0.5,3.6,145.467,148.567,3.1,nat,False,False,-,Rotated 180°: compliance dashboard 'Traffic & logistics'
+38,My wild take,0907,footage_30fps/IMG_0907.mp4,0.0,2.1,148.567,150.667,2.1,sync,True,False,"""Guys, this could be a very, very wild take.""","Selfie, hand on cheek. Chip 'MY TAKE'"
+39,My wild take,0907,footage_30fps/IMG_0907.mp4,2.3,14.8,150.667,163.167,12.5,sync,True,False,"""But the way Dubai is using AI, there's a high chance they're using API models for everything."" ⚠️",Selfie
+40,My wild take,0907,footage_30fps/IMG_0907.mp4,21.8,29.8,163.167,171.167,8.0,sync,True,False,"""If AI prices go up, it could affect Dubai's infrastructure.""",-
+41,My wild take,0907,footage_30fps/IMG_0907.mp4,35.5,41.933,171.167,177.6,6.433,sync,True,False,"""It's a possibility. God forbid, nothing like that happens, because they're using AI so much.""",-
+42,My wild take,0907,footage_30fps/IMG_0907.mp4,42.7,49.1,177.6,184.0,6.4,sync,True,False,"""Unless they move to their own models, I think it's a big risk for them, at least.""",-
+43,#3 Rugged tech,0914,footage_30fps/IMG_0914.mp4,0.0,5.1,184.0,189.1,5.1,sync,False,False,"""Guys, there's a phone here. It's in ice and water.""",Phone in the tank. Tag 'COOL THING #3'
+44,#3 Rugged tech,0914,footage_30fps/IMG_0914.mp4,6.5,8.5,189.1,191.1,2.0,sync,False,False,"""It's been in the water for 100 minutes.""",Timer on the phone screen
+45,#3 Rugged tech,0915,footage_30fps/IMG_0915.mp4,2.0,6.8,191.1,195.9,4.8,sync,False,False,"""This one's in ice, and this one's in rocks."" ⚠️","Ice, then stones. Lower third 'Ulefone rugged phones'"
+46,#3 Rugged tech,0916,footage_30fps/IMG_0916.mp4,0.0,0.933,195.9,196.833,0.933,sync,False,False,"""This is a projector.""",Projector ON/OFF toggle on the phone
+47,#3 Rugged tech,0917,footage_30fps/IMG_0917.mp4,0.9,5.2,196.833,201.133,4.3,sync,False,False,"""I don't know if you can see it, but this is the projector.""",Projection on the white board
+48,#3 Rugged tech,0918,footage_30fps/IMG_0918.mp4,4.3,5.6,201.133,202.433,1.3,sync,False,False,"""It's very tough.""","You tap the phone, projection behind"
+49,#3 Rugged tech,0920,footage_30fps/IMG_0920.mp4,10.4,13.2,202.433,205.233,2.8,sync,False,False,"""Multi-display.""",Rugged laptop. Lower third 'Durabook rugged laptops'
+50,#3 Rugged tech,0920,footage_30fps/IMG_0920.mp4,19.4,21.8,205.233,207.633,2.4,sync,False,False,"""Super duper.""",Hand on the keyboard
+51,#4 du speed test,0908,footage_30fps/IMG_0908.mp4,0.0,2.2,207.633,209.833,2.2,music,False,False,"Stamp: 5,049 Mbps ↓ (as shown on screen)",Speed test 'GO' on the du stand. Tag 'COOL THING #4'
+52,#4 du speed test,0909,footage_30fps/IMG_0909.mp4,0.0,1.933,209.833,211.767,1.933,sync,False,False,"""Okay, this is so crazy!""",LED light floor
+53,#4 du speed test,0909,footage_30fps/IMG_0909.mp4,2.0,6.8,211.767,216.567,4.8,music,False,False,-,"LED floor, building model"
+54,Main stage,0923,footage_30fps/IMG_0923.mp4,0.6,6.9,216.567,222.867,6.3,stage sound,False,False,"Speaker: ""It's a very grey area. Very, very grey area. But I always urge people...""",Talk 'The Global Reset 2027'. Lower third with the talk title
+55,Main stage,P0922,photos/IMG_0922.jpg,0.0,2.0,222.867,224.867,2.0,music,False,False,-,Photo 0922: the same talk
+56,Talk to your future,0928,footage_30fps/IMG_0928.mp4,0.5,6.5,224.867,230.867,6.0,sync,True,False,"""You can open your eyes. You can touch the snow."" ⚠️",Rotated 90° + flip: you looking up in the cloud room
+57,Talk to your future,0934,footage_30fps/IMG_0934.mp4,0.2,5.6,230.867,236.267,5.4,sync,True,False,"""We got a nice cookie. It was actually very crazy.""",Selfie walking out
+58,Talk to your future,0934,footage_30fps/IMG_0934.mp4,6.4,11.933,236.267,241.8,5.533,sync,True,False,"""There was a lot of sound and light therapy inside.""",-
+59,Talk to your future,0934,footage_30fps/IMG_0934.mp4,11.933,17.067,241.8,246.933,5.133,sync,True,False,"""You get to talk to the future. It's really crazy. And also very emotional.""",-
+60,Talk to your future,P0933,photos/IMG_0933.jpg,0.0,2.5,246.933,249.433,2.5,music,False,False,-,Photo 0933: 'Your future self left you a gift' wall with NAZIL on the letter board
+61,Talk to your future,0934,footage_30fps/IMG_0934.mp4,17.333,27.5,249.433,259.6,10.167,sync,True,False,"""You get a cookie, and inside there are lots of things written. About me, my future, patience, kindness, all those things.""",-
+62,Wrap-up,0935,footage_30fps/IMG_0935.mp4,0.0,2.2,259.6,261.8,2.2,sync,True,False,"""Okay guys, almost everything is covered.""","Selfie outside, sun, hand on head"
+63,Wrap-up,0936,footage_30fps/IMG_0936.mp4,2.0,10.4,261.8,270.2,8.4,sync,True,False,"""But I might have missed some stalls. It's very, very, very big.""","Rotated 180° + flip: selfie, palm trees"
+64,Wrap-up,0937,footage_30fps/IMG_0937.mp4,0.0,3.4,270.2,273.6,3.4,sync,True,False,"""So yeah, GITEX is ending. It's really great.""",Selfie under the flags
+65,Wrap-up,0937,footage_30fps/IMG_0937.mp4,3.7,10.8,273.6,280.7,7.1,sync,True,False,"""I feel it's very saturated. In a lot of stalls, especially SaaS products, they're all the same.""",-
+66,Wrap-up,0937,footage_30fps/IMG_0937.mp4,11.3,19.1,280.7,288.5,7.8,sync,True,False,"""CRM: I've seen maybe 5–10. Lead generation: 5–10. HRM: 5–10.""",Chips pop in: CRM ×10 · LEADS ×10 · HRM ×10
+67,Wrap-up,0938,footage_30fps/IMG_0938.mp4,1.2,3.0,288.5,290.3,1.8,sync,True,False,"""The other insight:"" ⚠️","Selfie walking out (optional block, see questions)"
+68,Wrap-up,0938,footage_30fps/IMG_0938.mp4,8.1,16.2,290.3,298.4,8.1,sync,True,False,"""most of the Indian startups here are selling software products."" ⚠️",-
+69,Wrap-up,0938,footage_30fps/IMG_0938.mp4,21.933,28.4,298.4,304.867,6.467,sync,True,False,"""There are lots of hardware products from Japan, Korea and other countries."" ⚠️",-
+70,Wrap-up,0938,footage_30fps/IMG_0938.mp4,30.4,39.4,304.867,313.867,9.0,sync,True,False,"""I think that's actually really good. That's why the software is so good. Hardware isn't like that."" ⚠️",-
+71,Wrap-up,0924,footage_30fps/IMG_0924.mp4,1.8,3.967,313.867,316.033,2.167,music,False,True,-,Portrait: exit banner 'See you next year · GITEX · 06–09 Dec 2027'
+72,Wrap-up,0939,footage_30fps/IMG_0939.mp4,0.7,3.4,316.033,318.733,2.7,sync,True,False,"""GITEX is done. Expo City is behind me."" ⚠️","Rotated + flip: selfie, fist up, Expo City"
+73,Wrap-up,P0941,photos/IMG_0941.jpg,0.0,4.0,318.733,322.733,4.0,music,False,False,Card: Thanks for watching the GITEX 2026 series · Day 2 + Day 3 recap,Photo 0941: DEC sign at sunset
+74,End screen,0909,footage_30fps/IMG_0909.mp4,2.5,6.1,322.733,332.733,10.0,music,False,False,End screen: Subscribe + 'Watch Day 2' slot (right half kept empty),"LED floor, blurred + darkened; holds as freeze to 10 s"

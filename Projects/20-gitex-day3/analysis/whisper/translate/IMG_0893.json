@@ -1,0 +1,82 @@
+{
+"clip": "IMG_0893",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 1.7,
+"text": "This is the speciality of this display. Look at the background.",
+"avg_logprob": -0.68,
+"no_speech_prob": 0.03,
+"words": [
+{
+"text": "This",
+"start": 0.0,
+"end": 0.0,
+"p": 0.17
+},
+{
+"text": "is",
+"start": 0.0,
+"end": 0.36,
+"p": 0.75
+},
+{
+"text": "the",
+"start": 0.36,
+"end": 0.36,
+"p": 0.49
+},
+{
+"text": "speciality",
+"start": 0.36,
+"end": 1.06,
+"p": 0.49
+},
+{
+"text": "of",
+"start": 1.06,
+"end": 1.08,
+"p": 0.96
+},
+{
+"text": "this",
+"start": 1.08,
+"end": 1.08,
+"p": 0.74
+},
+{
+"text": "display.",
+"start": 1.08,
+"end": 1.08,
+"p": 0.6
+},
+{
+"text": "Look",
+"start": 1.14,
+"end": 1.32,
+"p": 0.42
+},
+{
+"text": "at",
+"start": 1.32,
+"end": 1.32,
+"p": 0.98
+},
+{
+"text": "the",
+"start": 1.32,
+"end": 1.32,
+"p": 0.9
+},
+{
+"text": "background.",
+"start": 1.32,
+"end": 1.7,
+"p": 0.95
+}
+]
+}
+]
+}

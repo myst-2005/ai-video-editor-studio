@@ -1,0 +1,114 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "Zero reply से 32 में से 32 तक।",
+ "words": [
+  {
+   "text": "Zero",
+   "start": 0.16,
+   "end": 0.48,
+   "type": "word",
+   "logprob": -0.2610780596733093
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.56,
+   "type": "spacing",
+   "logprob": -0.6414846181869507
+  },
+  {
+   "text": "reply",
+   "start": 0.56,
+   "end": 0.96,
+   "type": "word",
+   "logprob": -0.6414846181869507
+  },
+  {
+   "text": " ",
+   "start": 0.96,
+   "end": 1.1,
+   "type": "spacing",
+   "logprob": -0.0015948207583278418
+  },
+  {
+   "text": "से",
+   "start": 1.1,
+   "end": 1.32,
+   "type": "word",
+   "logprob": -0.0015948207583278418
+  },
+  {
+   "text": " ",
+   "start": 1.32,
+   "end": 1.74,
+   "type": "spacing",
+   "logprob": -0.0011968599865213037
+  },
+  {
+   "text": "32",
+   "start": 1.74,
+   "end": 2.28,
+   "type": "word",
+   "logprob": -1.4126195765129523e-05
+  },
+  {
+   "text": " ",
+   "start": 2.28,
+   "end": 2.34,
+   "type": "spacing",
+   "logprob": -0.016359252855181694
+  },
+  {
+   "text": "में",
+   "start": 2.34,
+   "end": 2.48,
+   "type": "word",
+   "logprob": -0.016359252855181694
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.56,
+   "type": "spacing",
+   "logprob": -2.1934269170742482e-05
+  },
+  {
+   "text": "से",
+   "start": 2.56,
+   "end": 2.72,
+   "type": "word",
+   "logprob": -2.1934269170742482e-05
+  },
+  {
+   "text": " ",
+   "start": 2.72,
+   "end": 2.88,
+   "type": "spacing",
+   "logprob": -1.0132738680113107e-05
+  },
+  {
+   "text": "32",
+   "start": 2.88,
+   "end": 3.28,
+   "type": "word",
+   "logprob": -9.536693369227578e-06
+  },
+  {
+   "text": " ",
+   "start": 3.28,
+   "end": 3.34,
+   "type": "spacing",
+   "logprob": -6.222531374078244e-05
+  },
+  {
+   "text": "तक।",
+   "start": 3.34,
+   "end": 3.58,
+   "type": "word",
+   "logprob": -0.0006531015096697956
+  }
+ ],
+ "transcription_id": "NFtx4uP7JfP8EZGfQl4e",
+ "audio_duration_secs": 3.6
+}

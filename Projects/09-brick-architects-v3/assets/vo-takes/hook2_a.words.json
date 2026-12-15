@@ -1,0 +1,29 @@
+{
+ "note": "estimated from silencedetect pauses; STT text verified",
+ "segments": [
+  {
+   "words": [
+    {
+     "text": "Architects,",
+     "start_time": 0.02,
+     "end_time": 0.75
+    },
+    {
+     "text": "പേടിക്കണ്ട.",
+     "start_time": 0.94,
+     "end_time": 1.58
+    },
+    {
+     "text": "AI",
+     "start_time": 1.89,
+     "end_time": 2.2
+    },
+    {
+     "text": "ഉണ്ട്!",
+     "start_time": 2.22,
+     "end_time": 2.74
+    }
+   ]
+  }
+ ]
+}

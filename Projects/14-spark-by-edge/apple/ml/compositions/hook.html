@@ -1,0 +1,31 @@
+<template>
+  <style>
+    @font-face { font-family: "InterV"; src: url("assets/fonts/Inter.ttf") format("truetype"); font-weight: 100 900; }
+    @font-face { font-family: "AnekMal"; src: url("assets/fonts/AnekMalayalam.ttf") format("truetype"); font-weight: 100 800; }
+
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "InterV", sans-serif; color: #1D1D1F;
+             -webkit-font-smoothing: antialiased; }
+    #root .abs { position: absolute; }
+    #root .h { position: absolute; left: 120px; width: 840px; text-align: center; font-weight: 650;
+               letter-spacing: -0.035em; line-height: 1.04; font-size: 112px; }
+    #root .sub { position: absolute; left: 120px; width: 840px; text-align: center; font-weight: 450;
+                 font-size: 40px; letter-spacing: -0.01em; color: #6E6E73; }
+    #root .w { display: inline-block; }
+
+    #root #k-pre { top: 600px; }
+    #root #k-h { top: 670px; font-size: 124px; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div class="sub" id="k-pre">Your online class.</div>
+    <div class="h" id="k-h"><span class="w">Are</span> <span class="w">they</span> <span class="w">even</span><br><span class="w" id="k-listen">listening?</span></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-listen", { color: "#1D1D1F" }, { color: "#1D1D1F", duration: 0.01 }, 0);
+    tl.to("#k-listen", { color: "#8E8E93", duration: 0.6, ease: "power2.inOut" }, 3.026);
+    tl.to("#k-pre, #k-h", { opacity: 0, filter: "blur(8px)", duration: 0.28, ease: "power2.in" }, 4.28);
+
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

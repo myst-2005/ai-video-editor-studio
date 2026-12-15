@@ -1,0 +1,100 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "Camera off, mic off. മുപ്പത്തിരണ്ട് കറുത്ത boxes.",
+ "words": [
+  {
+   "text": "Camera",
+   "start": 0.12,
+   "end": 0.52,
+   "type": "word",
+   "logprob": -0.11517536640167236
+  },
+  {
+   "text": " ",
+   "start": 0.52,
+   "end": 0.64,
+   "type": "spacing",
+   "logprob": -0.005044589750468731
+  },
+  {
+   "text": "off,",
+   "start": 0.64,
+   "end": 0.9,
+   "type": "word",
+   "logprob": -0.04061335721053183
+  },
+  {
+   "text": " ",
+   "start": 0.9,
+   "end": 1.38,
+   "type": "spacing",
+   "logprob": -0.06591416150331497
+  },
+  {
+   "text": "mic",
+   "start": 1.38,
+   "end": 1.68,
+   "type": "word",
+   "logprob": -0.06591416150331497
+  },
+  {
+   "text": " ",
+   "start": 1.68,
+   "end": 1.76,
+   "type": "spacing",
+   "logprob": -0.003877028590068221
+  },
+  {
+   "text": "off.",
+   "start": 1.76,
+   "end": 2.02,
+   "type": "word",
+   "logprob": -0.008250688028056175
+  },
+  {
+   "text": " ",
+   "start": 2.02,
+   "end": 3.02,
+   "type": "spacing",
+   "logprob": -0.14528222382068634
+  },
+  {
+   "text": "മുപ്പത്തിരണ്ട്",
+   "start": 3.04,
+   "end": 3.72,
+   "type": "word",
+   "logprob": -0.0915159698924981
+  },
+  {
+   "text": " ",
+   "start": 3.72,
+   "end": 3.78,
+   "type": "spacing",
+   "logprob": -0.0064459266141057014
+  },
+  {
+   "text": "കറുത്ത",
+   "start": 3.78,
+   "end": 4.12,
+   "type": "word",
+   "logprob": -0.007348712611322601
+  },
+  {
+   "text": " ",
+   "start": 4.12,
+   "end": 4.18,
+   "type": "spacing",
+   "logprob": -0.0038776223082095385
+  },
+  {
+   "text": "boxes.",
+   "start": 4.18,
+   "end": 4.7,
+   "type": "word",
+   "logprob": -0.003244782295951154
+  }
+ ],
+ "transcription_id": "R7VaP6oJcfgvn3p6nTdr",
+ "audio_duration_secs": 4.8
+}

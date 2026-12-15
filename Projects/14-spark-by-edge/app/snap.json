@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "outputDir": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\d6a586b8-9119-4624-b9f5-8afa3b1bfc71",
+  "frames": [
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\d6a586b8-9119-4624-b9f5-8afa3b1bfc71\\frame-00-at-1.5s.png",
+      "time": 1.5
+    },
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\d6a586b8-9119-4624-b9f5-8afa3b1bfc71\\frame-01-at-4.4s.png",
+      "time": 4.4
+    },
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\d6a586b8-9119-4624-b9f5-8afa3b1bfc71\\frame-02-at-7.6s.png",
+      "time": 7.6
+    },
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\d6a586b8-9119-4624-b9f5-8afa3b1bfc71\\frame-03-at-10.9s.png",
+      "time": 10.9
+    },
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\d6a586b8-9119-4624-b9f5-8afa3b1bfc71\\frame-04-at-13.5s.png",
+      "time": 13.5
+    },
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\d6a586b8-9119-4624-b9f5-8afa3b1bfc71\\frame-05-at-14.25s.png",
+      "time": 14.25
+    }
+  ],
+  "contactSheets": [
+    "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\d6a586b8-9119-4624-b9f5-8afa3b1bfc71\\contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.61",
+    "latestVersion": "0.10.15",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-05T15:37:07.380Z",
+    "skillsOutdated": 4,
+    "skillsMissing": 2
+  }
+}

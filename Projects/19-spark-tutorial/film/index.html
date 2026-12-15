@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Instrument Serif"; src: url(assets/fonts/InstrumentSerif-Regular.ttf); }
+@font-face { font-family: "Instrument Serif"; font-style: italic; src: url(assets/fonts/InstrumentSerif-Italic.ttf); }
+@font-face { font-family: "Source Sans 3"; font-weight: 200 900; src: url(assets/fonts/SourceSans3.ttf); }
+:root { --cream:#fff8e8; --paper:#fffdf6; --ink:#201c31; --muted:#565064; --blue:#234fc9; --sky:#86abff; --green:#67dcaa; --yellow:#ffd64d; --coral:#ff8884; --navy:#161a30; --n2:#232943; --n3:#2a3352; --line:#d7c9ad;
+  --spec: linear-gradient(90deg,#86abff 0 25%,#67dcaa 25% 50%,#ffd64d 50% 75%,#ff8884 75%); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:var(--cream); font-family:"Source Sans 3", sans-serif; color:var(--ink); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden; }
+#bg { position:absolute; inset:0; background:var(--cream); }
+#bg::after { content:""; position:absolute; left:0; right:0; top:0; height:10px; background:var(--spec); }
+.abs { position:absolute; }
+.serif { font-family:"Instrument Serif", serif; font-weight:400; letter-spacing:-.02em; }
+
+/* browser window */
+#win { position:absolute; left:240px; top:34px; width:1440px; height:852px; opacity:0; }
+#win .frame { position:absolute; inset:0; border:3px solid var(--ink); border-radius:22px; background:var(--paper); box-shadow:12px 12px 0 var(--ink); overflow:hidden; }
+#win .bar { position:absolute; left:0; top:0; right:0; height:42px; border-bottom:2px solid var(--ink); background:var(--paper); display:flex; align-items:center; gap:9px; padding:0 18px; }
+#win .bar i { width:13px; height:13px; border-radius:50%; border:2px solid var(--ink); }
+#win .bar i:nth-child(1){background:var(--coral)} #win .bar i:nth-child(2){background:var(--yellow)} #win .bar i:nth-child(3){background:var(--green)}
+#win .url { margin-left:22px; padding:3px 18px; border-radius:20px; background:var(--cream); border:1.5px solid var(--line); font-size:18px; font-weight:600; color:var(--muted); }
+#vp { position:absolute; left:0; top:42px; width:1440px; height:810px; overflow:hidden; background:var(--cream); }
+#cam { position:absolute; left:0; top:0; width:1440px; height:810px; transform-origin:0 0; }
+#cam video { position:absolute; left:0; top:0; width:1440px; height:810px; object-fit:fill; }
+
+/* phone */
+#phone { position:absolute; left:1466px; top:137px; width:424px; height:646px; opacity:0; }
+#phone .body { position:absolute; inset:0; border-radius:48px; background:var(--ink); box-shadow:10px 10px 0 rgba(32,28,49,.25); }
+#pvp { position:absolute; left:16px; top:32px; width:392px; height:582px; border-radius:34px; overflow:hidden; background:var(--cream); }
+#pvp video { position:absolute; left:0; top:0; width:392px; height:582px; object-fit:cover; }
+#phone .notch { position:absolute; left:162px; top:12px; width:100px; height:12px; border-radius:8px; background:#3a3550; }
+
+/* captions */
+.cap { position:absolute; left:0; top:928px; width:1920px; height:100px; display:flex; justify-content:center; align-items:center; }
+.cap span { display:inline-block; padding:12px 30px 14px; border-radius:18px; background:var(--paper); border:2.5px solid var(--ink); box-shadow:6px 6px 0 var(--ink); font-size:40px; font-weight:650; letter-spacing:-.005em; white-space:nowrap; }
+
+/* shared graphic bits */
+.card { position:absolute; background:var(--paper); border:3px solid var(--ink); border-radius:26px; box-shadow:12px 12px 0 var(--ink); }
+.chip { position:absolute; padding:12px 26px; border-radius:40px; background:var(--paper); border:2.5px solid var(--ink); box-shadow:5px 5px 0 var(--ink); font-size:34px; font-weight:700; white-space:nowrap; }
+.g { position:absolute; inset:0; opacity:0; }
+.wm { display:flex; align-items:baseline; gap:16px; }
+.wm .sp { font-family:"Instrument Serif", serif; font-size:120px; letter-spacing:.01em; line-height:1; padding-bottom:14px; background:var(--spec) left bottom / 100% 12px no-repeat; }
+.wm .by { font-size:32px; font-weight:700; letter-spacing:.2em; color:var(--muted); }
+.wm img { height:64px; transform:translateY(6px); }
+
+/* hook */
+#hk-player { left:150px; top:150px; width:1040px; height:620px; background:var(--navy); overflow:hidden; }
+#hk-player .live { position:absolute; left:34px; top:30px; padding:6px 18px; border-radius:10px; background:#e33b3b; color:#fff; font-size:26px; font-weight:800; letter-spacing:.08em; }
+#hk-player .ttl { position:absolute; left:34px; bottom:34px; color:#fbf8ed; font-size:34px; font-weight:700; }
+#hk-player .q { position:absolute; left:70px; right:70px; top:170px; color:#fbf8ed; font-size:64px; font-weight:700; line-height:1.12; letter-spacing:-.02em; }
+#hk-player .viewers { position:absolute; right:34px; top:34px; color:#ccd4ef; font-size:26px; font-weight:600; }
+#hk-chat { left:1250px; top:150px; width:520px; height:620px; overflow:hidden; }
+#hk-chat .hd { position:absolute; left:0; right:0; top:0; height:70px; border-bottom:2px solid var(--ink); padding:18px 26px; font-size:28px; font-weight:800; background:var(--paper); z-index:2; }
+#hk-chat .list { position:absolute; left:0; right:0; top:80px; bottom:0; overflow:hidden; }
+#hk-flow { position:absolute; left:0; right:0; top:0; }
+.cm { height:58px; display:flex; align-items:center; gap:12px; padding:0 22px; font-size:25px; white-space:nowrap; }
+.cm b { font-weight:700; color:var(--muted); }
+.cm .av { width:34px; height:34px; border-radius:10px; border:2px solid var(--ink); display:grid; place-items:center; font-size:18px; font-weight:800; flex:none; }
+#hk-bars { left:1250px; top:150px; width:520px; height:620px; padding:30px; opacity:0; }
+.bar2 { position:absolute; left:30px; width:460px; height:104px; border-radius:18px; border:2.5px solid var(--ink); background:var(--paper); overflow:hidden; }
+.bar2 .fill { position:absolute; left:0; top:0; bottom:0; }
+.bar2 .lab { position:absolute; left:22px; top:16px; font-size:32px; font-weight:800; }
+.bar2 .sub { position:absolute; left:22px; top:58px; font-size:21px; font-weight:700; color:var(--muted); }
+.bar2 .n { position:absolute; right:24px; top:24px; font-size:44px; font-weight:800; }
+#hk-wm { left:0; top:820px; width:1920px; display:flex; justify-content:center; opacity:0; }
+#hk-wm .sp { font-size:96px; }
+
+/* sheet */
+#sheet { left:120px; top:60px; width:1680px; height:800px; overflow:hidden; }
+#sheet .tb { position:absolute; left:0; right:0; top:0; height:74px; border-bottom:2.5px solid var(--ink); display:flex; align-items:center; gap:16px; padding:0 28px; font-size:30px; font-weight:800; }
+#sheet .tb .ic { width:40px; height:46px; border-radius:6px; background:#1e8e3e; border:2px solid var(--ink); position:relative; }
+#sheet .tb .ic::after { content:""; position:absolute; left:8px; right:8px; top:12px; bottom:10px; border:2px solid #fff; border-width:2px 0; background:linear-gradient(#fff,#fff) center/2px 100% no-repeat; }
+#grid { position:absolute; left:26px; top:100px; }
+.row { position:absolute; left:0; height:96px; display:flex; }
+.cell { text-overflow:ellipsis; height:96px; border-right:1.5px solid var(--line); border-bottom:1.5px solid var(--line); padding:0 16px; display:flex; align-items:center; font-size:29px; font-weight:600; white-space:nowrap; overflow:hidden; }
+.row.h .cell { font-weight:800; background:#f3ead6; font-family:"Source Sans 3"; font-size:26px; color:var(--ink); }
+.hl { position:absolute; border:5px solid var(--blue); border-radius:10px; background:rgba(35,79,201,.08); opacity:0; }
+#sheet .pills { position:absolute; left:0; right:0; top:630px; display:flex; justify-content:center; gap:22px; }
+.tp { padding:12px 30px; border-radius:40px; border:2.5px solid var(--ink); background:var(--yellow); font-size:40px; font-weight:800; box-shadow:5px 5px 0 var(--ink); opacity:0; }
+.lt { padding:10px 34px; border-radius:20px; border:2.5px solid var(--ink); font-size:56px; font-weight:800; box-shadow:5px 5px 0 var(--ink); opacity:0; }
+#savecard { left:520px; top:250px; width:880px; height:420px; opacity:0; }
+#savecard .m { position:absolute; left:50px; right:50px; padding:22px 30px; border-radius:18px; border:2.5px solid var(--ink); font-size:32px; font-weight:700; background:var(--cream); }
+#savecard .m small { display:block; font-size:22px; color:var(--muted); font-weight:700; letter-spacing:.06em; margin-bottom:6px; }
+
+/* AI flow */
+#ai { left:330px; top:70px; width:1260px; height:780px; overflow:hidden; }
+#ai .tb { position:absolute; left:0; right:0; top:0; height:70px; border-bottom:2.5px solid var(--ink); padding:16px 30px; font-size:30px; font-weight:800; }
+.bub { position:absolute; border-radius:22px; border:2.5px solid var(--ink); padding:20px 26px; font-size:26px; font-weight:600; line-height:1.35; }
+.mono { font-family:"JetBrains Mono", monospace; font-size:22px; font-weight:500; line-height:1.5; white-space:pre; }
+.pdf { position:absolute; display:flex; align-items:center; gap:16px; padding:14px 22px; border-radius:16px; border:2.5px solid var(--ink); background:var(--paper); font-size:26px; font-weight:700; }
+.pdf i { width:44px; height:54px; border-radius:6px; background:var(--coral); border:2px solid var(--ink); display:grid; place-items:center; font-style:normal; font-size:14px; font-weight:900; }
+
+/* chat pin */
+#pin-chat { left:560px; top:70px; width:800px; height:780px; overflow:hidden; }
+#pin-chat .hd { position:absolute; left:0; right:0; top:0; height:74px; border-bottom:2.5px solid var(--ink); padding:18px 30px; font-size:30px; font-weight:800; }
+#pinbar { position:absolute; left:22px; right:22px; top:92px; padding:16px 22px; border-radius:16px; border:2.5px solid var(--ink); background:var(--yellow); font-size:26px; font-weight:700; opacity:0; }
+#pinbar small { display:block; font-size:19px; letter-spacing:.08em; color:#5a4605; margin-bottom:4px; }
+#pin-list { position:absolute; left:0; right:0; top:110px; bottom:0; }
+#pin-input { position:absolute; left:22px; right:22px; bottom:22px; height:70px; border-radius:16px; border:2.5px solid var(--ink); background:var(--cream); font-size:24px; font-weight:600; padding:20px; color:var(--ink); white-space:nowrap; overflow:hidden; }
+
+/* chapter cards */
+.chap { position:absolute; inset:0; clip-path:circle(0% at 50% 50%); }
+.chap .num { position:absolute; left:0; right:0; top:300px; text-align:center; font-size:64px; font-weight:800; letter-spacing:.18em; }
+.chap .t { position:absolute; left:0; right:0; top:390px; text-align:center; font-family:"Instrument Serif", serif; font-size:168px; letter-spacing:-.02em; line-height:1; }
+
+/* privacy + outro */
+#priv { left:430px; top:170px; width:1060px; height:560px; }
+#priv .shield { position:absolute; left:70px; top:80px; width:170px; height:200px; }
+#priv h2 { position:absolute; left:290px; top:86px; right:60px; font-family:"Instrument Serif", serif; font-weight:400; font-size:76px; line-height:1.02; }
+#priv p { position:absolute; left:290px; top:300px; right:60px; font-size:34px; font-weight:600; color:var(--muted); line-height:1.3; }
+#outro .wm { position:absolute; left:0; width:1920px; top:250px; justify-content:center; }
+#outro .wm .sp { font-size:200px; padding-bottom:22px; background-size:100% 18px; }
+#outro .wm .by { font-size:44px; } #outro .wm img { height:96px; }
+#outro .url { position:absolute; left:0; width:1520px; top:600px; text-align:right; font-size:64px; font-weight:800; color:var(--blue); }
+#outro .qr { position:absolute; left:1580px; top:540px; width:190px; height:190px; padding:14px; background:var(--paper); border:3px solid var(--ink); border-radius:18px; box-shadow:7px 7px 0 var(--ink); }
+#outro .qr img { width:100%; height:100%; }
+#outro .feat { position:absolute; left:0; width:1920px; top:760px; display:flex; justify-content:center; gap:20px; }
+#outro .feat .chip { position:relative; font-size:30px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="235.69" data-width="1920" data-height="1080">
+  <div id="bg"></div>
+  <div id="win"><div class="frame"><div class="bar"><i></i><i></i><i></i><span class="url">spark.myst.international/teacher</span></div>
+    <div id="vp" data-layout-allow-overflow><div id="cam">
+<video id="v1" class="clip rv" src="assets/rec/s06_lobby_teacher.mp4" muted playsinline data-start="11.882" data-duration="12.660" data-media-start="3.513" data-playback-rate="0.550" data-track-index="2"></video>
+<video id="v4" class="clip rv" src="assets/rec/s01_signup_teacher.mp4" muted playsinline data-start="25.017" data-duration="4.157" data-media-start="0.400" data-playback-rate="0.635" data-track-index="2"></video>
+<video id="v5" class="clip rv" src="assets/rec/s01_signup_teacher.mp4" muted playsinline data-start="29.174" data-duration="3.113" data-media-start="3.039" data-playback-rate="2.972" data-track-index="2"></video>
+<video id="v6" class="clip rv" src="assets/rec/s01_signup_teacher.mp4" muted playsinline data-start="32.287" data-duration="0.765" data-media-start="12.291" data-playback-rate="1.000" data-track-index="2"></video>
+<video id="v7" class="clip rv" src="assets/rec/s02_library_teacher.mp4" muted playsinline data-start="33.052" data-duration="2.490" data-media-start="1.540" data-playback-rate="0.402" data-track-index="2"></video>
+<video id="v8" class="clip rv" src="assets/rec/s02_library_teacher.mp4" muted playsinline data-start="35.542" data-duration="3.702" data-media-start="2.540" data-playback-rate="0.689" data-track-index="2"></video>
+<video id="v9" class="clip rv" src="assets/rec/s02_library_teacher.mp4" muted playsinline data-start="39.244" data-duration="5.889" data-media-start="5.089" data-playback-rate="0.413" data-track-index="2"></video>
+<video id="v10" class="clip rv" src="assets/rec/s02_library_teacher.mp4" muted playsinline data-start="45.133" data-duration="3.216" data-media-start="7.522" data-playback-rate="1.000" data-track-index="2"></video>
+<video id="v11" class="clip rv" src="assets/rec/s03_editor_teacher.mp4" muted playsinline data-start="48.824" data-duration="1.452" data-media-start="1.409" data-playback-rate="0.413" data-track-index="2"></video>
+<video id="v12" class="clip rv" src="assets/rec/s03_editor_teacher.mp4" muted playsinline data-start="50.276" data-duration="2.104" data-media-start="2.009" data-playback-rate="2.382" data-track-index="2"></video>
+<video id="v13" class="clip rv" src="assets/rec/s03_editor_teacher.mp4" muted playsinline data-start="52.380" data-duration="1.383" data-media-start="7.021" data-playback-rate="2.295" data-track-index="2"></video>
+<video id="v14" class="clip rv" src="assets/rec/s03_editor_teacher.mp4" muted playsinline data-start="53.763" data-duration="2.217" data-media-start="10.195" data-playback-rate="4.000" data-track-index="2"></video>
+<video id="v15" class="clip rv" src="assets/rec/s03_editor_teacher.mp4" muted playsinline data-start="55.980" data-duration="2.443" data-media-start="19.709" data-playback-rate="0.808" data-track-index="2"></video>
+<video id="v16" class="clip rv" src="assets/rec/s03_editor_teacher.mp4" muted playsinline data-start="58.423" data-duration="1.142" data-media-start="21.684" data-playback-rate="2.096" data-track-index="2"></video>
+<video id="v17" class="clip rv" src="assets/rec/s03_editor_teacher.mp4" muted playsinline data-start="59.565" data-duration="2.680" data-media-start="24.078" data-playback-rate="1.593" data-track-index="2"></video>
+<video id="v18" class="clip rv" src="assets/rec/s03_editor_teacher.mp4" muted playsinline data-start="62.245" data-duration="0.836" data-media-start="28.347" data-playback-rate="1.000" data-track-index="2"></video>
+<video id="v19" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="63.556" data-duration="7.029" data-media-start="0.478" data-playback-rate="0.250" data-track-index="2"></video>
+<video id="v20" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="70.585" data-duration="1.587" data-media-start="2.078" data-playback-rate="1.638" data-track-index="2"></video>
+<video id="v21" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="72.172" data-duration="2.225" data-media-start="4.678" data-playback-rate="1.000" data-track-index="2"></video>
+<video id="v22" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="103.882" data-duration="2.427" data-media-start="7.250" data-playback-rate="0.250" data-track-index="2"></video>
+<video id="v23" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="106.309" data-duration="1.551" data-media-start="7.550" data-playback-rate="1.708" data-track-index="2"></video>
+<video id="v24" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="107.860" data-duration="0.829" data-media-start="10.199" data-playback-rate="2.601" data-track-index="2"></video>
+<video id="v25" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="108.689" data-duration="2.486" data-media-start="12.355" data-playback-rate="1.225" data-track-index="2"></video>
+<video id="v26" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="111.175" data-duration="1.747" data-media-start="15.401" data-playback-rate="0.870" data-track-index="2"></video>
+<video id="v27" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="112.922" data-duration="1.967" data-media-start="16.921" data-playback-rate="4.000" data-track-index="2"></video>
+<video id="v28" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="114.889" data-duration="1.057" data-media-start="25.718" data-playback-rate="3.150" data-track-index="2"></video>
+<video id="v29" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="115.946" data-duration="1.693" data-media-start="29.048" data-playback-rate="1.044" data-track-index="2"></video>
+<video id="v30" class="clip rv" src="assets/rec/s04_import_teacher.mp4" muted playsinline data-start="117.639" data-duration="3.372" data-media-start="30.816" data-playback-rate="0.437" data-track-index="2"></video>
+<video id="v31" class="clip rv" src="assets/rec/s05_pdf_teacher.mp4" muted playsinline data-start="121.486" data-duration="4.517" data-media-start="3.686" data-playback-rate="0.250" data-track-index="2"></video>
+<video id="v32" class="clip rv" src="assets/rec/s05_pdf_teacher.mp4" muted playsinline data-start="126.003" data-duration="1.355" data-media-start="4.686" data-playback-rate="3.031" data-track-index="2"></video>
+<video id="v33" class="clip rv" src="assets/rec/s05_pdf_teacher.mp4" muted playsinline data-start="127.358" data-duration="0.905" data-media-start="8.793" data-playback-rate="1.638" data-track-index="2"></video>
+<video id="v34" class="clip rv" src="assets/rec/s05_pdf_teacher.mp4" muted playsinline data-start="128.263" data-duration="1.751" data-media-start="10.275" data-playback-rate="1.000" data-track-index="2"></video>
+<video id="v35" class="clip rv" src="assets/rec/s05_pdf_teacher.mp4" muted playsinline data-start="135.740" data-duration="0.600" data-media-start="15.471" data-playback-rate="0.833" data-track-index="2"></video>
+<video id="v36" class="clip rv" src="assets/rec/s05_pdf_teacher.mp4" muted playsinline data-start="136.340" data-duration="1.658" data-media-start="15.971" data-playback-rate="1.791" data-track-index="2"></video>
+<video id="v37" class="clip rv" src="assets/rec/s05_pdf_teacher.mp4" muted playsinline data-start="137.998" data-duration="1.317" data-media-start="18.941" data-playback-rate="1.000" data-track-index="2"></video>
+<video id="v38" class="clip rv" src="assets/rec/s06_lobby_teacher.mp4" muted playsinline data-start="143.466" data-duration="4.097" data-media-start="1.041" data-playback-rate="0.293" data-track-index="2"></video>
+<video id="v39" class="clip rv" src="assets/rec/s06_lobby_teacher.mp4" muted playsinline data-start="147.563" data-duration="1.598" data-media-start="2.241" data-playback-rate="1.750" data-track-index="2"></video>
+<video id="v40" class="clip rv" src="assets/rec/s06_lobby_teacher.mp4" muted playsinline data-start="149.161" data-duration="1.710" data-media-start="5.038" data-playback-rate="1.000" data-track-index="2"></video>
+<video id="v41" class="clip rv" src="assets/rec/s06_lobby_teacher.mp4" muted playsinline data-start="154.836" data-duration="3.649" data-media-start="5.838" data-playback-rate="0.400" data-track-index="2"></video>
+<video id="v42" class="clip rv" src="assets/rec/s06_lobby_teacher.mp4" muted playsinline data-start="158.485" data-duration="4.866" data-media-start="9.437" data-playback-rate="1.180" data-track-index="2"></video>
+<video id="v43" class="clip rv" src="assets/rec/s06_lobby_teacher.mp4" muted playsinline data-start="163.351" data-duration="2.007" data-media-start="15.178" data-playback-rate="0.884" data-track-index="2"></video>
+<video id="v44" class="clip rv" src="assets/rec/s06_lobby_teacher.mp4" muted playsinline data-start="165.358" data-duration="1.316" data-media-start="16.952" data-playback-rate="1.000" data-track-index="2"></video>
+<video id="v48" class="clip rv" src="assets/rec/s07_question_teacher.mp4" muted playsinline data-start="167.149" data-duration="5.323" data-media-start="0.983" data-playback-rate="1.490" data-track-index="2"></video>
+<video id="v49" class="clip rv" src="assets/rec/s07_question_teacher.mp4" muted playsinline data-start="172.472" data-duration="1.081" data-media-start="8.916" data-playback-rate="3.173" data-track-index="2"></video>
+<video id="v50" class="clip rv" src="assets/rec/s07_question_teacher.mp4" muted playsinline data-start="173.553" data-duration="1.575" data-media-start="12.346" data-playback-rate="1.966" data-track-index="2"></video>
+<video id="v51" class="clip rv" src="assets/rec/s07_question_teacher.mp4" muted playsinline data-start="175.128" data-duration="0.180" data-media-start="15.442" data-playback-rate="4.000" data-track-index="2"></video>
+<video id="v52" class="clip rv" src="assets/rec/s07_question_teacher.mp4" muted playsinline data-start="175.308" data-duration="4.241" data-media-start="18.450" data-playback-rate="0.250" data-track-index="2"></video>
+<video id="v53" class="clip rv" src="assets/rec/s07_question_teacher.mp4" muted playsinline data-start="179.549" data-duration="4.339" data-media-start="19.483" data-playback-rate="0.889" data-track-index="2"></video>
+<video id="v54" class="clip rv" src="assets/rec/s07_question_teacher.mp4" muted playsinline data-start="183.888" data-duration="2.932" data-media-start="23.340" data-playback-rate="1.003" data-track-index="2"></video>
+<video id="v55" class="clip rv" src="assets/rec/s07_question_teacher.mp4" muted playsinline data-start="186.820" data-duration="2.996" data-media-start="26.282" data-playback-rate="1.000" data-track-index="2"></video>
+<video id="v58" class="clip rv" src="assets/rec/s09_speed_teacher.mp4" muted playsinline data-start="189.816" data-duration="3.131" data-media-start="5.289" data-playback-rate="0.447" data-track-index="2"></video>
+<video id="v59" class="clip rv" src="assets/rec/s09_speed_teacher.mp4" muted playsinline data-start="192.947" data-duration="3.678" data-media-start="6.689" data-playback-rate="0.922" data-track-index="2"></video>
+<video id="v60" class="clip rv" src="assets/rec/s09_speed_teacher.mp4" muted playsinline data-start="196.625" data-duration="1.355" data-media-start="10.079" data-playback-rate="3.048" data-track-index="2"></video>
+<video id="v61" class="clip rv" src="assets/rec/s09_speed_teacher.mp4" muted playsinline data-start="197.980" data-duration="1.663" data-media-start="14.209" data-playback-rate="1.000" data-track-index="2"></video>
+<video id="v65" class="clip rv" src="assets/rec/s10_cloud_teacher.mp4" muted playsinline data-start="199.643" data-duration="2.270" data-media-start="6.276" data-playback-rate="3.374" data-track-index="2"></video>
+<video id="v66" class="clip rv" src="assets/rec/s10_cloud_teacher.mp4" muted playsinline data-start="201.913" data-duration="1.500" data-media-start="13.935" data-playback-rate="0.940" data-track-index="2"></video>
+<video id="v67" class="clip rv" src="assets/rec/s10_cloud_teacher.mp4" muted playsinline data-start="203.413" data-duration="3.913" data-media-start="15.345" data-playback-rate="1.000" data-track-index="2"></video>
+<video id="v68" class="clip rv" src="assets/rec/s08_final_teacher.mp4" muted playsinline data-start="207.801" data-duration="1.969" data-media-start="1.551" data-playback-rate="0.406" data-track-index="2"></video>
+<video id="v69" class="clip rv" src="assets/rec/s08_final_teacher.mp4" muted playsinline data-start="209.770" data-duration="2.405" data-media-start="2.351" data-playback-rate="1.841" data-track-index="2"></video>
+<video id="v70" class="clip rv" src="assets/rec/s08_final_teacher.mp4" muted playsinline data-start="212.175" data-duration="0.600" data-media-start="6.778" data-playback-rate="2.685" data-track-index="2"></video>
+<video id="v71" class="clip rv" src="assets/rec/s08_final_teacher.mp4" muted playsinline data-start="212.775" data-duration="4.126" data-media-start="8.389" data-playback-rate="0.658" data-track-index="2"></video>
+    </div></div></div></div>
+  <div id="phone"><div class="body"></div><div class="notch"></div><div id="pvp">
+<video id="v2" class="clip rv" src="assets/rec/s06_lobby_phone.mp4" muted playsinline data-start="16.291" data-duration="4.880" data-media-start="7.659" data-playback-rate="0.373" data-track-index="3"></video>
+<video id="v3" class="clip rv" src="assets/rec/s06_lobby_phone.mp4" muted playsinline data-start="21.171" data-duration="3.371" data-media-start="9.481" data-playback-rate="1.000" data-track-index="3"></video>
+<video id="v45" class="clip rv" src="assets/rec/s06_lobby_phone.mp4" muted playsinline data-start="158.485" data-duration="3.437" data-media-start="7.859" data-playback-rate="0.428" data-track-index="3"></video>
+<video id="v46" class="clip rv" src="assets/rec/s06_lobby_phone.mp4" muted playsinline data-start="161.922" data-duration="1.429" data-media-start="9.331" data-playback-rate="0.840" data-track-index="3"></video>
+<video id="v47" class="clip rv" src="assets/rec/s06_lobby_phone.mp4" muted playsinline data-start="163.351" data-duration="3.323" data-media-start="10.531" data-playback-rate="1.000" data-track-index="3"></video>
+<video id="v56" class="clip rv" src="assets/rec/s07_question_phone.mp4" muted playsinline data-start="167.149" data-duration="3.953" data-media-start="2.456" data-playback-rate="0.253" data-track-index="3"></video>
+<video id="v57" class="clip rv" src="assets/rec/s07_question_phone.mp4" muted playsinline data-start="171.102" data-duration="5.406" data-media-start="3.456" data-playback-rate="1.000" data-track-index="3"></video>
+<video id="v62" class="clip rv" src="assets/rec/s09_speed_phone.mp4" muted playsinline data-start="189.816" data-duration="4.273" data-media-start="6.578" data-playback-rate="0.281" data-track-index="3"></video>
+<video id="v63" class="clip rv" src="assets/rec/s09_speed_phone.mp4" muted playsinline data-start="194.089" data-duration="2.236" data-media-start="7.778" data-playback-rate="0.965" data-track-index="3"></video>
+<video id="v64" class="clip rv" src="assets/rec/s09_speed_phone.mp4" muted playsinline data-start="196.325" data-duration="3.318" data-media-start="9.935" data-playback-rate="1.000" data-track-index="3"></video>
+  </div></div>
+<div id="hook" class="g">
+ <div id="hk-player" class="card"><span class="live">LIVE</span><span class="viewers">● 248 watching</span>
+  <div class="q">Which part of a plant mainly makes food?</div><div class="ttl">Class 8 Science · Photosynthesis</div></div>
+ <div id="hk-chat" class="card"><div class="hd">Live chat</div><div class="list"><div id="hk-flow" data-layout-ignore><div class="cm" data-layout-ignore><span class="av" style="background:#86abff">A</span><b>Ananya</b> B</div><div class="cm" data-layout-ignore><span class="av" style="background:#67dcaa">R</span><b>Rahul</b> leaf?</div><div class="cm" data-layout-ignore><span class="av" style="background:#ffd64d">F</span><b>Fathima</b> A</div><div class="cm" data-layout-ignore><span class="av" style="background:#ff8884">A</span><b>Arjun</b> root i think</div><div class="cm" data-layout-ignore><span class="av" style="background:#86abff">M</span><b>Meera</b> sir is it B</div><div class="cm" data-layout-ignore><span class="av" style="background:#67dcaa">J</span><b>Joel</b> C</div><div class="cm" data-layout-ignore><span class="av" style="background:#ffd64d">S</span><b>Sana</b> hello from Kochi</div><div class="cm" data-layout-ignore><span class="av" style="background:#ff8884">K</span><b>Kiran</b> B!!</div><div class="cm" data-layout-ignore><span class="av" style="background:#86abff">D</span><b>Devika</b> stem?</div><div class="cm" data-layout-ignore><span class="av" style="background:#67dcaa">N</span><b>Nihal</b> can&#x27;t hear sir</div><div class="cm" data-layout-ignore><span class="av" style="background:#ffd64d">A</span><b>Aisha</b> leaf</div><div class="cm" data-layout-ignore><span class="av" style="background:#ff8884">V</span><b>Vishnu</b> A</div><div class="cm" data-layout-ignore><span class="av" style="background:#86abff">R</span><b>Riya</b> root</div><div class="cm" data-layout-ignore><span class="av" style="background:#67dcaa">A</span><b>Adil</b> which one?</div><div class="cm" data-layout-ignore><span class="av" style="background:#ffd64d">N</span><b>Neha</b> B</div><div class="cm" data-layout-ignore><span class="av" style="background:#ff8884">H</span><b>Hari</b> repeat pls</div><div class="cm" data-layout-ignore><span class="av" style="background:#86abff">Z</span><b>Zoya</b> D?</div><div class="cm" data-layout-ignore><span class="av" style="background:#67dcaa">A</span><b>Abel</b> leaf 100%</div><div class="cm" data-layout-ignore><span class="av" style="background:#ffd64d">A</span><b>Ananya</b> B</div><div class="cm" data-layout-ignore><span class="av" style="background:#ff8884">R</span><b>Rahul</b> root</div><div class="cm" data-layout-ignore><span class="av" style="background:#86abff">F</span><b>Fathima</b> good evening sir</div><div class="cm" data-layout-ignore><span class="av" style="background:#67dcaa">A</span><b>Arjun</b> C</div><div class="cm" data-layout-ignore><span class="av" style="background:#ffd64d">M</span><b>Meera</b> B</div><div class="cm" data-layout-ignore><span class="av" style="background:#ff8884">J</span><b>Joel</b> answer??</div><div class="cm" data-layout-ignore><span class="av" style="background:#86abff">S</span><b>Sana</b> A or B</div><div class="cm" data-layout-ignore><span class="av" style="background:#67dcaa">K</span><b>Kiran</b> leaf</div><div class="cm" data-layout-ignore><span class="av" style="background:#ffd64d">D</span><b>Devika</b> root!</div><div class="cm" data-layout-ignore><span class="av" style="background:#ff8884">N</span><b>Nihal</b> B</div><div class="cm" data-layout-ignore><span class="av" style="background:#86abff">A</span><b>Aisha</b> hi</div><div class="cm" data-layout-ignore><span class="av" style="background:#67dcaa">V</span><b>Vishnu</b> stem</div><div class="cm" data-layout-ignore><span class="av" style="background:#ffd64d">R</span><b>Riya</b> B</div></div></div></div>
+ <div id="hk-bars" class="card">
+  <div class="bar2" style="top:40px"><div class="fill" style="background:#67dcaa"></div><span class="lab">✓ Leaf</span><span class="sub">Correct</span><span class="n">8</span></div>
+  <div class="bar2" style="top:170px"><div class="fill" style="background:#ff8884"></div><span class="lab">Root</span><span class="sub">Common mistake</span><span class="n">2</span></div>
+  <div class="bar2" style="top:300px"><div class="fill" style="background:#ffd64d"></div><span class="lab">Stem</span><span class="n">1</span></div>
+  <div class="bar2" style="top:430px"><div class="fill" style="background:#86abff"></div><span class="lab">Flower</span><span class="n">0</span></div>
+ </div>
+ <div id="hk-wm" class="abs wm"><span class="sp">S.P.A.R.K.</span><span class="by">BY</span><img src="assets/brand/edge-wordmark.png"></div>
+</div>
+<div id="intro" class="g" style="opacity:1"><div class="abs" style="left:120px;top:800px;display:flex;gap:16px"><span class="chip" id="ic0" style="position:relative;opacity:0;background:#ff8884">YouTube Live</span><span class="chip" id="ic1" style="position:relative;opacity:0;background:#fffdf6">Phone or laptop</span><span class="chip" id="ic2" style="position:relative;opacity:0;background:#86abff">Link</span><span class="chip" id="ic3" style="position:relative;opacity:0;background:#67dcaa">PIN</span><span class="chip" id="ic4" style="position:relative;opacity:0;background:#ffd64d">QR code</span><span class="chip" id="ic5" style="position:relative;opacity:0;background:#fffdf6">No account needed</span></div></div>
+<div id="chap1" class="chap" style="background:#86abff"><div class="num">STEP 1</div><div class="t">Choose an activity</div></div>
+<div id="chap2" class="chap" style="background:#67dcaa"><div class="num">STEP 2</div><div class="t">Write questions</div></div>
+<div id="chap3" class="chap" style="background:#ffd64d"><div class="num">STEP 3</div><div class="t">Import from a spreadsheet</div></div>
+<div id="chap4" class="chap" style="background:#ff8884"><div class="num">STEP 4</div><div class="t">Turn a PDF into questions</div></div>
+<div id="chap5" class="chap" style="background:#86abff"><div class="num">STEP 5</div><div class="t">Invite students</div></div>
+<div id="chap6" class="chap" style="background:#67dcaa"><div class="num">STEP 6</div><div class="t">Run it and discuss</div></div>
+<div id="chap7" class="chap" style="background:#ffd64d"><div class="num">STEP 7</div><div class="t">Results and privacy</div></div>
+<div id="sheetg" class="g"><div id="sheet" class="card"><div class="tb"><span class="ic"></span>spark-quiz-template.csv<span style="margin-left:auto;font-size:22px;color:var(--muted);font-weight:700">Excel · Google Sheets</span></div>
+<div id="grid"><div class="row h" data-layout-allow-overlap style="top:0"><div class="cell" style="width:440px">question</div><div class="cell" style="width:140px">answer_a</div><div class="cell" style="width:140px">answer_b</div><div class="cell" style="width:160px">answer_c</div><div class="cell" style="width:140px">answer_d</div><div class="cell" style="width:200px">correct_answer</div><div class="cell" style="width:180px">time_seconds</div><div class="cell" style="width:230px">explanation</div></div><div class="row" data-layout-allow-overlap id="sr0" style="top:96px"><div class="cell" style="width:440px">Which part makes food?</div><div class="cell" style="width:140px">Root</div><div class="cell" style="width:140px">Leaf</div><div class="cell" style="width:160px">Stem</div><div class="cell" style="width:140px">Flower</div><div class="cell" style="width:200px">B</div><div class="cell" style="width:180px">20</div><div class="cell" style="width:230px">Leaves contain chlorophyll…</div></div><div class="row" data-layout-allow-overlap id="sr1" style="top:192px"><div class="cell" style="width:440px">Which gas do plants take in?</div><div class="cell" style="width:140px">Oxygen</div><div class="cell" style="width:140px">Nitrogen</div><div class="cell" style="width:160px">Carbon dioxide</div><div class="cell" style="width:140px">Hydrogen</div><div class="cell" style="width:200px">C</div><div class="cell" style="width:180px">20</div><div class="cell" style="width:230px">Through their leaves…</div></div><div class="row" data-layout-allow-overlap id="sr2" style="top:288px"><div class="cell" style="width:440px">Which gas do plants release?</div><div class="cell" style="width:140px">Oxygen</div><div class="cell" style="width:140px">Carbon dioxide</div><div class="cell" style="width:160px">Methane</div><div class="cell" style="width:140px">Helium</div><div class="cell" style="width:200px">A</div><div class="cell" style="width:180px"></div><div class="cell" style="width:230px">A by-product…</div></div><div class="row" data-layout-allow-overlap id="sr3" style="top:384px"><div class="cell" style="width:440px">Where does its energy come from?</div><div class="cell" style="width:140px">Soil</div><div class="cell" style="width:140px">Sunlight</div><div class="cell" style="width:160px">Wind</div><div class="cell" style="width:140px">Rain</div><div class="cell" style="width:200px">B</div><div class="cell" style="width:180px">30</div><div class="cell" style="width:230px">Sunlight drives it…</div></div><div class="hl" id="hlrow" style="left:-4px;top:92px;width:1638px;height:104px"></div><div class="hl" id="hlhead" style="left:-4px;top:-4px;width:1638px;height:104px"></div><div class="hl" id="hlab" style="left:436px;top:-4px;width:288px;height:488px"></div><div class="hl" id="hlcor" style="left:1016px;top:-4px;width:208px;height:488px"></div><div class="hl" id="hltime" style="left:1216px;top:-4px;width:188px;height:488px"></div><div class="hl" id="hlblank" style="left:1216px;top:284px;width:188px;height:104px;border-color:#a32f36"></div></div>
+<div class="pills" id="letters"><span class="lt" style="background:#86abff">A</span><span class="lt" style="background:#67dcaa">B</span><span class="lt" style="background:#ffd64d">C</span><span class="lt" style="background:#ff8884">D</span></div>
+<div class="pills" id="times"><span class="tp">10</span><span class="tp">20</span><span class="tp">30</span><span class="tp">45</span><span class="tp">60</span><span class="tp">90</span><span class="tp" style="background:#fffdf6">blank = 20</span></div>
+<span class="chip" id="keephd" style="left:1180px;top:600px;opacity:0;background:#86abff">Keep the headings</span>
+<span class="chip" id="onerow" style="left:1180px;top:600px;opacity:0">One question per row</span>
+</div>
+<div id="savecard" class="card">
+ <div class="m" style="top:50px"><small>GOOGLE SHEETS</small>File › Download › Comma-separated values (.csv)</div>
+ <div class="m" style="top:190px"><small>EXCEL</small>File › Save As › CSV UTF-8 (Comma delimited)</div>
+ <span class="chip" id="utf" style="left:240px;top:330px;opacity:0;background:#67dcaa">spark-quiz.csv · UTF-8</span>
+</div></div>
+<div id="aig" class="g"><div id="ai" class="card"><div class="tb">ChatGPT</div>
+ <div class="pdf" id="pdfc" style="right:40px;top:110px"><i>PDF</i>Chapter 7 · Photosynthesis.pdf</div>
+ <div class="bub" id="ub" style="right:40px;top:210px;width:760px;background:#e9efff">Create 10 multiple-choice questions from the attached PDF. Return only comma-separated CSV. Use this exact header: question, answer_a, answer_b … explanation</div>
+ <div class="bub" id="ab" style="left:40px;top:430px;width:1160px;background:var(--cream)"><div class="mono" id="abt">question,answer_a,answer_b,answer_c,answer_d,correct_answer,time_seconds,explanation
+What do leaves mainly make?,Protein,Glucose,Salt,Fat,B,20,Leaves make glucose…
+Which gas do plants take in?,Oxygen,Nitrogen,Carbon dioxide,Hydrogen,C,20,Through stomata…
+What makes leaves green?,Starch,Chlorophyll,Water,Glucose,B,20,Chlorophyll absorbs light…</div></div>
+ <span class="chip" id="cpy" style="left:960px;top:665px;opacity:0;font-size:26px">Copy</span>
+</div></div>
+<div id="chk" class="g"><div class="card" style="left:410px;top:250px;width:1100px;height:380px">
+ <div class="serif" style="position:absolute;left:70px;top:70px;font-size:92px;line-height:1">Check every answer</div>
+ <div style="position:absolute;left:74px;top:190px;font-size:36px;font-weight:700;color:var(--muted)">against your PDF before you save.</div>
+ <div style="position:absolute;left:74px;top:268px;font-size:27px;font-weight:600;color:var(--muted)">Use material you're allowed to share. Leave out student records.</div></div></div>
+<div id="pcg" class="g"><div id="pin-chat" class="card"><div class="hd">Live chat <span style="float:right;font-size:22px;color:#e33b3b">● LIVE</span></div>
+ <div id="pin-list"><div class="cm"><span class="av" style="background:#86abff">F</span><b>Fathima</b> good evening sir 👋</div><div class="cm"><span class="av" style="background:#67dcaa">A</span><b>Arjun</b> ready!</div><div class="cm"><span class="av" style="background:#ffd64d">M</span><b>Meera</b> is the quiz today?</div><div class="cm"><span class="av" style="background:#ff8884">J</span><b>Joel</b> yes pls</div>
+  <div class="cm" id="mine" style="opacity:0"><span class="av" style="background:#234fc9;color:#fff">A</span><b style="color:#234fc9">Ms. Anu</b> Join today&#x27;s quiz → spark.myst.international/play?pin=474722</div></div>
+ <div id="pinbar"><small>📌 PINNED BY MS. ANU</small>Join today&#x27;s quiz → spark.myst.international/play?pin=474722</div>
+ <div id="pin-input"><span id="pit">Join today&#x27;s quiz → spark.myst.international/play?pin=474722</span></div>
+</div></div>
+<div id="prg" class="g"><div id="priv" class="card">
+ <svg class="shield" viewBox="0 0 170 200"><path d="M85 8 L156 36 V96 C156 146 124 178 85 192 C46 178 14 146 14 96 V36 Z" fill="#67dcaa" stroke="#201c31" stroke-width="6" stroke-linejoin="round"/><path d="M52 102 L76 126 L122 78" fill="none" stroke="#201c31" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <h2>Your class sees your screen.</h2>
+ <p>Names and answers can appear on your stream. Ask students to keep personal details out of their answers.</p></div></div>
+<div id="outro" class="g"><div class="wm"><span class="sp">S.P.A.R.K.</span><span class="by">BY</span><img src="assets/brand/edge-wordmark.png"></div>
+ <div class="url">spark.myst.international</div><div class="qr"><img src="assets/brand/qr-site.svg"></div>
+ <div class="feat"><span class="chip" style="background:#86abff">Timed quiz</span><span class="chip" style="background:#67dcaa">Speed quiz</span><span class="chip" style="background:#ffd64d">Word cloud</span><span class="chip" style="background:#ff8884">CSV import</span></div></div>
+<div id="c0" class="clip cap" data-start="0.850" data-duration="1.927" data-track-index="9"><span>Live chat moves fast.</span></div>
+<div id="c1" class="clip cap" data-start="3.240" data-duration="2.614" data-track-index="9"><span>Too fast to see which mistake your class</span></div>
+<div id="c2" class="clip cap" data-start="5.824" data-duration="1.121" data-track-index="9"><span>is making.</span></div>
+<div id="c3" class="clip cap" data-start="6.965" data-duration="1.364" data-track-index="9"><span>Spark shows you,</span></div>
+<div id="c4" class="clip cap" data-start="8.299" data-duration="3.283" data-track-index="9"><span>in seconds. Here&#x27;s how to use it.</span></div>
+<div id="c5" class="clip cap" data-start="12.132" data-duration="2.951" data-track-index="9"><span>Spark is for teachers who teach on YouTube</span></div>
+<div id="c6" class="clip cap" data-start="15.053" data-duration="4.187" data-track-index="9"><span>Live. Students join from a phone or a laptop,</span></div>
+<div id="c7" class="clip cap" data-start="19.210" data-duration="0.883" data-track-index="9"><span>with a link,</span></div>
+<div id="c8" class="clip cap" data-start="20.063" data-duration="2.251" data-track-index="9"><span>a PIN, or a QR code.</span></div>
+<div id="c9" class="clip cap" data-start="22.779" data-duration="1.638" data-track-index="9"><span>No account needed.</span></div>
+<div id="c10" class="clip cap" data-start="24.967" data-duration="3.715" data-track-index="9"><span>Step one. Open Spark and sign in.</span></div>
+<div id="c11" class="clip cap" data-start="29.124" data-duration="4.078" data-track-index="9"><span>New here? Create your account in a few seconds.</span></div>
+<div id="c12" class="clip cap" data-start="33.222" data-duration="1.806" data-track-index="9"><span>Now pick an activity.</span></div>
+<div id="c13" class="clip cap" data-start="35.492" data-duration="3.224" data-track-index="9"><span>Timed Quiz gives every question a time limit.</span></div>
+<div id="c14" class="clip cap" data-start="39.194" data-duration="2.118" data-track-index="9"><span>Speed Quiz has no timer.</span></div>
+<div id="c15" class="clip cap" data-start="41.766" data-duration="2.635" data-track-index="9"><span>The first correct answer wins the round.</span></div>
+<div id="c16" class="clip cap" data-start="44.867" data-duration="3.357" data-track-index="9"><span>And Word Cloud collects a word from everyone.</span></div>
+<div id="c17" class="clip cap" data-start="48.774" data-duration="3.139" data-track-index="9"><span>Step two. Write your questions.</span></div>
+<div id="c18" class="clip cap" data-start="52.330" data-duration="1.160" data-track-index="9"><span>Type the question,</span></div>
+<div id="c19" class="clip cap" data-start="53.460" data-duration="1.950" data-track-index="9"><span>and up to four answers.</span></div>
+<div id="c20" class="clip cap" data-start="55.430" data-duration="2.479" data-track-index="9"><span>Tap the letter of the correct answer.</span></div>
+<div id="c21" class="clip cap" data-start="58.373" data-duration="1.172" data-track-index="9"><span>Choose the timer,</span></div>
+<div id="c22" class="clip cap" data-start="59.515" data-duration="2.494" data-track-index="9"><span>add a short explanation if you like,</span></div>
+<div id="c23" class="clip cap" data-start="61.979" data-duration="0.977" data-track-index="9"><span>and save.</span></div>
+<div id="c24" class="clip cap" data-start="63.506" data-duration="3.201" data-track-index="9"><span>Step three. Already have your questions</span></div>
+<div id="c25" class="clip cap" data-start="66.677" data-duration="1.206" data-track-index="9"><span>in a spreadsheet?</span></div>
+<div id="c26" class="clip cap" data-start="68.348" data-duration="3.540" data-track-index="9"><span>Import them. Select Import questions,</span></div>
+<div id="c27" class="clip cap" data-start="71.858" data-duration="2.539" data-track-index="9"><span>then Download CSV template.</span></div>
+<div id="c28" class="clip cap" data-start="74.417" data-duration="2.876" data-track-index="9"><span>Open it in Excel or Google Sheets.</span></div>
+<div id="c29" class="clip cap" data-start="77.732" data-duration="2.362" data-track-index="9"><span>Put one question in each row,</span></div>
+<div id="c30" class="clip cap" data-start="80.064" data-duration="1.590" data-track-index="9"><span>and keep the headings.</span></div>
+<div id="c31" class="clip cap" data-start="81.674" data-duration="2.804" data-track-index="9"><span>Fill answers A and B at least.</span></div>
+<div id="c32" class="clip cap" data-start="84.929" data-duration="1.497" data-track-index="9"><span>Under correct answer,</span></div>
+<div id="c33" class="clip cap" data-start="86.396" data-duration="1.325" data-track-index="9"><span>write the letter.</span></div>
+<div id="c34" class="clip cap" data-start="88.187" data-duration="1.376" data-track-index="9"><span>A, B, C,</span></div>
+<div id="c35" class="clip cap" data-start="89.533" data-duration="0.893" data-track-index="9"><span>or D.</span></div>
+<div id="c36" class="clip cap" data-start="90.446" data-duration="1.797" data-track-index="9"><span>For time, use ten,</span></div>
+<div id="c37" class="clip cap" data-start="92.213" data-duration="2.458" data-track-index="9"><span>twenty, thirty, forty-five,</span></div>
+<div id="c38" class="clip cap" data-start="94.641" data-duration="2.383" data-track-index="9"><span>sixty, or ninety seconds.</span></div>
+<div id="c39" class="clip cap" data-start="97.475" data-duration="2.323" data-track-index="9"><span>Or leave it blank for twenty.</span></div>
+<div id="c40" class="clip cap" data-start="99.818" data-duration="4.294" data-track-index="9"><span>Then save the sheet as a UTF-8 CSV file.</span></div>
+<div id="c41" class="clip cap" data-start="104.132" data-duration="1.280" data-track-index="9"><span>Back in Spark,</span></div>
+<div id="c42" class="clip cap" data-start="105.382" data-duration="1.725" data-track-index="9"><span>give your quiz a title,</span></div>
+<div id="c43" class="clip cap" data-start="107.077" data-duration="1.376" data-track-index="9"><span>choose the quiz type,</span></div>
+<div id="c44" class="clip cap" data-start="108.423" data-duration="1.530" data-track-index="9"><span>and pick your file.</span></div>
+<div id="c45" class="clip cap" data-start="110.344" data-duration="2.828" data-track-index="9"><span>Then select Review imported questions.</span></div>
+<div id="c46" class="clip cap" data-start="113.192" data-duration="2.446" data-track-index="9"><span>Check every question and answer,</span></div>
+<div id="c47" class="clip cap" data-start="115.608" data-duration="3.562" data-track-index="9"><span>then save. You can import up to one hundred</span></div>
+<div id="c48" class="clip cap" data-start="119.140" data-duration="1.746" data-track-index="9"><span>questions at a time.</span></div>
+<div id="c49" class="clip cap" data-start="121.436" data-duration="4.064" data-track-index="9"><span>Step four. Got a chapter as a PDF?</span></div>
+<div id="c50" class="clip cap" data-start="125.953" data-duration="1.569" data-track-index="9"><span>Open Import help,</span></div>
+<div id="c51" class="clip cap" data-start="127.492" data-duration="2.107" data-track-index="9"><span>and copy the ready-made prompt.</span></div>
+<div id="c52" class="clip cap" data-start="130.064" data-duration="2.013" data-track-index="9"><span>Paste it into ChatGPT,</span></div>
+<div id="c53" class="clip cap" data-start="132.047" data-duration="1.987" data-track-index="9"><span>along with your PDF.</span></div>
+<div id="c54" class="clip cap" data-start="134.054" data-duration="2.266" data-track-index="9"><span>Copy the CSV it gives you,</span></div>
+<div id="c55" class="clip cap" data-start="136.290" data-duration="1.484" data-track-index="9"><span>paste it into Spark,</span></div>
+<div id="c56" class="clip cap" data-start="137.744" data-duration="1.157" data-track-index="9"><span>and review it.</span></div>
+<div id="c57" class="clip cap" data-start="139.365" data-duration="2.626" data-track-index="9"><span>Always check the answers against your P</span></div>
+<div id="c58" class="clip cap" data-start="141.961" data-duration="0.905" data-track-index="9"><span>D F.</span></div>
+<div id="c59" class="clip cap" data-start="143.416" data-duration="3.211" data-track-index="9"><span>Step five. Invite your students.</span></div>
+<div id="c60" class="clip cap" data-start="147.068" data-duration="1.737" data-track-index="9"><span>Select Create game room,</span></div>
+<div id="c61" class="clip cap" data-start="148.775" data-duration="2.046" data-track-index="9"><span>then Copy class invite.</span></div>
+<div id="c62" class="clip cap" data-start="150.841" data-duration="2.662" data-track-index="9"><span>Paste the link in your YouTube Live chat,</span></div>
+<div id="c63" class="clip cap" data-start="153.473" data-duration="1.061" data-track-index="9"><span>and pin it.</span></div>
+<div id="c64" class="clip cap" data-start="154.986" data-duration="2.674" data-track-index="9"><span>Or show the PIN and the QR code on your</span></div>
+<div id="c65" class="clip cap" data-start="157.630" data-duration="0.905" data-track-index="9"><span>stream.</span></div>
+<div id="c66" class="clip cap" data-start="158.555" data-duration="2.782" data-track-index="9"><span>Students type the name you ask them to use,</span></div>
+<div id="c67" class="clip cap" data-start="161.307" data-duration="1.206" data-track-index="9"><span>and they&#x27;re in.</span></div>
+<div id="c68" class="clip cap" data-start="162.964" data-duration="1.905" data-track-index="9"><span>When everyone has joined,</span></div>
+<div id="c69" class="clip cap" data-start="164.839" data-duration="1.710" data-track-index="9"><span>select Start game.</span></div>
+<div id="c70" class="clip cap" data-start="167.099" data-duration="3.357" data-track-index="9"><span>Step six. While a question is live,</span></div>
+<div id="c71" class="clip cap" data-start="170.426" data-duration="1.590" data-track-index="9"><span>you&#x27;re in control.</span></div>
+<div id="c72" class="clip cap" data-start="172.422" data-duration="1.111" data-track-index="9"><span>Pause the timer,</span></div>
+<div id="c73" class="clip cap" data-start="173.503" data-duration="1.605" data-track-index="9"><span>add fifteen seconds,</span></div>
+<div id="c74" class="clip cap" data-start="175.078" data-duration="2.083" data-track-index="9"><span>or reveal the answer early.</span></div>
+<div id="c75" class="clip cap" data-start="177.181" data-duration="1.890" data-track-index="9"><span>Then share your screen.</span></div>
+<div id="c76" class="clip cap" data-start="179.499" data-duration="2.563" data-track-index="9"><span>Spark shows how the class answered,</span></div>
+<div id="c77" class="clip cap" data-start="182.047" data-duration="2.578" data-track-index="9"><span>so you can talk about the most common wrong</span></div>
+<div id="c78" class="clip cap" data-start="184.595" data-duration="2.155" data-track-index="9"><span>answer before you move on.</span></div>
+<div id="c79" class="clip cap" data-start="186.770" data-duration="2.338" data-track-index="9"><span>Show the leaderboard to keep the energy</span></div>
+<div id="c80" class="clip cap" data-start="189.078" data-duration="0.688" data-track-index="9"><span>up.</span></div>
+<div id="c81" class="clip cap" data-start="189.786" data-duration="1.184" data-track-index="9"><span>In a Speed Quiz,</span></div>
+<div id="c82" class="clip cap" data-start="190.940" data-duration="1.518" data-track-index="9"><span>there&#x27;s no timer.</span></div>
+<div id="c83" class="clip cap" data-start="192.897" data-duration="3.345" data-track-index="9"><span>Students can try again after a wrong answer,</span></div>
+<div id="c84" class="clip cap" data-start="196.299" data-duration="2.494" data-track-index="9"><span>and the first correct answer wins a thousand</span></div>
+<div id="c85" class="clip cap" data-start="198.763" data-duration="0.880" data-track-index="9"><span>points.</span></div>
+<div id="c86" class="clip cap" data-start="199.663" data-duration="3.189" data-track-index="9"><span>A Word Cloud shows the whole class&#x27;s answers.</span></div>
+<div id="c87" class="clip cap" data-start="203.279" data-duration="2.482" data-track-index="9"><span>The more students give the same answer,</span></div>
+<div id="c88" class="clip cap" data-start="205.731" data-duration="1.470" data-track-index="9"><span>the bigger it gets.</span></div>
+<div id="c89" class="clip cap" data-start="207.751" data-duration="2.540" data-track-index="9"><span>Step seven. At the end,</span></div>
+<div id="c90" class="clip cap" data-start="210.261" data-duration="2.035" data-track-index="9"><span>you get the final standings.</span></div>
+<div id="c91" class="clip cap" data-start="212.725" data-duration="3.119" data-track-index="9"><span>Download the results as a CSV for your</span></div>
+<div id="c92" class="clip cap" data-start="215.814" data-duration="1.037" data-track-index="9"><span>records.</span></div>
+<div id="c93" class="clip cap" data-start="216.871" data-duration="3.766" data-track-index="9"><span>One tip. Names and answers can appear on</span></div>
+<div id="c94" class="clip cap" data-start="220.607" data-duration="3.071" data-track-index="9"><span>your stream, so ask students to keep personal</span></div>
+<div id="c95" class="clip cap" data-start="223.648" data-duration="1.217" data-track-index="9"><span>details out.</span></div>
+<div id="c96" class="clip cap" data-start="225.415" data-duration="4.235" data-track-index="9"><span>That&#x27;s Spark. Try it in your next live class,</span></div>
+<div id="c97" class="clip cap" data-start="229.620" data-duration="3.674" data-track-index="9"><span>at spark.myst.international.</span></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.set("#win", { opacity: 0 }, 0); tl.set("#phone", { opacity: 0 }, 0); tl.set("#cam", { x: 0, y: 0, scale: 1 }, 0);
+tl.fromTo("#c0 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},0.850);
+tl.fromTo("#c1 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},3.240);
+tl.fromTo("#c2 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},5.824);
+tl.fromTo("#c3 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},6.965);
+tl.fromTo("#c4 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},8.299);
+tl.fromTo("#c5 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},12.132);
+tl.fromTo("#c6 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},15.053);
+tl.fromTo("#c7 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},19.210);
+tl.fromTo("#c8 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},20.063);
+tl.fromTo("#c9 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},22.779);
+tl.fromTo("#c10 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},24.967);
+tl.fromTo("#c11 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},29.124);
+tl.fromTo("#c12 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},33.222);
+tl.fromTo("#c13 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},35.492);
+tl.fromTo("#c14 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},39.194);
+tl.fromTo("#c15 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},41.766);
+tl.fromTo("#c16 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},44.867);
+tl.fromTo("#c17 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},48.774);
+tl.fromTo("#c18 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},52.330);
+tl.fromTo("#c19 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},53.460);
+tl.fromTo("#c20 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},55.430);
+tl.fromTo("#c21 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},58.373);
+tl.fromTo("#c22 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},59.515);
+tl.fromTo("#c23 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},61.979);
+tl.fromTo("#c24 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},63.506);
+tl.fromTo("#c25 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},66.677);
+tl.fromTo("#c26 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},68.348);
+tl.fromTo("#c27 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},71.858);
+tl.fromTo("#c28 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},74.417);
+tl.fromTo("#c29 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},77.732);
+tl.fromTo("#c30 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},80.064);
+tl.fromTo("#c31 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},81.674);
+tl.fromTo("#c32 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},84.929);
+tl.fromTo("#c33 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},86.396);
+tl.fromTo("#c34 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},88.187);
+tl.fromTo("#c35 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},89.533);
+tl.fromTo("#c36 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},90.446);
+tl.fromTo("#c37 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},92.213);
+tl.fromTo("#c38 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},94.641);
+tl.fromTo("#c39 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},97.475);
+tl.fromTo("#c40 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},99.818);
+tl.fromTo("#c41 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},104.132);
+tl.fromTo("#c42 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},105.382);
+tl.fromTo("#c43 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},107.077);
+tl.fromTo("#c44 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},108.423);
+tl.fromTo("#c45 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},110.344);
+tl.fromTo("#c46 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},113.192);
+tl.fromTo("#c47 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},115.608);
+tl.fromTo("#c48 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},119.140);
+tl.fromTo("#c49 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},121.436);
+tl.fromTo("#c50 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},125.953);
+tl.fromTo("#c51 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},127.492);
+tl.fromTo("#c52 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},130.064);
+tl.fromTo("#c53 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},132.047);
+tl.fromTo("#c54 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},134.054);
+tl.fromTo("#c55 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},136.290);
+tl.fromTo("#c56 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},137.744);
+tl.fromTo("#c57 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},139.365);
+tl.fromTo("#c58 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},141.961);
+tl.fromTo("#c59 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},143.416);
+tl.fromTo("#c60 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},147.068);
+tl.fromTo("#c61 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},148.775);
+tl.fromTo("#c62 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},150.841);
+tl.fromTo("#c63 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},153.473);
+tl.fromTo("#c64 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},154.986);
+tl.fromTo("#c65 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},157.630);
+tl.fromTo("#c66 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},158.555);
+tl.fromTo("#c67 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},161.307);
+tl.fromTo("#c68 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},162.964);
+tl.fromTo("#c69 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},164.839);
+tl.fromTo("#c70 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},167.099);
+tl.fromTo("#c71 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},170.426);
+tl.fromTo("#c72 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},172.422);
+tl.fromTo("#c73 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},173.503);
+tl.fromTo("#c74 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},175.078);
+tl.fromTo("#c75 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},177.181);
+tl.fromTo("#c76 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},179.499);
+tl.fromTo("#c77 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},182.047);
+tl.fromTo("#c78 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},184.595);
+tl.fromTo("#c79 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},186.770);
+tl.fromTo("#c80 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},189.078);
+tl.fromTo("#c81 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},189.786);
+tl.fromTo("#c82 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},190.940);
+tl.fromTo("#c83 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},192.897);
+tl.fromTo("#c84 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},196.299);
+tl.fromTo("#c85 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},198.763);
+tl.fromTo("#c86 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},199.663);
+tl.fromTo("#c87 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},203.279);
+tl.fromTo("#c88 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},205.731);
+tl.fromTo("#c89 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},207.751);
+tl.fromTo("#c90 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},210.261);
+tl.fromTo("#c91 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},212.725);
+tl.fromTo("#c92 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},215.814);
+tl.fromTo("#c93 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},216.871);
+tl.fromTo("#c94 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},220.607);
+tl.fromTo("#c95 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},223.648);
+tl.fromTo("#c96 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},225.415);
+tl.fromTo("#c97 span",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.16,ease:"power3.out"},229.620);
+tl.set("#hook",{opacity:1},0);
+tl.set("#hk-player",{opacity:1},0);
+tl.fromTo("#hk-chat",{opacity:0,x:60,filter:"blur(12px)"},{opacity:1,x:0,filter:"blur(0px)",duration:.6,ease:"expo.out"},0.2);
+tl.fromTo("#hk-flow",{y:520},{y:-1278,duration:6.71,ease:"power2.in"},0.3);
+tl.to("#hk-chat .list",{filter:"blur(3px)",duration:.6},3.290);
+tl.to("#hk-chat",{opacity:0,scale:.95,filter:"blur(10px)",duration:.3,ease:"power3.in"},6.765);
+tl.fromTo("#hk-bars",{opacity:0,scale:1.04},{opacity:1,scale:1,duration:.4,ease:"expo.out"},7.015);
+tl.fromTo("#hk-bars .bar2:nth-child(1) .fill",{width:0},{width:"72.7%",duration:.7,ease:"power3.out"},7.265);
+tl.fromTo("#hk-bars .bar2:nth-child(1)",{opacity:0,x:30},{opacity:1,x:0,duration:.35,ease:"expo.out"},7.115);
+tl.fromTo("#hk-bars .bar2:nth-child(2) .fill",{width:0},{width:"18.2%",duration:.7,ease:"power3.out"},7.385);
+tl.fromTo("#hk-bars .bar2:nth-child(2)",{opacity:0,x:30},{opacity:1,x:0,duration:.35,ease:"expo.out"},7.215);
+tl.fromTo("#hk-bars .bar2:nth-child(3) .fill",{width:0},{width:"9.1%",duration:.7,ease:"power3.out"},7.505);
+tl.fromTo("#hk-bars .bar2:nth-child(3)",{opacity:0,x:30},{opacity:1,x:0,duration:.35,ease:"expo.out"},7.315);
+tl.fromTo("#hk-bars .bar2:nth-child(4) .fill",{width:0},{width:"0.0%",duration:.7,ease:"power3.out"},7.625);
+tl.fromTo("#hk-bars .bar2:nth-child(4)",{opacity:0,x:30},{opacity:1,x:0,duration:.35,ease:"expo.out"},7.415);
+tl.fromTo("#hk-bars .bar2:nth-child(2)",{boxShadow:"0 0 0 0 #ff8884"},{boxShadow:"0 0 0 8px #ff8884",duration:.3,yoyo:true,repeat:1},8.554);
+tl.fromTo("#hk-wm",{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:.35,ease:"power3.out"},9.446);
+tl.to("#hook",{opacity:0,filter:"blur(10px)",duration:.3,ease:"power3.in"},11.432);
+tl.fromTo("#ic0",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},14.596);
+tl.fromTo("#ic1",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},17.563);
+tl.fromTo("#ic2",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},19.462);
+tl.fromTo("#ic3",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},20.123);
+tl.fromTo("#ic4",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},21.121);
+tl.fromTo("#ic5",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},22.779);
+tl.to("#intro .chip",{opacity:0,y:20,duration:.25,stagger:.03,ease:"power3.in"},24.167);
+tl.fromTo("#chap1",{clipPath:"circle(0% at 50% 50%)"},{clipPath:"circle(75% at 50% 50%)",duration:.5,ease:"power3.inOut"},24.467);
+tl.fromTo("#chap1 .t",{opacity:0,filter:"blur(10px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"expo.out"},24.667);
+tl.fromTo("#chap1 .num",{opacity:0},{opacity:1,duration:.3},24.617);
+tl.to("#chap1",{clipPath:"circle(0% at 50% 50%)",duration:.4,ease:"power3.in"},26.567);
+tl.fromTo("#chap2",{clipPath:"circle(0% at 50% 50%)"},{clipPath:"circle(75% at 50% 50%)",duration:.5,ease:"power3.inOut"},48.274);
+tl.fromTo("#chap2 .t",{opacity:0,filter:"blur(10px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"expo.out"},48.474);
+tl.fromTo("#chap2 .num",{opacity:0},{opacity:1,duration:.3},48.424);
+tl.to("#chap2",{clipPath:"circle(0% at 50% 50%)",duration:.4,ease:"power3.in"},50.374);
+tl.fromTo("#chap3",{clipPath:"circle(0% at 50% 50%)"},{clipPath:"circle(75% at 50% 50%)",duration:.5,ease:"power3.inOut"},63.006);
+tl.fromTo("#chap3 .t",{opacity:0,filter:"blur(10px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"expo.out"},63.206);
+tl.fromTo("#chap3 .num",{opacity:0},{opacity:1,duration:.3},63.156);
+tl.to("#chap3",{clipPath:"circle(0% at 50% 50%)",duration:.4,ease:"power3.in"},65.106);
+tl.fromTo("#chap4",{clipPath:"circle(0% at 50% 50%)"},{clipPath:"circle(75% at 50% 50%)",duration:.5,ease:"power3.inOut"},120.936);
+tl.fromTo("#chap4 .t",{opacity:0,filter:"blur(10px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"expo.out"},121.136);
+tl.fromTo("#chap4 .num",{opacity:0},{opacity:1,duration:.3},121.086);
+tl.to("#chap4",{clipPath:"circle(0% at 50% 50%)",duration:.4,ease:"power3.in"},123.036);
+tl.fromTo("#chap5",{clipPath:"circle(0% at 50% 50%)"},{clipPath:"circle(75% at 50% 50%)",duration:.5,ease:"power3.inOut"},142.916);
+tl.fromTo("#chap5 .t",{opacity:0,filter:"blur(10px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"expo.out"},143.116);
+tl.fromTo("#chap5 .num",{opacity:0},{opacity:1,duration:.3},143.066);
+tl.to("#chap5",{clipPath:"circle(0% at 50% 50%)",duration:.4,ease:"power3.in"},145.016);
+tl.fromTo("#chap6",{clipPath:"circle(0% at 50% 50%)"},{clipPath:"circle(75% at 50% 50%)",duration:.5,ease:"power3.inOut"},166.599);
+tl.fromTo("#chap6 .t",{opacity:0,filter:"blur(10px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"expo.out"},166.799);
+tl.fromTo("#chap6 .num",{opacity:0},{opacity:1,duration:.3},166.749);
+tl.to("#chap6",{clipPath:"circle(0% at 50% 50%)",duration:.4,ease:"power3.in"},168.699);
+tl.fromTo("#chap7",{clipPath:"circle(0% at 50% 50%)"},{clipPath:"circle(75% at 50% 50%)",duration:.5,ease:"power3.inOut"},207.251);
+tl.fromTo("#chap7 .t",{opacity:0,filter:"blur(10px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"expo.out"},207.451);
+tl.fromTo("#chap7 .num",{opacity:0},{opacity:1,duration:.3},207.401);
+tl.to("#chap7",{clipPath:"circle(0% at 50% 50%)",duration:.4,ease:"power3.in"},209.351);
+tl.set("#sheetg",{opacity:1},74.117); tl.set("#sheetg",{opacity:0},104.122);
+tl.fromTo("#sheet",{opacity:0,scale:.3,x:-380,y:-300,filter:"blur(12px)"},{opacity:1,scale:1,x:0,y:0,filter:"blur(0px)",duration:.6,ease:"expo.out"},74.117);
+tl.fromTo("#grid .row",{opacity:0,y:14},{opacity:1,y:0,duration:.35,stagger:.08,ease:"expo.out"},74.417);
+tl.fromTo("#hlrow",{opacity:0},{opacity:1,duration:.2},77.899);
+tl.to("#hlrow",{y:96,duration:.28,ease:"power2.inOut"},78.569);
+tl.to("#hlrow",{y:192,duration:.28,ease:"power2.inOut"},78.889);
+tl.to("#hlrow",{y:288,duration:.28,ease:"power2.inOut"},79.209);
+tl.fromTo("#onerow",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},77.999);
+tl.to("#hlrow,#onerow",{opacity:0,duration:.2},80.205);
+tl.fromTo("#hlhead",{opacity:0},{opacity:1,duration:.25},80.487);
+tl.fromTo("#keephd",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},80.587);
+tl.to("#hlhead,#keephd",{opacity:0,duration:.2},81.604);
+tl.fromTo("#hlab",{opacity:0},{opacity:1,duration:.25},81.949);
+tl.to("#hlab",{opacity:0,duration:.2},85.092);
+tl.fromTo("#hlcor",{opacity:0},{opacity:1,duration:.25},85.192);
+tl.fromTo("#letters .lt:nth-child(1)",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},88.187);
+tl.fromTo("#letters .lt:nth-child(2)",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},88.535);
+tl.fromTo("#letters .lt:nth-child(3)",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},88.968);
+tl.fromTo("#letters .lt:nth-child(4)",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},89.749);
+tl.to("#letters .lt,#hlcor",{opacity:0,y:10,duration:.2,stagger:.03},90.326);
+tl.fromTo("#hltime",{opacity:0},{opacity:1,duration:.25},90.672);
+tl.fromTo("#times .tp:nth-child(1)",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},91.588);
+tl.fromTo("#times .tp:nth-child(2)",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},92.213);
+tl.fromTo("#times .tp:nth-child(3)",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},92.970);
+tl.fromTo("#times .tp:nth-child(4)",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},93.655);
+tl.fromTo("#times .tp:nth-child(5)",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},94.641);
+tl.fromTo("#times .tp:nth-child(6)",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},95.674);
+tl.to("#hltime",{opacity:0,duration:.2},98.031);
+tl.fromTo("#hlblank",{opacity:0},{opacity:1,duration:.2},98.131);
+tl.fromTo("#times .tp:nth-child(7)",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},98.880);
+tl.to("#hlblank",{opacity:0,duration:.2},99.648);
+tl.to("#sheet",{opacity:.25,scale:.97,filter:"blur(4px)",duration:.35,ease:"power2.out"},99.694);
+tl.fromTo("#savecard",{opacity:0,y:40},{opacity:1,y:0,duration:.45,ease:"expo.out"},99.794);
+tl.fromTo("#utf",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},101.501);
+tl.set("#aig",{opacity:1},130.064); tl.set("#aig",{opacity:0},135.750);
+tl.fromTo("#ai",{opacity:0,y:30,scale:0.96,filter:"blur(10px)"},{opacity:1,y:0,scale:1,filter:"blur(0px)",duration:0.45,ease:"expo.out"},130.064);
+tl.to("#ai",{opacity:0,scale:.98,filter:"blur(8px)",duration:0.3,ease:"power3.in"},135.440);
+tl.fromTo("#pdfc",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},132.875);
+tl.fromTo("#ub",{opacity:0,y:20},{opacity:1,y:0,duration:.4,ease:"expo.out"},130.414);
+tl.fromTo("#ab",{opacity:0,y:20},{opacity:1,y:0,duration:.4,ease:"expo.out"},133.204);
+tl.fromTo("#abt",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.0,ease:"none"},133.404);
+tl.fromTo("#cpy",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},135.398);
+tl.set("#chk",{opacity:1},139.315); tl.set("#chk",{opacity:0},142.876);
+tl.fromTo("#chk .card",{opacity:0,y:30,scale:0.96,filter:"blur(10px)"},{opacity:1,y:0,scale:1,filter:"blur(0px)",duration:0.45,ease:"expo.out"},139.315);
+tl.to("#chk .card",{opacity:0,scale:.98,filter:"blur(8px)",duration:0.3,ease:"power3.in"},142.566);
+tl.set("#pcg",{opacity:1},150.591); tl.set("#pcg",{opacity:0},154.846);
+tl.fromTo("#pin-chat",{opacity:0,y:30,scale:0.96,filter:"blur(10px)"},{opacity:1,y:0,scale:1,filter:"blur(0px)",duration:0.45,ease:"expo.out"},150.591);
+tl.to("#pin-chat",{opacity:0,scale:.98,filter:"blur(8px)",duration:0.3,ease:"power3.in"},154.536);
+tl.fromTo("#pit",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:.9,ease:"none"},150.891);
+tl.to("#pit",{opacity:0,duration:.1},152.934); tl.fromTo("#mine",{opacity:0,y:14},{opacity:1,y:0,duration:.3,ease:"expo.out"},152.934);
+tl.fromTo("#pinbar",{opacity:0,y:-20},{opacity:1,y:0,duration:.4,ease:"back.out(1.6)"},153.690);
+tl.to("#pin-list",{y:110,duration:.4,ease:"power2.inOut"},153.690);
+tl.set("#prg",{opacity:1},216.621); tl.set("#prg",{opacity:0},224.875);
+tl.fromTo("#priv",{opacity:0,y:30,scale:0.96,filter:"blur(10px)"},{opacity:1,y:0,scale:1,filter:"blur(0px)",duration:0.45,ease:"expo.out"},216.621);
+tl.to("#priv",{opacity:0,scale:.98,filter:"blur(8px)",duration:0.3,ease:"power3.in"},224.565);
+tl.fromTo("#priv .shield",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.5,ease:"back.out(1.7)"},216.821);
+tl.set("#outro",{opacity:1},225.065);
+tl.fromTo("#outro .wm",{opacity:0,scale:1.08,filter:"blur(14px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.6,ease:"expo.out"},225.065);
+tl.fromTo("#outro .url",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:.35,ease:"power3.out"},225.762);
+tl.fromTo("#outro .qr",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},225.962);
+tl.fromTo("#outro .feat .chip",{opacity:0,y:20},{opacity:1,y:0,duration:.4,stagger:.1,ease:"expo.out"},232.594);
+tl.fromTo("#win",{opacity:0,scale:.94,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},11.882);
+tl.to("#win",{opacity:0,scale:.97,filter:"blur(8px)",duration:.25,ease:"power3.in"},24.292);
+tl.fromTo("#win",{opacity:0,scale:.94,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},24.817);
+tl.to("#win",{opacity:0,scale:.97,filter:"blur(8px)",duration:.25,ease:"power3.in"},48.099);
+tl.fromTo("#win",{opacity:0,scale:.94,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},48.624);
+tl.to("#win",{opacity:0,scale:.97,filter:"blur(8px)",duration:.25,ease:"power3.in"},62.831);
+tl.fromTo("#win",{opacity:0,scale:.94,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},63.356);
+tl.to("#win",{opacity:0,scale:.97,filter:"blur(8px)",duration:.25,ease:"power3.in"},74.147);
+tl.fromTo("#win",{opacity:0,scale:.94,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},103.882);
+tl.to("#win",{opacity:0,scale:.97,filter:"blur(8px)",duration:.25,ease:"power3.in"},120.761);
+tl.fromTo("#win",{opacity:0,scale:.94,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},121.286);
+tl.to("#win",{opacity:0,scale:.97,filter:"blur(8px)",duration:.25,ease:"power3.in"},129.764);
+tl.fromTo("#win",{opacity:0,scale:.94,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},135.740);
+tl.to("#win",{opacity:0,scale:.97,filter:"blur(8px)",duration:.25,ease:"power3.in"},139.065);
+tl.fromTo("#win",{opacity:0,scale:.94,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},143.266);
+tl.to("#win",{opacity:0,scale:.97,filter:"blur(8px)",duration:.25,ease:"power3.in"},150.621);
+tl.fromTo("#win",{opacity:0,scale:.94,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},154.836);
+tl.to("#win",{opacity:0,scale:.97,filter:"blur(8px)",duration:.25,ease:"power3.in"},166.424);
+tl.fromTo("#win",{opacity:0,scale:.94,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},166.949);
+tl.to("#win",{opacity:0,scale:.97,filter:"blur(8px)",duration:.25,ease:"power3.in"},207.076);
+tl.fromTo("#win",{opacity:0,scale:.94,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},207.601);
+tl.to("#win",{opacity:0,scale:.97,filter:"blur(8px)",duration:.25,ease:"power3.in"},216.651);
+tl.fromTo("#phone",{opacity:0,x:120},{opacity:1,x:0,duration:.55,ease:"expo.out"},15.891);
+tl.to("#win",{x:-205,duration:.55,ease:"power2.inOut"},15.891);
+tl.to("#phone",{opacity:0,x:80,duration:.3,ease:"power3.in"},24.242);
+tl.to("#win",{x:0,duration:.45,ease:"power2.inOut"},24.242);
+tl.fromTo("#phone",{opacity:0,x:120},{opacity:1,x:0,duration:.55,ease:"expo.out"},158.485);
+tl.to("#win",{x:-205,duration:.55,ease:"power2.inOut"},158.485);
+tl.to("#phone",{opacity:0,x:80,duration:.3,ease:"power3.in"},166.374);
+tl.to("#win",{x:0,duration:.45,ease:"power2.inOut"},166.374);
+tl.fromTo("#phone",{opacity:0,x:120},{opacity:1,x:0,duration:.55,ease:"expo.out"},167.149);
+tl.to("#win",{x:-205,duration:.55,ease:"power2.inOut"},167.149);
+tl.to("#phone",{opacity:0,x:80,duration:.3,ease:"power3.in"},176.208);
+tl.to("#win",{x:0,duration:.45,ease:"power2.inOut"},176.208);
+tl.fromTo("#phone",{opacity:0,x:120},{opacity:1,x:0,duration:.55,ease:"expo.out"},189.816);
+tl.to("#win",{x:-205,duration:.55,ease:"power2.inOut"},189.816);
+tl.to("#phone",{opacity:0,x:80,duration:.3,ease:"power3.in"},199.343);
+tl.to("#win",{x:0,duration:.45,ease:"power2.inOut"},199.343);
+tl.to("#cam",{x:-252.0,y:0,scale:1.35,duration:0.01,ease:"power2.inOut"},11.882);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},25.217);
+tl.to("#cam",{x:-648.0,y:-225.4,scale:1.45,duration:0.8,ease:"power2.inOut"},28.774);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.6,ease:"power2.inOut"},33.052);
+tl.to("#cam",{x:0,y:0,scale:1.6,duration:0.7,ease:"power2.inOut"},35.192);
+tl.to("#cam",{x:-431.9,y:0,scale:1.6,duration:0.7,ease:"power2.inOut"},38.894);
+tl.to("#cam",{x:-864.0,y:0,scale:1.6,duration:0.7,ease:"power2.inOut"},44.783);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},47.474);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},48.824);
+tl.to("#cam",{x:-324.0,y:-51.2,scale:1.45,duration:0.8,ease:"power2.inOut"},51.980);
+tl.to("#cam",{x:-360.0,y:-405.0,scale:1.5,duration:0.8,ease:"power2.inOut"},53.563);
+tl.to("#cam",{x:-360.0,y:-367.2,scale:1.5,duration:0.8,ease:"power2.inOut"},58.023);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},61.745);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},63.556);
+tl.to("#cam",{x:-70.4,y:-74.7,scale:1.6,duration:0.8,ease:"power2.inOut"},71.672);
+tl.to("#cam",{x:-360.0,y:-405.0,scale:1.5,duration:0.01,ease:"power2.inOut"},103.882);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},112.922);
+tl.to("#cam",{x:-864.0,y:-134.7,scale:1.6,duration:0.8,ease:"power2.inOut"},117.339);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},121.486);
+tl.to("#cam",{x:-396.0,y:-297.2,scale:1.55,duration:0.8,ease:"power2.inOut"},127.158);
+tl.to("#cam",{x:-360.0,y:-402.5,scale:1.5,duration:0.01,ease:"power2.inOut"},135.740);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},138.298);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},143.466);
+tl.to("#cam",{x:-288.0,y:0,scale:1.4,duration:0.8,ease:"power2.inOut"},148.561);
+tl.to("#cam",{x:-246.0,y:0,scale:1.6,duration:0.01,ease:"power2.inOut"},154.836);
+tl.to("#cam",{x:-864.0,y:0,scale:1.6,duration:0.8,ease:"power2.inOut"},156.106);
+tl.to("#cam",{x:-34.7,y:0,scale:1.25,duration:0.01,ease:"power2.inOut"},158.485);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},164.958);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},167.149);
+tl.to("#cam",{x:-864.0,y:0,scale:1.6,duration:0.8,ease:"power2.inOut"},171.972);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},175.808);
+tl.to("#cam",{x:-864.0,y:-60.6,scale:1.6,duration:0.8,ease:"power2.inOut"},183.488);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},186.200);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},199.643);
+tl.to("#cam",{x:-432.0,y:-347.6,scale:1.6,duration:0.8,ease:"power2.inOut"},202.813);
+tl.to("#cam",{x:0,y:0,scale:1,duration:0.8,ease:"power2.inOut"},207.801);
+tl.to("#cam",{x:-306.7,y:-486.0,scale:1.6,duration:0.8,ease:"power2.inOut"},212.175);
+tl.set({}, {}, 235.69);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

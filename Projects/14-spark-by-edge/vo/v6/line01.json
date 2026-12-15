@@ -1,0 +1,58 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "Online classൽ ആരും മിണ്ടുന്നില്ലേ?",
+ "words": [
+  {
+   "text": "Online",
+   "start": 0.14,
+   "end": 0.52,
+   "type": "word",
+   "logprob": -0.49
+  },
+  {
+   "text": " ",
+   "start": 0.52,
+   "end": 0.58,
+   "type": "spacing",
+   "logprob": -0.6
+  },
+  {
+   "text": "classൽ",
+   "start": 0.58,
+   "end": 1.06,
+   "type": "word",
+   "logprob": -0.65
+  },
+  {
+   "text": " ",
+   "start": 1.06,
+   "end": 1.48,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "ആരും",
+   "start": 1.48,
+   "end": 1.8,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.8,
+   "end": 1.88,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "മിണ്ടുന്നില്ലേ?",
+   "start": 1.88,
+   "end": 2.52,
+   "type": "word",
+   "logprob": 0.0
+  }
+ ],
+ "transcription_id": "jOtbpSgDnbsb5OOQqgtG",
+ "audio_duration_secs": 2.56
+}

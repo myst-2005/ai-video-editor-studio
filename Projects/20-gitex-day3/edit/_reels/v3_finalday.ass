@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kick,Segoe UI,38,&H00F98205&,&H00F98205&,&H00101010&,&H80000000&,-1,0,0,0,100,100,6,0,1,0,0,8,60,60,0,1
+Style: Hook,Segoe UI Black,92,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H90000000&,-1,0,0,0,100,100,0,0,1,0,6,8,50,50,0,1
+Style: Cap,Segoe UI,62,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&HA0000000&,-1,0,0,0,100,100,0,0,1,3,4,8,70,70,0,1
+Style: End,Segoe UI Black,100,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H90000000&,-1,0,0,0,100,100,0,0,1,0,6,5,60,60,0,1
+Style: EndS,Segoe UI,48,&H00FFFFFF&,&H00FFFFFF&,&H00101010&,&H90000000&,-1,0,0,0,100,100,2,0,1,0,4,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.00,0:16:39.00,Kick,,0,0,0,,{\pos(540,214)}GITEX 2026  ·  DUBAI  ·  FINAL DAY
+Dialogue: 5,0:00:00.00,0:16:39.00,Hook,,0,0,0,,{\pos(540,262)\t(0,180,\fscx100\fscy100)\fscx108\fscy108}GITEX final day was WILD
+Dialogue: 4,0:00:00.03,0:00:02.17,Cap,,0,0,0,,{\pos(540,1520)\fad(60,60)}5,049 Mbps download?!
+Dialogue: 4,0:00:02.23,0:00:04.10,Cap,,0,0,0,,{\pos(540,1520)\fad(60,60)}Okay, this is so crazy!
+Dialogue: 4,0:00:04.16,0:00:06.57,Cap,,0,0,0,,{\pos(540,1520)\fad(60,60)}An electric air taxi.
+Dialogue: 4,0:00:06.63,0:00:09.64,Cap,,0,0,0,,{\pos(540,1520)\fad(60,60)}We just took the ticket!
+Dialogue: 4,0:00:09.70,0:00:14.77,Cap,,0,0,0,,{\pos(540,1520)\fad(60,60)}A screen you can see right through.
+Dialogue: 4,0:00:16.60,0:00:19.87,Cap,,0,0,0,,{\pos(540,1520)\fad(60,60)}You can open your eyes. You can touch the snow.
+Dialogue: 6,0:00:20.02,0:00:22.50,End,,0,0,0,,{\pos(540,860)\fad(200,0)}Full vlog\Non {\c&H00F98205&}YouTube
+Dialogue: 6,0:00:20.30,0:00:22.50,EndS,,0,0,0,,{\pos(540,1120)\fad(200,0)}link in bio

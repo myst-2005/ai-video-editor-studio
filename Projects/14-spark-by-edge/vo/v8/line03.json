@@ -1,0 +1,142 @@
+{
+ "language_code": "eng",
+ "language_probability": 1.0,
+ "text": "Step one: in Claude, open Connectors and add Spark Classroom.",
+ "words": [
+  {
+   "text": "Step",
+   "start": 0.12,
+   "end": 0.42,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.42,
+   "end": 0.5,
+   "type": "spacing",
+   "logprob": -0.28
+  },
+  {
+   "text": "one:",
+   "start": 0.5,
+   "end": 0.66,
+   "type": "word",
+   "logprob": -0.36
+  },
+  {
+   "text": " ",
+   "start": 0.66,
+   "end": 0.94,
+   "type": "spacing",
+   "logprob": -0.58
+  },
+  {
+   "text": "in",
+   "start": 0.94,
+   "end": 1.04,
+   "type": "word",
+   "logprob": -0.58
+  },
+  {
+   "text": " ",
+   "start": 1.04,
+   "end": 1.12,
+   "type": "spacing",
+   "logprob": -0.3
+  },
+  {
+   "text": "Claude,",
+   "start": 1.12,
+   "end": 1.44,
+   "type": "word",
+   "logprob": -0.26
+  },
+  {
+   "text": " ",
+   "start": 1.44,
+   "end": 1.72,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "open",
+   "start": 1.72,
+   "end": 1.94,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.94,
+   "end": 2.02,
+   "type": "spacing",
+   "logprob": -0.2
+  },
+  {
+   "text": "Connectors",
+   "start": 2.02,
+   "end": 2.6,
+   "type": "word",
+   "logprob": -0.14
+  },
+  {
+   "text": " ",
+   "start": 2.6,
+   "end": 2.8,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "and",
+   "start": 2.8,
+   "end": 2.96,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.96,
+   "end": 3.02,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "add",
+   "start": 3.02,
+   "end": 3.24,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.24,
+   "end": 3.3,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Spark",
+   "start": 3.3,
+   "end": 3.56,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.56,
+   "end": 3.6,
+   "type": "spacing",
+   "logprob": -0.09
+  },
+  {
+   "text": "Classroom.",
+   "start": 3.6,
+   "end": 4.019,
+   "type": "word",
+   "logprob": -0.09
+  }
+ ],
+ "transcription_id": "g7vBEuVJQeiJ0LmltoTg",
+ "audio_duration_secs": 4.04
+}

@@ -1,0 +1,217 @@
+{
+"clip": "IMG_0901",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 9.44,
+"text": "Guys, this is an auction of UAE, but the interesting thing is that this is completely AI generated.",
+"avg_logprob": -0.55,
+"no_speech_prob": 0.01,
+"words": [
+{
+"text": "Guys,",
+"start": 0.0,
+"end": 0.42,
+"p": 0.28
+},
+{
+"text": "this",
+"start": 0.52,
+"end": 1.4,
+"p": 0.8
+},
+{
+"text": "is",
+"start": 1.4,
+"end": 1.56,
+"p": 0.96
+},
+{
+"text": "an",
+"start": 1.56,
+"end": 1.66,
+"p": 0.37
+},
+{
+"text": "auction",
+"start": 1.66,
+"end": 2.2,
+"p": 0.6
+},
+{
+"text": "of",
+"start": 2.2,
+"end": 3.86,
+"p": 0.54
+},
+{
+"text": "UAE,",
+"start": 3.86,
+"end": 4.48,
+"p": 0.71
+},
+{
+"text": "but",
+"start": 5.0,
+"end": 5.92,
+"p": 0.67
+},
+{
+"text": "the",
+"start": 5.92,
+"end": 6.56,
+"p": 0.47
+},
+{
+"text": "interesting",
+"start": 6.56,
+"end": 6.96,
+"p": 0.89
+},
+{
+"text": "thing",
+"start": 6.96,
+"end": 7.2,
+"p": 0.75
+},
+{
+"text": "is",
+"start": 7.2,
+"end": 7.66,
+"p": 0.88
+},
+{
+"text": "that",
+"start": 7.66,
+"end": 7.8,
+"p": 0.74
+},
+{
+"text": "this",
+"start": 7.8,
+"end": 8.12,
+"p": 0.35
+},
+{
+"text": "is",
+"start": 8.12,
+"end": 8.26,
+"p": 0.88
+},
+{
+"text": "completely",
+"start": 8.26,
+"end": 8.7,
+"p": 0.65
+},
+{
+"text": "AI",
+"start": 8.7,
+"end": 9.06,
+"p": 0.75
+},
+{
+"text": "generated.",
+"start": 9.06,
+"end": 9.44,
+"p": 0.88
+}
+]
+},
+{
+"start": 12.22,
+"end": 19.12,
+"text": "Literally UAE has complete AI. So I think UAE has started to wipe coat.",
+"avg_logprob": -0.55,
+"no_speech_prob": 0.01,
+"words": [
+{
+"text": "Literally",
+"start": 12.22,
+"end": 12.98,
+"p": 0.17
+},
+{
+"text": "UAE",
+"start": 12.98,
+"end": 13.74,
+"p": 0.53
+},
+{
+"text": "has",
+"start": 13.74,
+"end": 13.84,
+"p": 0.64
+},
+{
+"text": "complete",
+"start": 13.84,
+"end": 14.12,
+"p": 0.33
+},
+{
+"text": "AI.",
+"start": 14.12,
+"end": 14.76,
+"p": 0.95
+},
+{
+"text": "So",
+"start": 15.12,
+"end": 15.88,
+"p": 0.74
+},
+{
+"text": "I",
+"start": 15.88,
+"end": 16.08,
+"p": 0.76
+},
+{
+"text": "think",
+"start": 16.08,
+"end": 16.36,
+"p": 0.99
+},
+{
+"text": "UAE",
+"start": 16.36,
+"end": 17.22,
+"p": 0.98
+},
+{
+"text": "has",
+"start": 17.22,
+"end": 17.26,
+"p": 0.53
+},
+{
+"text": "started",
+"start": 17.26,
+"end": 18.44,
+"p": 0.98
+},
+{
+"text": "to",
+"start": 18.44,
+"end": 18.7,
+"p": 0.98
+},
+{
+"text": "wipe",
+"start": 18.7,
+"end": 18.88,
+"p": 0.71
+},
+{
+"text": "coat.",
+"start": 18.88,
+"end": 19.12,
+"p": 0.19
+}
+]
+}
+]
+}

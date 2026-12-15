@@ -1,0 +1,136 @@
+{
+  "name": "TerraSmile_Aligners_9x16",
+  "format": "9:16",
+  "brand": {
+    "name": "Terra Smile",
+    "mark": "assets/real/logo_emblem.png"
+  },
+  "theme": {
+    "accent": "#0D79B7",
+    "dark": "#062B47",
+    "light": "#F3F8FA",
+    "ink": "#0A2A40",
+    "paper": "#E3EEF6"
+  },
+  "music": {
+    "synth": true,
+    "bpm": 100
+  },
+  "vo": {
+    "post": 0.2,
+    "hold": 1.6
+  },
+  "scenes": [
+    {
+      "type": "text",
+      "bg": "dark",
+      "vo": "പല്ലുകൾ നിരയല്ലാത്തതുകൊണ്ട് ചിരിക്കാൻ മടിയാണോ?",
+      "text": "Crooked teeth?|Shy to [smile?]",
+      "say": "പല്ലുകൾ, നിരയല്ലാത്തതുകൊണ്ട്, ചിരിക്കാൻ മടിയാണോ?"
+    },
+    {
+      "type": "ui",
+      "bg": "light",
+      "frame": "none",
+      "src": "assets/braces.png",
+      "width": 0.96,
+      "vo": "കമ്പി ഇട്ടുള്ള ചികിത്സ ഇഷ്ടമല്ലേ?",
+      "text": "Don't want|metal [braces?]",
+      "dur": 2.4
+    },
+    {
+      "type": "hero",
+      "vo": "Dental aligners.",
+      "text": "Aligners.",
+      "dur": 1.4
+    },
+    {
+      "type": "ui",
+      "bg": "light",
+      "frame": "none",
+      "src": "assets/real/aligner_result.jpg",
+      "width": 0.88,
+      "vo": "ക്രമം തെറ്റിയ പല്ലുകളെ മനോഹരമായി ക്രമീകരിക്കുന്ന ആധുനിക ചികിത്സാ രീതി.",
+      "text": "The modern way to|[straighten] teeth.",
+      "dur": 3.4
+    },
+    {
+      "type": "ui",
+      "bg": "light",
+      "frame": "none",
+      "src": "assets/real/aligner_poster.jpg",
+      "width": 0.8,
+      "vo": "കമ്പിക്ക് പകരം സുതാര്യമായ trays. കാഴ്ചയിൽ അധികം ശ്രദ്ധിക്കപ്പെടില്ല.",
+      "text": "Clear trays.|[Barely visible.]",
+      "dur": 3.0
+    },
+    {
+      "type": "ui",
+      "bg": "light",
+      "frame": "none",
+      "src": "assets/tray.png",
+      "width": 0.96,
+      "vo": "ഭക്ഷണം കഴിക്കുമ്പോൾ ഊരി വെക്കാം.",
+      "text": "Take them out|[to eat.]",
+      "dur": 2.4
+    },
+    {
+      "type": "tags",
+      "bg": "light",
+      "fontSize": 54,
+      "stagger": 0.18,
+      "vo": "അതുകൊണ്ട് പല്ലിന്റെ hygiene എളുപ്പത്തിൽ നിലനിർത്താം.",
+      "text": "Easy oral|[hygiene.]",
+      "items": [
+        "Brush ✓",
+        "Floss ✓",
+        "Eat freely ✓",
+        "Rinse ✓"
+      ],
+      "dur": 2.6
+    },
+    {
+      "type": "text",
+      "bg": "glow",
+      "vo": "ആത്മവിശ്വാസത്തോടെ ചിരിക്കാം, സംസാരിക്കാം.",
+      "text": "Smile and talk|with [confidence.]"
+    },
+    {
+      "type": "ui",
+      "bg": "light",
+      "vo": "It is very convenient, and very easy to use.",
+      "text": "[Convenient.]|Easy to use.",
+      "frame": "none",
+      "src": "assets/real/delivery1.jpg",
+      "width": 0.8,
+      "dur": 3.0
+    },
+    {
+      "type": "ui",
+      "bg": "light",
+      "vo": "So, it is always better to go for aligners.",
+      "text": "Go for [aligners.]",
+      "frame": "none",
+      "src": "assets/real/delivery2.jpg",
+      "width": 0.8,
+      "dur": 2.6
+    },
+    {
+      "type": "ui",
+      "bg": "dark",
+      "vo": "ഇന്ന് തന്നെ consultation book ചെയ്യൂ.",
+      "text": "Book your|[consultation.]",
+      "frame": "none",
+      "src": "assets/real/clinic_bg.jpg",
+      "width": 0.92,
+      "dur": 2.6
+    },
+    {
+      "type": "logo",
+      "vo": "Terra Smile Multispeciality Dentcare, Thamarassery.",
+      "say": "Terra Smile Multispeciality Dent care, താമരശ്ശേരി.",
+      "tagline": "Call 8089 843 533|Chungam Bypass, Thamarassery",
+      "dur": 3.2
+    }
+  ]
+}

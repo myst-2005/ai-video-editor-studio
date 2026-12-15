@@ -1,0 +1,656 @@
+{
+ "0": {
+  "text": "The client: Tribeless.",
+  "file": "vo\\clips\\u00.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "The",
+    "s": 0.0,
+    "e": 0.163
+   },
+   {
+    "w": "client...",
+    "s": 0.221,
+    "e": 0.929
+   },
+   {
+    "w": "Tribeless.",
+    "s": 0.998,
+    "e": 2.043
+   }
+  ]
+ },
+ "1": {
+  "text": "The country: Ghana.",
+  "file": "vo\\clips\\u01.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "The",
+    "s": 0.0,
+    "e": 0.151
+   },
+   {
+    "w": "country...",
+    "s": 0.209,
+    "e": 0.906
+   },
+   {
+    "w": "Ghana.",
+    "s": 0.987,
+    "e": 1.672
+   }
+  ]
+ },
+ "2": {
+  "text": "The brief: one app for very different kinds of pain.",
+  "file": "vo\\clips\\u02.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "The",
+    "s": 0.0,
+    "e": 0.163
+   },
+   {
+    "w": "brief...",
+    "s": 0.221,
+    "e": 0.72
+   },
+   {
+    "w": "one",
+    "s": 0.813,
+    "e": 1.045
+   },
+   {
+    "w": "app,",
+    "s": 1.08,
+    "e": 1.44
+   },
+   {
+    "w": "for",
+    "s": 1.509,
+    "e": 1.66
+   },
+   {
+    "w": "very",
+    "s": 1.718,
+    "e": 1.95
+   },
+   {
+    "w": "different",
+    "s": 1.997,
+    "e": 2.31
+   },
+   {
+    "w": "kinds",
+    "s": 2.357,
+    "e": 2.624
+   },
+   {
+    "w": "of",
+    "s": 2.67,
+    "e": 2.728
+   },
+   {
+    "w": "pain.",
+    "s": 2.786,
+    "e": 3.39
+   }
+  ]
+ },
+ "3": {
+  "text": "Our answer: MindNest.",
+  "file": "vo\\clips\\u03.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Our",
+    "s": 0.0,
+    "e": 0.221
+   },
+   {
+    "w": "answer:",
+    "s": 0.267,
+    "e": 0.615
+   },
+   {
+    "w": "Mind",
+    "s": 0.662,
+    "e": 0.94
+   },
+   {
+    "w": "Nest.",
+    "s": 1.057,
+    "e": 1.579
+   }
+  ]
+ },
+ "4": {
+  "text": "Six journeys, one app.",
+  "file": "vo\\clips\\u04.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Six",
+    "s": 0.0,
+    "e": 0.313
+   },
+   {
+    "w": "journeys.",
+    "s": 0.395,
+    "e": 0.836
+   },
+   {
+    "w": "One",
+    "s": 0.882,
+    "e": 1.091
+   },
+   {
+    "w": "app.",
+    "s": 1.149,
+    "e": 1.579
+   }
+  ]
+ },
+ "5": {
+  "text": "Verified therapists, by chat, voice or video.",
+  "file": "vo\\clips\\u05.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Verified",
+    "s": 0.0,
+    "e": 0.522
+   },
+   {
+    "w": "therapists,",
+    "s": 0.557,
+    "e": 1.242
+   },
+   {
+    "w": "by",
+    "s": 1.3,
+    "e": 1.451
+   },
+   {
+    "w": "chat,",
+    "s": 1.533,
+    "e": 1.916
+   },
+   {
+    "w": "voice,",
+    "s": 1.985,
+    "e": 2.368
+   },
+   {
+    "w": "or",
+    "s": 2.426,
+    "e": 2.554
+   },
+   {
+    "w": "video.",
+    "s": 2.612,
+    "e": 3.437
+   }
+  ]
+ },
+ "6": {
+  "text": "Self-help for the quiet days.",
+  "file": "vo\\clips\\u06.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Self-help",
+    "s": 0.0,
+    "e": 0.546
+   },
+   {
+    "w": "for",
+    "s": 0.604,
+    "e": 0.685
+   },
+   {
+    "w": "the",
+    "s": 0.72,
+    "e": 0.789
+   },
+   {
+    "w": "quiet",
+    "s": 0.859,
+    "e": 1.207
+   },
+   {
+    "w": "days.",
+    "s": 1.254,
+    "e": 1.811
+   }
+  ]
+ },
+ "7": {
+  "text": "Community for the hard ones.",
+  "file": "vo\\clips\\u07.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Community",
+    "s": 0.0,
+    "e": 0.627
+   },
+   {
+    "w": "for",
+    "s": 0.697,
+    "e": 0.801
+   },
+   {
+    "w": "the",
+    "s": 0.836,
+    "e": 0.906
+   },
+   {
+    "w": "hard",
+    "s": 0.964,
+    "e": 1.207
+   },
+   {
+    "w": "ones.",
+    "s": 1.289,
+    "e": 1.904
+   }
+  ]
+ },
+ "8": {
+  "text": "Designed and built by MYST International.",
+  "file": "vo\\clips\\u08.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Designed",
+    "s": 0.0,
+    "e": 0.464
+   },
+   {
+    "w": "and",
+    "s": 0.499,
+    "e": 0.58
+   },
+   {
+    "w": "built",
+    "s": 0.627,
+    "e": 0.824
+   },
+   {
+    "w": "by",
+    "s": 0.859,
+    "e": 0.987
+   },
+   {
+    "w": "Mist",
+    "s": 1.068,
+    "e": 1.3
+   },
+   {
+    "w": "International.",
+    "s": 1.347,
+    "e": 2.229
+   }
+  ]
+ },
+ "9": {
+  "text": "What's your brief?",
+  "file": "vo\\clips\\u09.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "What's",
+    "s": 0.0,
+    "e": 0.279
+   },
+   {
+    "w": "your",
+    "s": 0.313,
+    "e": 0.453
+   },
+   {
+    "w": "brief?",
+    "s": 0.511,
+    "e": 1.207
+   }
+  ]
+ },
+ "10": {
+  "text": "When you need a person, book a verified therapist.",
+  "file": "vo\\clips\\u10.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "When",
+    "s": 0.0,
+    "e": 0.209
+   },
+   {
+    "w": "you",
+    "s": 0.255,
+    "e": 0.337
+   },
+   {
+    "w": "need",
+    "s": 0.383,
+    "e": 0.557
+   },
+   {
+    "w": "a",
+    "s": 0.604,
+    "e": 0.627
+   },
+   {
+    "w": "person,",
+    "s": 0.685,
+    "e": 1.231
+   },
+   {
+    "w": "book",
+    "s": 1.37,
+    "e": 1.637
+   },
+   {
+    "w": "a",
+    "s": 1.718,
+    "e": 1.753
+   },
+   {
+    "w": "verified",
+    "s": 1.869,
+    "e": 2.426
+   },
+   {
+    "w": "therapist.",
+    "s": 2.461,
+    "e": 3.297
+   }
+  ]
+ },
+ "11": {
+  "text": "By chat, voice or video. Whatever feels safe.",
+  "file": "vo\\clips\\u11.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "By",
+    "s": 0.0,
+    "e": 0.221
+   },
+   {
+    "w": "chat,",
+    "s": 0.29,
+    "e": 0.627
+   },
+   {
+    "w": "voice,",
+    "s": 0.662,
+    "e": 0.998
+   },
+   {
+    "w": "or",
+    "s": 1.045,
+    "e": 1.196
+   },
+   {
+    "w": "video.",
+    "s": 1.265,
+    "e": 1.823
+   },
+   {
+    "w": "Whatever",
+    "s": 2.02,
+    "e": 2.496
+   },
+   {
+    "w": "feels",
+    "s": 2.566,
+    "e": 2.821
+   },
+   {
+    "w": "safe.",
+    "s": 2.868,
+    "e": 3.529
+   }
+  ]
+ },
+ "12": {
+  "text": "Every therapist is checked before they can help anyone.",
+  "file": "vo\\clips\\u12.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Every",
+    "s": 0.0,
+    "e": 0.337
+   },
+   {
+    "w": "therapist",
+    "s": 0.383,
+    "e": 0.859
+   },
+   {
+    "w": "is",
+    "s": 0.917,
+    "e": 1.022
+   },
+   {
+    "w": "checked",
+    "s": 1.103,
+    "e": 1.521
+   },
+   {
+    "w": "before",
+    "s": 1.579,
+    "e": 1.846
+   },
+   {
+    "w": "they",
+    "s": 1.881,
+    "e": 2.02
+   },
+   {
+    "w": "can",
+    "s": 2.067,
+    "e": 2.194
+   },
+   {
+    "w": "help",
+    "s": 2.252,
+    "e": 2.426
+   },
+   {
+    "w": "anyone.",
+    "s": 2.508,
+    "e": 3.297
+   }
+  ]
+ },
+ "13": {
+  "text": "Breathe with guided meditation and calming sounds.",
+  "file": "vo\\clips\\u13.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Breathe",
+    "s": 0.0,
+    "e": 0.418
+   },
+   {
+    "w": "with",
+    "s": 0.464,
+    "e": 0.615
+   },
+   {
+    "w": "guided",
+    "s": 0.673,
+    "e": 1.033
+   },
+   {
+    "w": "meditation",
+    "s": 1.091,
+    "e": 1.695
+   },
+   {
+    "w": "and",
+    "s": 1.776,
+    "e": 1.962
+   },
+   {
+    "w": "calming",
+    "s": 2.078,
+    "e": 2.508
+   },
+   {
+    "w": "sounds.",
+    "s": 2.589,
+    "e": 3.204
+   }
+  ]
+ },
+ "14": {
+  "text": "And you're never alone. Share, listen and heal together.",
+  "file": "vo\\clips\\u14.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "And",
+    "s": 0.0,
+    "e": 0.197
+   },
+   {
+    "w": "you're",
+    "s": 0.255,
+    "e": 0.406
+   },
+   {
+    "w": "never",
+    "s": 0.43,
+    "e": 0.639
+   },
+   {
+    "w": "alone.",
+    "s": 0.697,
+    "e": 1.219
+   },
+   {
+    "w": "Share,",
+    "s": 1.382,
+    "e": 1.834
+   },
+   {
+    "w": "listen,",
+    "s": 1.916,
+    "e": 2.345
+   },
+   {
+    "w": "and",
+    "s": 2.38,
+    "e": 2.554
+   },
+   {
+    "w": "heal",
+    "s": 2.647,
+    "e": 2.961
+   },
+   {
+    "w": "together.",
+    "s": 3.03,
+    "e": 4.18
+   }
+  ]
+ },
+ "15": {
+  "text": "MindNest, by Tribeless.",
+  "file": "vo\\clips\\u15.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Mind",
+    "s": 0.0,
+    "e": 0.36
+   },
+   {
+    "w": "Nest.",
+    "s": 0.476,
+    "e": 0.882
+   },
+   {
+    "w": "By",
+    "s": 0.952,
+    "e": 1.115
+   },
+   {
+    "w": "Tribeless.",
+    "s": 1.196,
+    "e": 2.043
+   }
+  ]
+ },
+ "16": {
+  "text": "Designed and built by",
+  "file": "vo\\clips\\u16.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Designed",
+    "s": 0.0,
+    "e": 0.522
+   },
+   {
+    "w": "and",
+    "s": 0.569,
+    "e": 0.662
+   },
+   {
+    "w": "built",
+    "s": 0.731,
+    "e": 1.01
+   },
+   {
+    "w": "by",
+    "s": 1.08,
+    "e": 1.347
+   }
+  ]
+ },
+ "17": {
+  "text": "MYST International.",
+  "file": "vo\\clips\\u17.wav",
+  "provider": "eleven",
+  "voice": "Xb7hH8MSUJpSbSDYk0k2",
+  "words": [
+   {
+    "w": "Mist",
+    "s": 0.0,
+    "e": 0.267
+   },
+   {
+    "w": "International.",
+    "s": 0.313,
+    "e": 1.347
+   }
+  ]
+ }
+}

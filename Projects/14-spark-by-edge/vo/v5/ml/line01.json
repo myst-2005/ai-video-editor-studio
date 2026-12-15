@@ -1,0 +1,72 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "Online class എടുക്കുന്ന teacher ആണോ?",
+ "words": [
+  {
+   "text": "Online",
+   "start": 0.18,
+   "end": 0.6,
+   "type": "word",
+   "logprob": -0.21592725813388824
+  },
+  {
+   "text": " ",
+   "start": 0.6,
+   "end": 0.66,
+   "type": "spacing",
+   "logprob": -0.08704899996519089
+  },
+  {
+   "text": "class",
+   "start": 0.66,
+   "end": 0.92,
+   "type": "word",
+   "logprob": -0.08704899996519089
+  },
+  {
+   "text": " ",
+   "start": 0.92,
+   "end": 0.94,
+   "type": "spacing",
+   "logprob": -0.0012218636693432927
+  },
+  {
+   "text": "എടുക്കുന്ന",
+   "start": 0.96,
+   "end": 1.4,
+   "type": "word",
+   "logprob": -0.002942896040622145
+  },
+  {
+   "text": " ",
+   "start": 1.4,
+   "end": 1.5,
+   "type": "spacing",
+   "logprob": -0.17863182723522186
+  },
+  {
+   "text": "teacher",
+   "start": 1.5,
+   "end": 1.92,
+   "type": "word",
+   "logprob": -0.17863182723522186
+  },
+  {
+   "text": " ",
+   "start": 1.92,
+   "end": 1.98,
+   "type": "spacing",
+   "logprob": -0.006275116931647062
+  },
+  {
+   "text": "ആണോ?",
+   "start": 1.98,
+   "end": 2.2,
+   "type": "word",
+   "logprob": -0.005346902849851176
+  }
+ ],
+ "transcription_id": "v2tPYZM03iogp0b4SQVx",
+ "audio_duration_secs": 2.24
+}

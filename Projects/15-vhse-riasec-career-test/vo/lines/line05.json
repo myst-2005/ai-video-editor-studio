@@ -1,0 +1,86 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "കുറച്ച് ചോദ്യങ്ങൾ ഓരോന്നിനും ഒരു ടാബ് മതി.",
+ "words": [
+  {
+   "text": "കുറച്ച്",
+   "start": 0.08,
+   "end": 0.36,
+   "type": "word",
+   "logprob": -0.4041474078549072
+  },
+  {
+   "text": " ",
+   "start": 0.36,
+   "end": 0.42,
+   "type": "spacing",
+   "logprob": -0.00022659118985757232
+  },
+  {
+   "text": "ചോദ്യങ്ങൾ",
+   "start": 0.42,
+   "end": 0.86,
+   "type": "word",
+   "logprob": -0.0011262742789565688
+  },
+  {
+   "text": " ",
+   "start": 0.86,
+   "end": 1.3,
+   "type": "spacing",
+   "logprob": -0.1761293113231659
+  },
+  {
+   "text": "ഓരോന്നിനും",
+   "start": 1.32,
+   "end": 1.9,
+   "type": "word",
+   "logprob": -0.05507960183313117
+  },
+  {
+   "text": " ",
+   "start": 1.9,
+   "end": 2.14,
+   "type": "spacing",
+   "logprob": -0.002253019018098712
+  },
+  {
+   "text": "ഒരു",
+   "start": 2.14,
+   "end": 2.32,
+   "type": "word",
+   "logprob": -0.002253019018098712
+  },
+  {
+   "text": " ",
+   "start": 2.32,
+   "end": 2.4,
+   "type": "spacing",
+   "logprob": -0.6520348191261292
+  },
+  {
+   "text": "ടാബ്",
+   "start": 2.4,
+   "end": 2.62,
+   "type": "word",
+   "logprob": -0.5301345977932215
+  },
+  {
+   "text": " ",
+   "start": 2.62,
+   "end": 2.66,
+   "type": "spacing",
+   "logprob": -0.0011944787111133337
+  },
+  {
+   "text": "മതി.",
+   "start": 2.66,
+   "end": 2.78,
+   "type": "word",
+   "logprob": -0.016984396905172616
+  }
+ ],
+ "transcription_id": "BOm8kVFUx7hcHomLG8D1",
+ "audio_duration_secs": 2.8
+}

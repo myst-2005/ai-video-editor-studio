@@ -1,0 +1,94 @@
+{
+"clip": "IMG_0935",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 4.36,
+"text": "Okay guys, so almost everything is covered. I think there are still stalls.",
+"avg_logprob": -0.54,
+"no_speech_prob": 0.05,
+"words": [
+{
+"text": "Okay",
+"start": 0.0,
+"end": 0.04,
+"p": 0.07
+},
+{
+"text": "guys,",
+"start": 0.04,
+"end": 0.2,
+"p": 0.72
+},
+{
+"text": "so",
+"start": 0.34,
+"end": 0.5,
+"p": 0.2
+},
+{
+"text": "almost",
+"start": 0.5,
+"end": 1.2,
+"p": 0.42
+},
+{
+"text": "everything",
+"start": 1.2,
+"end": 1.6,
+"p": 0.68
+},
+{
+"text": "is",
+"start": 1.6,
+"end": 1.74,
+"p": 0.86
+},
+{
+"text": "covered.",
+"start": 1.74,
+"end": 1.94,
+"p": 0.85
+},
+{
+"text": "I",
+"start": 2.9,
+"end": 3.3,
+"p": 0.83
+},
+{
+"text": "think",
+"start": 3.3,
+"end": 3.5,
+"p": 0.99
+},
+{
+"text": "there",
+"start": 3.5,
+"end": 3.62,
+"p": 0.89
+},
+{
+"text": "are",
+"start": 3.62,
+"end": 3.76,
+"p": 0.97
+},
+{
+"text": "still",
+"start": 3.76,
+"end": 3.96,
+"p": 1.0
+},
+{
+"text": "stalls.",
+"start": 3.96,
+"end": 4.36,
+"p": 0.99
+}
+]
+}
+]
+}

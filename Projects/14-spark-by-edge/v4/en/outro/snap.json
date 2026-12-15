@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "outputDir": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\v4\\en\\outro\\.hyperframes\\artifacts\\snapshots\\04a7f189-ec63-4d7d-a16d-6cdbac906a77",
+  "frames": [
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\v4\\en\\outro\\.hyperframes\\artifacts\\snapshots\\04a7f189-ec63-4d7d-a16d-6cdbac906a77\\frame-00-at-0.5s.png",
+      "time": 0.5
+    },
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\v4\\en\\outro\\.hyperframes\\artifacts\\snapshots\\04a7f189-ec63-4d7d-a16d-6cdbac906a77\\frame-01-at-2.5s.png",
+      "time": 2.5
+    },
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\v4\\en\\outro\\.hyperframes\\artifacts\\snapshots\\04a7f189-ec63-4d7d-a16d-6cdbac906a77\\frame-02-at-5.582s.png",
+      "time": 5.582
+    }
+  ],
+  "contactSheets": [
+    "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\v4\\en\\outro\\.hyperframes\\artifacts\\snapshots\\04a7f189-ec63-4d7d-a16d-6cdbac906a77\\contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.61",
+    "latestVersion": "0.10.15",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-05T15:37:07.380Z",
+    "skillsOutdated": 4,
+    "skillsMissing": 2,
+    "updateNotice": "For the user: HyperFrames CLI 0.10.15 is available (this run is 0.9.61), and 4 installed HyperFrames skills are out of date and 2 core skills are missing. To update both, run: hyperframes update"
+  }
+}

@@ -1,0 +1,64 @@
+{
+"clip": "IMG_0921",
+"language": "ml",
+"lang_prob": 1,
+"segments": [
+{
+"start": 0.0,
+"end": 4.34,
+"text": "This is like a game-controlling hacking equipment.",
+"avg_logprob": -0.73,
+"no_speech_prob": 0.11,
+"words": [
+{
+"text": "This",
+"start": 0.0,
+"end": 0.74,
+"p": 0.18
+},
+{
+"text": "is",
+"start": 0.74,
+"end": 0.96,
+"p": 0.62
+},
+{
+"text": "like",
+"start": 0.96,
+"end": 1.1,
+"p": 0.36
+},
+{
+"text": "a",
+"start": 1.1,
+"end": 1.1,
+"p": 0.83
+},
+{
+"text": "game",
+"start": 1.1,
+"end": 2.16,
+"p": 0.72
+},
+{
+"text": "-controlling",
+"start": 2.16,
+"end": 2.82,
+"p": 0.56
+},
+{
+"text": "hacking",
+"start": 2.82,
+"end": 3.68,
+"p": 0.51
+},
+{
+"text": "equipment.",
+"start": 3.68,
+"end": 4.34,
+"p": 0.3
+}
+]
+}
+]
+}

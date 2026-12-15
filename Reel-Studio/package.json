@@ -1,0 +1,30 @@
+{
+  "name": "myst-edge-reel-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MYST Edge AI reel pipeline: script -> ElevenLabs voice -> Remotion animation -> MP4",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "new": "node scripts/new-reel.mjs",
+    "prep": "node scripts/prep-audio.mjs",
+    "voice-text": "node scripts/voice-text.mjs",
+    "check": "node scripts/check-frames.mjs",
+    "render": "node scripts/render.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.540",
+    "@remotion/cli": "4.0.540",
+    "@remotion/google-fonts": "4.0.540",
+    "@remotion/renderer": "4.0.540",
+    "lucide-react": "0.460.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.540"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}

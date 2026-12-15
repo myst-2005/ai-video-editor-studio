@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "outputDir": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d",
+  "frames": [
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d\\frame-00-at-15s.png",
+      "time": 15
+    },
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d\\frame-01-at-16.4s.png",
+      "time": 16.4
+    },
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d\\frame-02-at-17.8s.png",
+      "time": 17.8
+    },
+    {
+      "path": "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d\\frame-03-at-18.25s.png",
+      "time": 18.25
+    }
+  ],
+  "contactSheets": [
+    "D:\\AI VIDEO EDTIOR\\Projects\\14-spark-by-edge\\app\\rec\\.hyperframes\\artifacts\\snapshots\\b1e0c2c9-e187-4d3b-aa43-ea248c30cf0d\\contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.61",
+    "latestVersion": "0.10.15",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-05T15:37:07.380Z",
+    "skillsOutdated": 4,
+    "skillsMissing": 2
+  }
+}

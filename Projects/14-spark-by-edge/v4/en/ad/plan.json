@@ -1,0 +1,122 @@
+{
+ "name": "spark-ad-en",
+ "format": "9:16",
+ "style": "app-ad",
+ "look": "clean",
+ "brand": {
+  "name": "S.P.A.R.K."
+ },
+ "theme": {
+  "accent": "#A1E6CD",
+  "dark": "#102426",
+  "light": "#EBF0EC",
+  "ink": "#102426",
+  "paper": "#EBF0EC",
+  "font": "Instrument Serif",
+  "track": "-0.01em",
+  "weight": 400,
+  "pillRadius": "0.3em"
+ },
+ "music": false,
+ "mix": {
+  "sfx": 0.6
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "Ask one|quick question.",
+   "weight": 400,
+   "dur": 1.05
+  },
+  {
+   "type": "phone",
+   "bg": "accent",
+   "src": "assets/app.mp4",
+   "in": 0.2,
+   "speed": 0.98,
+   "cam": "rise",
+   "dur": 2.756,
+   "status": "dark"
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "Every student|*joins.*",
+   "weight": 400,
+   "dur": 0.95
+  },
+  {
+   "type": "phone",
+   "bg": "dark",
+   "src": "assets/app.mp4",
+   "in": 3.2,
+   "speed": 1.507,
+   "cam": "hero",
+   "dur": 2.854,
+   "flip": true,
+   "status": "dark"
+  },
+  {
+   "type": "phone",
+   "bg": "light",
+   "src": "assets/app.mp4",
+   "in": 8.25,
+   "speed": 0.759,
+   "cam": "hero",
+   "dur": 3.493,
+   "status": "dark"
+  },
+  {
+   "type": "text",
+   "bg": "accent",
+   "text": "32 OF 32.",
+   "weight": 400,
+   "dur": 1.0,
+   "size": 170,
+   "color": "#102426"
+  },
+  {
+   "type": "phone",
+   "bg": "dark",
+   "src": "assets/app.mp4",
+   "in": 11.25,
+   "speed": 0.794,
+   "cam": "flyover",
+   "dur": 3.339,
+   "status": "dark"
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "Even the|*quiet ones.*",
+   "weight": 400,
+   "dur": 1.15
+  },
+  {
+   "type": "phone",
+   "bg": "accent",
+   "src": "assets/app.mp4",
+   "in": 14.5,
+   "speed": 1.126,
+   "cam": "hero",
+   "dur": 3.464,
+   "flip": true,
+   "status": "dark"
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "Make class|*fun.*",
+   "weight": 400,
+   "dur": 1.0
+  },
+  {
+   "type": "text",
+   "bg": "dark",
+   "text": "Real participation.|*Every class.*",
+   "weight": 400,
+   "dur": 1.7
+  }
+ ]
+}

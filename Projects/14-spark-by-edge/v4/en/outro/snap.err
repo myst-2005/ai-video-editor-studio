@@ -1,0 +1,17 @@
+◆  Capturing 2 frames at [0.5s, 2.5s] from outro
+[StaticGuard] Invalid HyperFrame contract: GSAP tween on "#pres" uses motion that snaps to integer device pixels: letterSpacing. Layout and text-reflow properties snap during browser layout; roundProps rounds the tween value. Slow motion or an ease-out tail then stutters under the seek-by-frame capture engine. Animate transforms (x/y/scale/opacity) instead.
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Intel)" renderer="ANGLE (Intel, Intel(R) UHD Graphics (0x00009A68) Direct3D11 vs_5_0 ps_5_0, D3D11)")
+
+   Fonts: 2 loaded
+   Note: added an end-of-timeline frame at 5.58s. Short beats between your --at times may still be skipped — pass them explicitly.
+[hyperframes] snapshot: frame 1/3 at 0.5s
+[hyperframes] snapshot: frame 2/3 at 2.5s
+[hyperframes] snapshot: frame 3/3 at 5.582s
+   Revision: none (inputs-changed)
+   State: D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\v4\en\outro\.hyperframes\video-state.json
+
+◇  3 snapshots saved to D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\v4\en\outro\.hyperframes\artifacts\snapshots\04a7f189-ec63-4d7d-a16d-6cdbac906a77
+   D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\v4\en\outro\.hyperframes\artifacts\snapshots\04a7f189-ec63-4d7d-a16d-6cdbac906a77\frame-00-at-0.5s.png
+   D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\v4\en\outro\.hyperframes\artifacts\snapshots\04a7f189-ec63-4d7d-a16d-6cdbac906a77\frame-01-at-2.5s.png
+   D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\v4\en\outro\.hyperframes\artifacts\snapshots\04a7f189-ec63-4d7d-a16d-6cdbac906a77\frame-02-at-5.582s.png
+   D:\AI VIDEO EDTIOR\Projects\14-spark-by-edge\v4\en\outro\.hyperframes\artifacts\snapshots\04a7f189-ec63-4d7d-a16d-6cdbac906a77\contact-sheet.jpg (grid view for AI review)

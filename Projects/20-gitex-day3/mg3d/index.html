@@ -1,0 +1,162 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<script src="assets/three.min.js"></script>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Inter';src:url(assets/fonts/inter-latin-800-normal.woff2) format('woff2');font-weight:800}
+@font-face{font-family:'Inter';src:url(assets/fonts/inter-latin-700-normal.woff2) format('woff2');font-weight:700}
+html,body{margin:0;background:transparent}
+#root{position:absolute;inset:0;overflow:hidden;font-family:'Inter',sans-serif}
+#gl{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.txt{position:absolute;left:0;width:1920px;text-align:center;color:#fff;opacity:0;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+#t1{top:790px;font-weight:800;font-size:96px;letter-spacing:-.01em}
+#t1 b{color:#0582F9;font-weight:800}
+#t2{top:905px;font-weight:700;font-size:38px;letter-spacing:.32em}
+#o1{top:740px;font-weight:800;font-size:84px}
+#o2{top:850px;font-weight:700;font-size:36px;letter-spacing:.26em}
+</style>
+</head>
+<body>
+<!-- 3D title (0-3.5 s, over the DEC sunset photo) + 3D series outro (3.5-7.5 s). Three.js is drawn from
+     hf-seek time only (no animation loop); the HTML type is a GSAP timeline. -->
+<div id="root" data-composition-id="main" data-start="0" data-duration="7.5" data-width="1920" data-height="1080" data-fps="30">
+  <div id="band" style="position:absolute;left:0;top:700px;width:1920px;height:380px;background:linear-gradient(to bottom,rgba(6,12,30,0),rgba(6,12,30,.62) 45%,rgba(6,12,30,.7));opacity:0"></div>
+  <canvas id="gl" width="1920" height="1080"></canvas>
+  <div class="txt" id="t1">GITEX GLOBAL <b>2026</b></div>
+  <div class="txt" id="t2">DUBAI · THE FINAL DAY</div>
+  <div class="txt" id="o1">That's a wrap!</div>
+  <div class="txt" id="o2">THE GITEX 2026 SERIES</div>
+</div>
+<script>
+const T_TITLE = 3.5, T_OUT = 4.0;
+const BLUE = "#0582F9", INK = "#1A191A";
+// ---------- deterministic helpers ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const easeOutBack = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const easeInOut = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const easeOut = x => 1 - Math.pow(1 - x, 3);
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+// ---------- renderer ----------
+const canvas = document.getElementById("gl");
+const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true, premultipliedAlpha: false });
+renderer.setPixelRatio(1); renderer.setSize(1920, 1080, false); renderer.setClearColor(0x000000, 0);
+renderer.outputEncoding = THREE.sRGBEncoding;
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(35, 1920 / 1080, 0.1, 100);
+scene.add(new THREE.AmbientLight(0xffffff, 0.75));
+const key = new THREE.DirectionalLight(0xffffff, 0.9); key.position.set(4, 6, 8); scene.add(key);
+const rim = new THREE.DirectionalLight(0x6fb6ff, 0.8); rim.position.set(-6, -2, -4); scene.add(rim);
+
+// ---------- face textures (canvas 2D, Inter) ----------
+function faceTex(label, opts = {}) {
+  const c = document.createElement("canvas"); c.width = c.height = 512; const g = c.getContext("2d");
+  g.fillStyle = opts.bg || "#ffffff"; g.fillRect(0, 0, 512, 512);
+  g.strokeStyle = opts.bg === BLUE ? "#ffffff" : BLUE; g.lineWidth = 14; g.strokeRect(20, 20, 472, 472);
+  g.fillStyle = opts.fg || INK; g.textAlign = "center"; g.textBaseline = "middle";
+  const lines = label.split("\n");
+  lines.forEach((l, i) => {
+    const big = i === 0; g.font = `800 ${big ? (opts.size || 132) : 46}px Inter`;
+    if (!big) g.fillStyle = opts.bg === BLUE ? "#ffffff" : BLUE;
+    g.fillText(l, 256, 256 + (lines.length > 1 ? (big ? -30 : 70) : 0));
+  });
+  const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 8; return t;
+}
+let cube, cardA, cardB, particles, ring;
+function build() {
+  // cube: +z GITEX, +x DUBAI, -z 2026, -x DAY 3 (blue), top/bottom plain
+  const mats = [
+    faceTex("DUBAI", { size: 112 }), faceTex("DAY 3\nTHE FINAL DAY", { bg: BLUE, fg: "#fff", size: 150 }),
+    faceTex(""), faceTex(""), faceTex("GITEX", { size: 124 }), faceTex("2026", { size: 150 })
+  ].map(m => new THREE.MeshStandardMaterial({ map: m, roughness: .32, metalness: .08 }));
+  cube = new THREE.Mesh(new THREE.BoxGeometry(2, 2, 2), mats);
+  const edges = new THREE.LineSegments(new THREE.EdgesGeometry(cube.geometry), new THREE.LineBasicMaterial({ color: 0x9fd0ff }));
+  cube.add(edges); scene.add(cube);
+  // glow ring behind the cube
+  ring = new THREE.Mesh(new THREE.TorusGeometry(1.75, 0.03, 16, 120), new THREE.MeshBasicMaterial({ color: 0x0582F9, transparent: true, opacity: 0 }));
+  scene.add(ring);
+  // particles (seeded)
+  const rnd = mulberry32(7), N = 420, pos = new Float32Array(N * 3);
+  for (let i = 0; i < N; i++) { pos[i * 3] = (rnd() - .5) * 18; pos[i * 3 + 1] = (rnd() - .5) * 10; pos[i * 3 + 2] = -rnd() * 14 + 2; }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  const dot = document.createElement("canvas"); dot.width = dot.height = 64; const dg = dot.getContext("2d");
+  const grd = dg.createRadialGradient(32, 32, 0, 32, 32, 32); grd.addColorStop(0, "rgba(255,255,255,1)"); grd.addColorStop(.35, "rgba(120,190,255,.9)"); grd.addColorStop(1, "rgba(5,130,249,0)");
+  dg.fillStyle = grd; dg.fillRect(0, 0, 64, 64);
+  particles = new THREE.Points(pg, new THREE.PointsMaterial({ size: .16, map: new THREE.CanvasTexture(dot), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 }));
+  scene.add(particles);
+  // outro cards
+  const card = (label, sub, blue) => {
+    const c = document.createElement("canvas"); c.width = 640; c.height = 400; const g = c.getContext("2d");
+    g.fillStyle = blue ? BLUE : "#fff"; g.beginPath(); g.roundRect(8, 8, 624, 384, 36); g.fill();
+    g.lineWidth = 10; g.strokeStyle = blue ? "#fff" : BLUE; g.stroke();
+    g.textAlign = "center"; g.fillStyle = blue ? "#fff" : INK; g.font = "800 150px Inter"; g.fillText(label, 320, 220);
+    g.font = "800 44px Inter"; g.fillStyle = blue ? "#fff" : BLUE; g.fillText(sub, 320, 310);
+    const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 8;
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 2), new THREE.MeshStandardMaterial({ map: t, transparent: true, roughness: .4, side: THREE.DoubleSide }));
+    scene.add(m); return m;
+  };
+  cardA = card("DAY 2", "WATCH IT ↗", false);
+  cardB = card("DAY 3", "✓ DONE", true);
+}
+
+// ---------- the frame at time t ----------
+function renderAt(t) {
+  if (!cube) return;
+  const inTitle = t < T_TITLE, u = inTitle ? t : t - T_TITLE;
+  cube.visible = ring.visible = inTitle; cardA.visible = cardB.visible = !inTitle;
+  if (inTitle) {
+    // fly in from depth with a spin, then flip face to face, settle on DAY 3
+    const fly = easeOutBack(prog(u, 0, .7));
+    camera.position.set(0, .35, 9.5 - 1.2 * easeInOut(prog(u, 0, T_TITLE))); camera.lookAt(0, .55, 0);
+    cube.position.set(0, .9 + (1 - fly) * -.6, -10 * (1 - fly));
+    cube.scale.setScalar(.75 + .25 * fly);
+    // yaw keyframes: GITEX(+z)=0 -> DUBAI(+x)=-90 -> 2026(-z)=-180 -> DAY3(-x)=-270
+    const k = [[.7, 0], [1.15, -90], [1.75, -180], [2.35, -270]];
+    let yaw = -55 * (1 - fly);
+    for (let i = 1; i < k.length; i++) { const [ta, ya] = k[i - 1], [tb, yb] = k[i]; if (u >= ta) yaw = ya + (yb - ya) * easeOutBack(prog(u, ta, tb)); }
+    const settle = prog(u, 2.35, T_TITLE);
+    cube.rotation.set(THREE.MathUtils.degToRad(-8 + 6 * Math.sin(u * 2.2) * (1 - settle)), THREE.MathUtils.degToRad(yaw + 8 * Math.sin(u * 1.4) * settle), THREE.MathUtils.degToRad(2 * Math.sin(u * 1.7)));
+    ring.position.copy(cube.position); ring.position.z -= 1.2; ring.rotation.set(0, 0, u * .6);
+    ring.material.opacity = .85 * prog(u, 2.2, 2.5) * (1 - prog(u, 2.75, 3.1));
+    ring.scale.setScalar(.85 + .25 * easeOut(prog(u, 2.2, 2.9)));
+    cube.material.forEach(m => { m.transparent = true; m.opacity = 1 - prog(u, 3.15, T_TITLE); });
+    particles.material.opacity = .9 * prog(u, 0, .4) * (1 - prog(u, 3.1, T_TITLE));
+    particles.position.set(0, 0, u * 1.6);
+  } else {
+    // outro: two cards float in 3D, camera slowly orbits
+    const a = easeOutBack(prog(u, 0, .7)), b = easeOutBack(prog(u, .35, 1.05));
+    const orbit = THREE.MathUtils.degToRad(-14 + 22 * easeInOut(prog(u, 0, T_OUT)));
+    camera.position.set(Math.sin(orbit) * 9, .6, Math.cos(orbit) * 9); camera.lookAt(0, .7, 0);
+    cardA.position.set(-1.95, 1.05 + .08 * Math.sin(u * 2), -6 * (1 - a)); cardA.rotation.set(-.05, .32 + .05 * Math.sin(u * 1.3), -.04);
+    cardB.position.set(1.95, 1.05 + .08 * Math.sin(u * 2 + 1.5), -6 * (1 - b)); cardB.rotation.set(-.05, -.32 + .05 * Math.sin(u * 1.3 + 1), .04);
+    const fade = 1 - prog(u, T_OUT - .4, T_OUT);
+    cardA.material.opacity = clamp(a * 1.2) * fade; cardB.material.opacity = clamp(b * 1.2) * fade;
+    particles.material.opacity = .8 * prog(u, 0, .5) * fade; particles.position.set(0, 0, 2 + u * .8);
+  }
+  renderer.render(scene, camera);
+}
+
+// ---------- HTML type (GSAP), registered last ----------
+document.fonts.load("800 100px Inter").then(() => document.fonts.load("700 40px Inter")).then(() => {
+  build(); renderAt(0);
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#band", { opacity: 0 }, { opacity: 1, duration: .4 }, 2.3);
+  tl.fromTo("#band", { opacity: 1 }, { opacity: 0, duration: .3, immediateRender: false }, 3.2);
+  tl.fromTo("#band", { opacity: 0 }, { opacity: 1, duration: .4, immediateRender: false }, 3.5 + .9);
+  tl.fromTo("#band", { opacity: 1 }, { opacity: 0, duration: .35, immediateRender: false }, 7.5 - .4);
+  tl.fromTo("#t1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: .45, ease: "power3.out" }, 2.45);
+  tl.fromTo("#t2", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: .4, ease: "power3.out" }, 2.7);
+  tl.fromTo(["#t1", "#t2"], { opacity: 1 }, { opacity: 0, duration: .3, immediateRender: false }, 3.18);
+  tl.fromTo("#o1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: .45, ease: "power3.out" }, 3.5 + 1.0);
+  tl.fromTo("#o2", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: .4, ease: "power3.out" }, 3.5 + 1.3);
+  tl.fromTo(["#o1", "#o2"], { opacity: 1 }, { opacity: 0, duration: .35, immediateRender: false }, 7.5 - .4);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+});
+window.addEventListener("hf-seek", e => renderAt(e.detail.time));
+</script>
+</body>
+</html>

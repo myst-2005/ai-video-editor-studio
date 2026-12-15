@@ -1,0 +1,170 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ഓരോ question കഴിയുമ്പോഴും class എങ്ങനെ answer ചെയ്തു എന്ന് teacher-ക്ക് അപ്പോൾ തന്നെ കാണാം.",
+ "words": [
+  {
+   "text": "ഓരോ",
+   "start": 0.12,
+   "end": 0.42,
+   "type": "word",
+   "logprob": -0.01357607077807188
+  },
+  {
+   "text": " ",
+   "start": 0.42,
+   "end": 0.5,
+   "type": "spacing",
+   "logprob": -0.11129186302423477
+  },
+  {
+   "text": "question",
+   "start": 0.5,
+   "end": 0.9,
+   "type": "word",
+   "logprob": -0.11129186302423477
+  },
+  {
+   "text": " ",
+   "start": 0.9,
+   "end": 0.96,
+   "type": "spacing",
+   "logprob": -0.0014134189113974571
+  },
+  {
+   "text": "കഴിയുമ്പോഴും",
+   "start": 0.96,
+   "end": 1.66,
+   "type": "word",
+   "logprob": -0.013345045018165061
+  },
+  {
+   "text": " ",
+   "start": 1.66,
+   "end": 1.86,
+   "type": "spacing",
+   "logprob": -0.32209983468055725
+  },
+  {
+   "text": "class",
+   "start": 1.86,
+   "end": 2.2,
+   "type": "word",
+   "logprob": -0.32209983468055725
+  },
+  {
+   "text": " ",
+   "start": 2.2,
+   "end": 2.26,
+   "type": "spacing",
+   "logprob": -0.0027457892429083586
+  },
+  {
+   "text": "എങ്ങനെ",
+   "start": 2.26,
+   "end": 2.58,
+   "type": "word",
+   "logprob": -0.0027457892429083586
+  },
+  {
+   "text": " ",
+   "start": 2.58,
+   "end": 2.64,
+   "type": "spacing",
+   "logprob": -0.007736717816442251
+  },
+  {
+   "text": "answer",
+   "start": 2.64,
+   "end": 2.98,
+   "type": "word",
+   "logprob": -0.007736717816442251
+  },
+  {
+   "text": " ",
+   "start": 2.98,
+   "end": 3.08,
+   "type": "spacing",
+   "logprob": -0.003582371398806572
+  },
+  {
+   "text": "ചെയ്തു",
+   "start": 3.08,
+   "end": 3.38,
+   "type": "word",
+   "logprob": -0.003582371398806572
+  },
+  {
+   "text": " ",
+   "start": 3.38,
+   "end": 3.42,
+   "type": "spacing",
+   "logprob": -0.32251057028770447
+  },
+  {
+   "text": "എന്ന്",
+   "start": 3.42,
+   "end": 3.66,
+   "type": "word",
+   "logprob": -0.32251057028770447
+  },
+  {
+   "text": " ",
+   "start": 3.66,
+   "end": 3.86,
+   "type": "spacing",
+   "logprob": -0.2675732970237732
+  },
+  {
+   "text": "teacher-ക്ക്",
+   "start": 3.86,
+   "end": 4.32,
+   "type": "word",
+   "logprob": -0.3750094423691432
+  },
+  {
+   "text": " ",
+   "start": 4.32,
+   "end": 4.36,
+   "type": "spacing",
+   "logprob": -0.0016969341086223722
+  },
+  {
+   "text": "അപ്പോൾ",
+   "start": 4.38,
+   "end": 4.68,
+   "type": "word",
+   "logprob": -0.0031794357928447425
+  },
+  {
+   "text": " ",
+   "start": 4.68,
+   "end": 4.74,
+   "type": "spacing",
+   "logprob": -0.12996861338615417
+  },
+  {
+   "text": "തന്നെ",
+   "start": 4.74,
+   "end": 4.98,
+   "type": "word",
+   "logprob": -0.12996861338615417
+  },
+  {
+   "text": " ",
+   "start": 4.98,
+   "end": 5.02,
+   "type": "spacing",
+   "logprob": -0.00017736769223120064
+  },
+  {
+   "text": "കാണാം.",
+   "start": 5.02,
+   "end": 5.3,
+   "type": "word",
+   "logprob": -0.0013077344265184365
+  }
+ ],
+ "transcription_id": "uIXEwMydjPtx3xqJoG0p",
+ "audio_duration_secs": 5.36
+}

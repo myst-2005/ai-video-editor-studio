@@ -1,0 +1,11 @@
+# Vercel only hosts the website (public/). The game server runs on Render (or an Oracle VM).
+server.js
+ai.js
+storage.js
+sample-quiz.json
+deploy
+data
+node_modules
+.env
+render.yaml
+accounts.js

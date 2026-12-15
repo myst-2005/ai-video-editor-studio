@@ -1,0 +1,198 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "इसीलिए Edge पर हम introduce कर रहे हैं SPARK, Student Participation and Real-Time Knowledge.",
+ "words": [
+  {
+   "text": "इसीलिए",
+   "start": 0.12,
+   "end": 0.48,
+   "type": "word",
+   "logprob": -0.001019268180243671
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.58,
+   "type": "spacing",
+   "logprob": -0.29975467920303345
+  },
+  {
+   "text": "Edge",
+   "start": 0.58,
+   "end": 0.8,
+   "type": "word",
+   "logprob": -0.29975467920303345
+  },
+  {
+   "text": " ",
+   "start": 0.8,
+   "end": 0.86,
+   "type": "spacing",
+   "logprob": -0.0013074668822810054
+  },
+  {
+   "text": "पर",
+   "start": 0.86,
+   "end": 1.06,
+   "type": "word",
+   "logprob": -0.0013074668822810054
+  },
+  {
+   "text": " ",
+   "start": 1.06,
+   "end": 1.16,
+   "type": "spacing",
+   "logprob": -7.390703103737906e-05
+  },
+  {
+   "text": "हम",
+   "start": 1.16,
+   "end": 1.28,
+   "type": "word",
+   "logprob": -7.390703103737906e-05
+  },
+  {
+   "text": " ",
+   "start": 1.28,
+   "end": 1.32,
+   "type": "spacing",
+   "logprob": -0.0006000387365929782
+  },
+  {
+   "text": "introduce",
+   "start": 1.32,
+   "end": 1.7,
+   "type": "word",
+   "logprob": -0.0006000387365929782
+  },
+  {
+   "text": " ",
+   "start": 1.7,
+   "end": 1.76,
+   "type": "spacing",
+   "logprob": -3.814624506048858e-05
+  },
+  {
+   "text": "कर",
+   "start": 1.76,
+   "end": 1.86,
+   "type": "word",
+   "logprob": -3.814624506048858e-05
+  },
+  {
+   "text": " ",
+   "start": 1.86,
+   "end": 1.9,
+   "type": "spacing",
+   "logprob": -4.1483970562694594e-05
+  },
+  {
+   "text": "रहे",
+   "start": 1.9,
+   "end": 2.08,
+   "type": "word",
+   "logprob": -4.1483970562694594e-05
+  },
+  {
+   "text": " ",
+   "start": 2.08,
+   "end": 2.14,
+   "type": "spacing",
+   "logprob": -4.053033626405522e-05
+  },
+  {
+   "text": "हैं",
+   "start": 2.14,
+   "end": 2.26,
+   "type": "word",
+   "logprob": -4.053033626405522e-05
+  },
+  {
+   "text": " ",
+   "start": 2.26,
+   "end": 2.6,
+   "type": "spacing",
+   "logprob": -0.6167475581169128
+  },
+  {
+   "text": "SPARK,",
+   "start": 2.6,
+   "end": 3.0,
+   "type": "word",
+   "logprob": -0.25348443351686
+  },
+  {
+   "text": " ",
+   "start": 3.0,
+   "end": 3.68,
+   "type": "spacing",
+   "logprob": -0.006569692399352789
+  },
+  {
+   "text": "Student",
+   "start": 3.68,
+   "end": 3.96,
+   "type": "word",
+   "logprob": -0.006569692399352789
+  },
+  {
+   "text": " ",
+   "start": 3.96,
+   "end": 4.019,
+   "type": "spacing",
+   "logprob": -0.0010995777556672692
+  },
+  {
+   "text": "Participation",
+   "start": 4.019,
+   "end": 4.76,
+   "type": "word",
+   "logprob": -0.0010995777556672692
+  },
+  {
+   "text": " ",
+   "start": 4.76,
+   "end": 5.0,
+   "type": "spacing",
+   "logprob": -0.14352919161319733
+  },
+  {
+   "text": "and",
+   "start": 5.0,
+   "end": 5.12,
+   "type": "word",
+   "logprob": -0.14352919161319733
+  },
+  {
+   "text": " ",
+   "start": 5.12,
+   "end": 5.22,
+   "type": "spacing",
+   "logprob": -0.00025197668583132327
+  },
+  {
+   "text": "Real-Time",
+   "start": 5.22,
+   "end": 5.72,
+   "type": "word",
+   "logprob": -0.2085597804462951
+  },
+  {
+   "text": " ",
+   "start": 5.72,
+   "end": 5.78,
+   "type": "spacing",
+   "logprob": -8.856858039507642e-05
+  },
+  {
+   "text": "Knowledge.",
+   "start": 5.78,
+   "end": 6.18,
+   "type": "word",
+   "logprob": -8.321641398651991e-05
+  }
+ ],
+ "transcription_id": "b88LYFCQ7lRnygpfYes9",
+ "audio_duration_secs": 6.24
+}

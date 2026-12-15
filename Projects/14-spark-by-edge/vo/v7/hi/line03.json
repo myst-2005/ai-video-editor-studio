@@ -1,0 +1,156 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "Students phone या laptop से join करेंगे। Account की ज़रूरत नहीं।",
+ "words": [
+  {
+   "text": "Students",
+   "start": 0.16,
+   "end": 0.56,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.56,
+   "end": 0.66,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "phone",
+   "start": 0.66,
+   "end": 1.04,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.04,
+   "end": 1.26,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "या",
+   "start": 1.26,
+   "end": 1.38,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.38,
+   "end": 1.44,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "laptop",
+   "start": 1.44,
+   "end": 1.86,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.86,
+   "end": 1.9,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "से",
+   "start": 1.9,
+   "end": 2.0,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.0,
+   "end": 2.04,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "join",
+   "start": 2.04,
+   "end": 2.24,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.24,
+   "end": 2.3,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "करेंगे।",
+   "start": 2.3,
+   "end": 3.04,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.04,
+   "end": 3.08,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Account",
+   "start": 3.08,
+   "end": 3.42,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.42,
+   "end": 3.46,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "की",
+   "start": 3.46,
+   "end": 3.56,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.56,
+   "end": 3.6,
+   "type": "spacing",
+   "logprob": -0.77
+  },
+  {
+   "text": "ज़रूरत",
+   "start": 3.6,
+   "end": 3.94,
+   "type": "word",
+   "logprob": -0.77
+  },
+  {
+   "text": " ",
+   "start": 3.94,
+   "end": 3.98,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "नहीं।",
+   "start": 3.98,
+   "end": 4.26,
+   "type": "word",
+   "logprob": 0.0
+  }
+ ],
+ "transcription_id": "7kZqmlsUnDd0HZcAMfn4",
+ "audio_duration_secs": 4.8
+}

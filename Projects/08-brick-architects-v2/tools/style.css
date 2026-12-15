@@ -1,0 +1,189 @@
+@font-face{font-family:"Manrope";font-weight:800;src:url("assets/fonts/Manrope-800.woff2") format("woff2");}
+@font-face{font-family:"Manrope";font-weight:500;src:url("assets/fonts/Manrope-500.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;src:url("assets/fonts/Inter-400.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;src:url("assets/fonts/Inter-700.woff2") format("woff2");}
+@font-face{font-family:"Noto Sans Malayalam";font-weight:100 900;src:url("assets/fonts/NotoSansMalayalam.ttf") format("truetype");}
+/* drafting-table palette: warm paper, charcoal ink, brick terracotta, blueprint blue */
+:root{--paper:#F4EFE6;--ink:#1E1C1A;--muted:#5D5650;--brick:#C4512B;--brick2:#DD7550;--blue:#2C5D8F;--sky:#9CC3EA;--char:#232020;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Inter",sans-serif;color:var(--ink);background:var(--paper)}
+.clip{position:absolute;inset:0}
+.sc{position:absolute;inset:0}
+
+/* world: drafting paper with a blueprint grid */
+#bg{position:absolute;inset:0;z-index:1;overflow:hidden;background:radial-gradient(ellipse 90% 70% at 50% 35%,#FBF7F0 0%,#F4EFE6 55%,#E9E1D4 100%)}
+.blob{position:absolute;border-radius:50%;filter:blur(150px)}
+#blob1{width:900px;height:900px;background:#FFD7B5;left:-320px;top:160px;opacity:.55}
+#blob2{width:760px;height:760px;background:#CFE0EE;right:-260px;top:1080px;opacity:.6}
+#blob3{width:620px;height:620px;background:#F6CDB6;left:300px;top:760px;opacity:.35}
+.grid{position:absolute;inset:0;opacity:1;
+  background-image:linear-gradient(rgba(44,93,143,.16) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(44,93,143,.16) 1.5px,transparent 1.5px),
+                   linear-gradient(rgba(44,93,143,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(44,93,143,.07) 1px,transparent 1px);
+  background-size:270px 270px,270px 270px,54px 54px,54px 54px}
+
+/* cards (paper, not glass) */
+.glass{background:#FFFFFF;border:1.5px solid rgba(30,28,26,.10);border-radius:30px;color:var(--ink);
+  box-shadow:0 26px 60px rgba(70,45,20,.16),0 2px 0 rgba(30,28,26,.04)}
+.glass.dark{background:var(--char);border:1.5px solid rgba(255,255,255,.08);color:var(--paper);box-shadow:0 26px 60px rgba(40,25,10,.28)}
+
+/* text */
+.head{position:absolute;left:60px;right:60px;font-family:"Manrope",sans-serif;font-weight:800;line-height:1.06;letter-spacing:-.025em;color:var(--ink)}
+.hrow{display:block}
+.w{display:inline-block;opacity:0}
+.acc{color:var(--blue)} .hot{color:var(--brick)} .acc2{color:var(--brick)}
+#hD,#hE{color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+#hD .acc,#hE .acc{color:var(--sky)} #hD .hot,#hE .hot{color:#FF9B73}
+.kicker{position:absolute;left:0;right:0;text-align:center;font:700 28px "Inter";letter-spacing:.22em;text-transform:uppercase;color:var(--brick)}
+.kicker.dk{position:static;text-align:left;color:var(--brick);font-size:22px}
+
+/* speaker pill */
+.pill{position:absolute;top:262px;left:0;right:0;margin:0 auto;width:max-content;display:flex;align-items:center;gap:16px;padding:12px 28px 12px 12px;border-radius:999px;opacity:0}
+.pill .av{width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 24px "Manrope";color:#fff}
+.pill .pn{font:700 28px "Inter";letter-spacing:.02em}
+.bars{display:flex;align-items:center;gap:5px;height:36px;margin-left:4px}
+.bars i{display:block;width:6px;height:36px;border-radius:3px;transform-origin:50% 50%}
+
+/* chat bubbles */
+.bubble{position:absolute;padding:30px 42px 32px;border-radius:40px;background:#fff;color:var(--ink);border:1.5px solid rgba(30,28,26,.08);
+  box-shadow:0 30px 70px rgba(70,45,20,.2);opacity:0}
+.bubble.l{left:60px;right:70px;border-bottom-left-radius:12px}
+.bubble.r{left:70px;right:60px;border-bottom-right-radius:12px}
+.bubble .who{font:700 22px "Inter";letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.bubble.client .who{color:#B8492A} .bubble.architect .who{color:#1F7A6E}
+.bubble .ml{font-family:"Noto Sans Malayalam",sans-serif;font-weight:700;font-size:44px;line-height:1.38;color:#171513}
+.bubble .en{font:400 30px "Inter";color:var(--muted);margin-top:8px;line-height:1.3}
+.bubble .en b{font-weight:700}
+.bubble .hot{color:#B03F1B}
+.bubble.big .ml{font-size:92px;line-height:1.2}
+.bubble .mlsm{font-size:42px;display:block;opacity:0}
+#s2e2{opacity:0}
+
+/* S0 hook */
+.hkl{position:absolute;inset:0;overflow:hidden}
+.hkl .kbw img{object-fit:cover}
+#hk1{background:#fff}
+.hshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,28,26,.18) 0%,rgba(30,28,26,0) 30%,rgba(30,28,26,0) 55%,rgba(30,28,26,.55) 100%)}
+.hcard{position:absolute;left:90px;right:90px;top:330px;padding:30px 40px 34px;background:var(--paper);border-radius:36px;text-align:center;
+  box-shadow:0 40px 90px rgba(30,20,10,.38),0 0 0 1.5px rgba(30,28,26,.08)}
+.hai{font:800 250px/0.92 "Manrope";letter-spacing:-.04em;color:var(--brick)}
+.hfor{font:800 92px/1 "Manrope";letter-spacing:-.025em;color:var(--ink);margin-top:4px}
+.dim{position:relative;width:760px;height:78px;margin:24px auto 0}
+.dl{position:absolute;left:0;right:0;top:14px;height:3px;background:var(--blue);transform-origin:0 50%}
+.dl::before,.dl::after{content:"";position:absolute;top:-11px;width:3px;height:25px;background:var(--blue)}
+.dl::before{left:0}.dl::after{right:0}
+#dimt{position:absolute;left:0;right:0;top:34px;font:700 28px "Inter";letter-spacing:.18em;text-transform:uppercase;color:var(--blue)}
+.hchips{position:absolute;left:0;right:0;top:1120px;display:flex;justify-content:center;align-items:center;gap:16px}
+.hc{padding:18px 38px;border-radius:999px;background:rgba(35,32,32,.78);color:#fff;font:800 44px "Manrope";letter-spacing:-.01em}
+.harr{font:800 44px "Manrope";color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.5)}
+.hml{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:1238px;padding:14px 34px;border-radius:999px;background:var(--paper);
+  font:700 42px "Noto Sans Malayalam";color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,.3);opacity:0}
+
+/* S1 photo the client sent */
+.photo{position:absolute;left:60px;right:70px;top:420px;height:340px;padding:14px;border-radius:36px;opacity:0}
+.fimg{position:relative;width:100%;height:100%;overflow:hidden;border-radius:24px}
+.kbw{position:absolute;inset:0}
+.kbw img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* S2 tasks */
+.task{position:absolute;left:150px;right:150px;height:108px;display:flex;align-items:center;gap:24px;padding:0 40px;font:700 42px "Inter";letter-spacing:-.01em;opacity:0}
+.week{position:absolute;left:150px;right:150px;top:1110px;padding:26px 40px;opacity:0}
+.week .wk{font:800 50px "Manrope";letter-spacing:-.02em}
+.week .hot{color:var(--brick2)}
+.dots{display:flex;gap:16px;margin-top:18px}
+.dots i{display:block;width:62px;height:16px;border-radius:8px;background:rgba(255,255,255,.18)}
+
+/* S3/S4 prompt */
+.prompt{position:absolute;left:90px;right:90px;top:940px;height:310px;padding:28px 34px;border-radius:36px;opacity:0}
+.pk{font:700 28px "Inter";color:var(--blue);letter-spacing:.02em}
+.spark{color:#B03F1B;font-size:30px}
+.ptxt{margin-top:18px;font:500 38px "Manrope";color:var(--ink);line-height:1.3;padding-right:80px}
+#ptype{color:#2a2622}
+.caret{display:inline-block;width:3px;height:40px;background:var(--brick);vertical-align:middle;margin-left:4px}
+.chip{position:absolute;right:30px;top:22px;padding:10px 20px 10px 18px;border-radius:14px;font:700 24px "Inter";color:var(--blue);background:rgba(44,93,143,.08);border:1.5px solid rgba(44,93,143,.28);box-shadow:none;opacity:0}
+.send{position:absolute;right:28px;bottom:24px;width:64px;height:64px;border-radius:50%;background:var(--brick);color:#fff;font:800 34px "Manrope";display:flex;align-items:center;justify-content:center}
+
+/* image frames */
+.frame{position:absolute;padding:14px;border-radius:36px;background:#fff;border:1.5px solid rgba(30,28,26,.08);box-shadow:0 40px 90px rgba(70,45,20,.25);opacity:0}
+.flabel{position:absolute;left:34px;top:34px;padding:12px 24px;border-radius:999px;background:rgba(35,32,32,.86);color:#fff;font:700 32px "Inter";letter-spacing:.06em;text-transform:uppercase}
+.scan{position:absolute;left:104px;top:654px;width:6px;height:612px;border-radius:3px;background:linear-gradient(180deg,rgba(196,81,43,0),#DD7550 30%,#fff 50%,#DD7550 70%,rgba(196,81,43,0));box-shadow:0 0 30px 8px rgba(221,117,80,.55);opacity:0}
+
+/* S6 four */
+.four{position:absolute;left:0;right:0;top:560px;text-align:center;font:800 640px/1 "Manrope";letter-spacing:-.04em;
+  background:linear-gradient(170deg,#F2A27E 0%,#DD7550 35%,#C4512B 70%,#8E3518 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 30px 50px rgba(196,81,43,.35));opacity:0}
+
+/* S7 VR */
+.vr{position:absolute;inset:0;overflow:hidden}
+.vr .kbw img{object-fit:cover}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,28,26,.72) 0%,rgba(30,28,26,.12) 30%,rgba(30,28,26,.08) 52%,rgba(30,28,26,.7) 100%)}
+.lens{position:absolute;inset:40px;border-radius:60px;box-shadow:0 0 0 80px rgba(30,28,26,.5),inset 0 0 120px rgba(30,28,26,.6);border:2px solid rgba(255,255,255,.3)}
+.hud{position:absolute;top:372px;left:0;right:0;margin:0 auto;width:max-content;display:flex;align-items:center;gap:14px;padding:12px 26px;border-radius:999px;font:700 26px "Inter";letter-spacing:.08em;text-transform:uppercase;opacity:0}
+.rec{width:16px;height:16px;border-radius:50%;background:#FF4D5E;box-shadow:0 0 14px #FF4D5E}
+
+/* S8a brick */
+#drone{width:1080px;height:1920px;object-fit:cover}
+.brick{position:absolute;left:390px;top:880px;width:300px;height:130px;opacity:0}
+.brick i{position:absolute;inset:0;border-radius:18px;background:linear-gradient(160deg,#E2774F 0%,#C25A35 55%,#9B4426 100%);box-shadow:0 30px 60px rgba(0,0,0,.5),inset 0 2px 0 rgba(255,255,255,.3),inset 0 -6px 0 rgba(0,0,0,.18)}
+.brick i+i{inset:auto;left:40px;right:40px;top:40px;height:50px;border-radius:12px;background:rgba(0,0,0,.14);box-shadow:inset 0 3px 6px rgba(0,0,0,.25)}
+.dust{position:absolute;left:540px;top:1000px}
+.dust b{position:absolute;width:18px;height:18px;border-radius:50%;background:#E8B49A;opacity:0}
+
+/* S8b comments */
+.cmt{position:absolute;display:flex;align-items:center;gap:20px;padding:22px 34px 22px 22px;border-radius:999px;font:700 38px "Inter";opacity:0}
+.cav{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#DD7550,#2C5D8F)}
+
+/* S8c pdf */
+.pdf{position:absolute;left:250px;top:620px;width:580px;height:680px;perspective:1600px;opacity:0}
+.pg{position:absolute;inset:0;border-radius:26px}
+.pg.p3{background:#E8E0D2;border:1.5px solid rgba(30,28,26,.08);transform:translate(26px,26px) rotate(4deg)}
+.pg.p2{background:#F1EBE1;border:1.5px solid rgba(30,28,26,.08);transform:translate(13px,13px) rotate(2deg)}
+.pg.p1{padding:40px 40px;display:flex;flex-direction:column;gap:18px}
+.pt{font:800 54px/1.05 "Manrope";letter-spacing:-.02em;color:var(--ink)}
+.ps{font:400 26px/1.35 "Inter";color:var(--muted)}
+.thumbs{display:flex;gap:12px;margin-top:10px}
+.thumbs img{width:156px;height:150px;object-fit:cover;border-radius:14px}
+.pf{margin-top:auto;font:800 26px "Manrope";color:var(--brick);letter-spacing:.02em}
+.pg.flip{transform-origin:0% 50%;opacity:0}
+
+/* S8d ticket */
+.ticket{position:absolute;left:110px;right:110px;top:700px;padding:48px 54px;border-radius:40px;opacity:0}
+.tk1{display:flex;align-items:center;gap:16px;font:700 30px "Inter";letter-spacing:.2em;color:#FF8F7A}
+.live{width:20px;height:20px;border-radius:50%;background:#FF4D5E;box-shadow:0 0 18px #FF4D5E}
+.tk2{font:800 112px/1 "Manrope";margin-top:20px;letter-spacing:-.01em}
+.tk3{margin-top:26px;font:700 44px "Inter";color:var(--sky);display:flex;gap:18px}
+.tk4{margin-top:28px;font:400 30px "Inter";color:rgba(244,239,230,.8)}
+
+/* S8e price */
+.price{position:absolute;left:0;right:0;top:720px;height:300px;display:flex;justify-content:center;align-items:center;font:800 300px/1 "Manrope";letter-spacing:-.03em;color:var(--ink);opacity:0}
+.rs{color:var(--brick);margin-right:10px}
+.dcol{display:inline-block;height:300px;overflow:hidden;width:180px;text-align:center}
+.dstrip{display:block}
+.dstrip b{display:block;height:300px;line-height:300px}
+.glow{position:absolute;left:240px;top:680px;width:600px;height:380px;background:radial-gradient(ellipse at center,rgba(221,117,80,.35),rgba(221,117,80,0) 65%);opacity:0}
+
+/* S8f tiles */
+.tile{position:absolute;width:440px;height:300px;padding:12px;border-radius:30px;opacity:0}
+.timg{width:100%;height:210px;border-radius:20px;overflow:hidden}
+.timg img{width:100%;height:100%;object-fit:cover}
+.tlab{display:flex;align-items:center;gap:14px;margin-top:14px;padding-left:6px;font:700 30px "Inter"}
+.tn{width:42px;height:42px;border-radius:50%;background:var(--brick);color:#fff;font:800 24px "Manrope";display:flex;align-items:center;justify-content:center}
+
+/* S10 cta */
+.cbox{position:absolute;left:90px;right:90px;top:560px;height:140px;display:flex;align-items:center;gap:22px;padding:0 34px;border-radius:999px;opacity:0}
+.cav2{width:76px;height:76px;border-radius:50%;background:linear-gradient(135deg,#DD7550,#2C5D8F)}
+.ctxt{font:800 70px "Manrope";letter-spacing:.06em;color:var(--ink)}
+.caret2{width:4px;height:64px;background:var(--brick)}
+.cpost{margin-left:auto;font:800 36px "Manrope";color:rgba(196,81,43,.35)}
+.get{position:absolute;left:0;right:0;top:820px;display:flex;justify-content:center;align-items:center;gap:18px}
+.gchip{padding:24px 34px;border-radius:26px;font:700 38px "Inter";opacity:0}
+.plus{font:800 50px "Manrope";color:var(--brick);opacity:0}
+.dm{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:980px;padding:22px 40px;border-radius:999px;font:700 40px "Inter";opacity:0}
+.share{position:absolute;left:90px;right:90px;top:1160px;display:flex;align-items:center;justify-content:center;gap:22px;font:800 52px/1.15 "Manrope";letter-spacing:-.02em;text-align:left;color:var(--ink);opacity:0}
+
+/* end card */
+.endg{position:absolute;left:110px;right:110px;top:700px;padding:70px 60px 64px;text-align:center;border-radius:44px;opacity:0}
+.logo{width:520px;height:auto;display:block;margin:0 auto 36px}
+.endt{font:800 50px/1.15 "Manrope";letter-spacing:-.02em}
+.endk{margin-top:30px;font:700 32px "Inter";color:rgba(244,239,230,.85)}
+.endk .hot{color:var(--brick2)}

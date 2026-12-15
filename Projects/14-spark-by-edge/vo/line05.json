@@ -1,0 +1,58 @@
+{
+ "language_code": "mal",
+ "language_probability": 1.0,
+ "text": "ഇതിനാണ് സ്പാർക്ക് ബൈ എഡ്ജ്.",
+ "words": [
+  {
+   "text": "ഇതിനാണ്",
+   "start": 0.14,
+   "end": 0.64,
+   "type": "word",
+   "logprob": -0.02011675397599382
+  },
+  {
+   "text": " ",
+   "start": 0.64,
+   "end": 0.94,
+   "type": "spacing",
+   "logprob": -0.2963511347770691
+  },
+  {
+   "text": "സ്പാർക്ക്",
+   "start": 0.98,
+   "end": 1.42,
+   "type": "word",
+   "logprob": -0.09677977312821895
+  },
+  {
+   "text": " ",
+   "start": 1.42,
+   "end": 1.48,
+   "type": "spacing",
+   "logprob": -0.0034380394499748945
+  },
+  {
+   "text": "ബൈ",
+   "start": 1.48,
+   "end": 1.64,
+   "type": "word",
+   "logprob": -0.003960131085477769
+  },
+  {
+   "text": " ",
+   "start": 1.64,
+   "end": 1.7,
+   "type": "spacing",
+   "logprob": -0.013108035549521446
+  },
+  {
+   "text": "എഡ്ജ്.",
+   "start": 1.72,
+   "end": 2.06,
+   "type": "word",
+   "logprob": -0.017469013614269596
+  }
+ ],
+ "transcription_id": "uZUifUssWONn4Jnspgnj",
+ "audio_duration_secs": 2.16
+}

@@ -1,0 +1,184 @@
+{
+ "language_code": "hin",
+ "language_probability": 1.0,
+ "text": "YouTube पर live पढ़ाते हैं। देखते सैकड़ों हैं, जवाब देते हैं सिर्फ दो।",
+ "words": [
+  {
+   "text": "YouTube",
+   "start": 0.16,
+   "end": 0.46,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.46,
+   "end": 0.54,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "पर",
+   "start": 0.54,
+   "end": 0.68,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 0.68,
+   "end": 0.72,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "live",
+   "start": 0.72,
+   "end": 0.94,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 0.94,
+   "end": 1.0,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "पढ़ाते",
+   "start": 1.0,
+   "end": 1.36,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 1.36,
+   "end": 1.42,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "हैं।",
+   "start": 1.42,
+   "end": 1.64,
+   "type": "word",
+   "logprob": -0.11
+  },
+  {
+   "text": " ",
+   "start": 1.64,
+   "end": 2.36,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "देखते",
+   "start": 2.36,
+   "end": 2.68,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 2.68,
+   "end": 2.8,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "सैकड़ों",
+   "start": 2.8,
+   "end": 3.16,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 3.16,
+   "end": 3.22,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "हैं,",
+   "start": 3.22,
+   "end": 3.34,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.34,
+   "end": 3.78,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "जवाब",
+   "start": 3.78,
+   "end": 4.12,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 4.12,
+   "end": 4.16,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "देते",
+   "start": 4.16,
+   "end": 4.4,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 4.4,
+   "end": 4.44,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "हैं",
+   "start": 4.44,
+   "end": 4.76,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 4.76,
+   "end": 4.84,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "सिर्फ",
+   "start": 4.84,
+   "end": 5.1,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 5.1,
+   "end": 5.16,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "दो।",
+   "start": 5.16,
+   "end": 5.4,
+   "type": "word",
+   "logprob": 0.0
+  }
+ ],
+ "transcription_id": "WUjYx0orPOAVGoZbirfv",
+ "audio_duration_secs": 5.92
+}
